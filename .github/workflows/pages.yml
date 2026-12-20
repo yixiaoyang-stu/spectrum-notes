@@ -1,0 +1,84 @@
+name: 频域手记 · 更新与发布
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 0,12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: frequency-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 26
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - run: npm ci --no-audit --no-fund --ignore-scripts
+      - name: Refresh public metadata
+        if: github.event_name != 'push'
+        run: python3 scripts/update.py
+      - uses: actions/cache@v4
+        if: github.event_name != 'push'
+        with:
+          path: model/qwen.gguf
+          key: qwen3-1.7b-q8-061b54da-v1
+      - name: Generate Chinese guides locally
+        if: github.event_name != 'push'
+        timeout-minutes: 18
+        continue-on-error: true
+        run: |
+          bash scripts/model.sh
+          npm ci --prefix scripts/ai --ignore-scripts --no-audit --no-fund
+          node scripts/ai/guide.mjs
+      - run: npm run build && npm test
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'push'
+        with:
+          name: index-json
+          path: public/feed.json
+          retention-days: 1
+  persist:
+    needs: build
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v5
+        with:
+          name: index-json
+          path: public
+      - name: Save public index only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- public/feed.json
+          if ! git diff --cached --quiet; then
+            git commit -m "更新论文、行业索引与精选导读"
+            git push origin HEAD:main
+          fi
+  publish:
+    needs: [build, persist]
+    if: always() && needs.build.result == 'success' && (needs.persist.result == 'success' || needs.persist.result == 'skipped') && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy
