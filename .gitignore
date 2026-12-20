@@ -1,0 +1,8 @@
+node_modules/
+.env*
+dist/
+model/
+pending.json
+__pycache__/
+*.log
+.openai/
