@@ -1,5 +1,5 @@
 {
- "at": 1797732077252,
+ "at": 1797786237027,
  "stats": {
   "arXiv eess.SP": 20,
   "arXiv cs.IT": 8,
@@ -10,7 +10,7 @@
   "Science": 1,
   "3GPP": 4,
   "华为": 12,
-  "Ericsson": 47,
+  "Ericsson": 51,
   "Nokia": 8
  },
  "items": [
@@ -245,7 +245,17 @@
     "信号处理",
     "无线通信"
    ],
-   "authors": "Meesam Jafri、Marina Petrova、Emil Björnson"
+   "authors": "Meesam Jafri、Marina Petrova、Emil Björnson",
+   "guide": {
+    "title": "多目标感知中OFDM ISAC系统参考信号模式设计",
+    "summary": "提出一种用于OFDM-ISAC系统多目标感知的参考信号（RS）模式设计框架，通过优化RS模式以提升感知性能。",
+    "intro": "通过设计RS模式，可以提高多目标感知的准确性，减少干扰，提升系统性能。",
+    "finding": "通过理论分析，证明了RS模式的互相关性与频谱峰值旁瓣之间的关系，提出了一种基于旁瓣最小化的设计准则，通过模拟验证了模式的性能。",
+    "application": "适用于OFDM-ISAC系统中多目标感知，具有低互相关性和抑制旁瓣的优势，但需考虑实际场景中的干扰和目标分布。",
+    "course": "该方法与信号与系统中的稀疏性、通信原理中的多址接入原理相关，体现了信号处理中的优化设计思想。",
+    "prereq": "通信原理、信号与系统基础，具备一定的信号处理和优化设计能力。",
+    "question": "如何在实际场景中进一步优化RS模式的旁瓣抑制效果？"
+   }
   },
   {
    "id": "arxiv-2612.27475",
