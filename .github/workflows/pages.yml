@@ -46,7 +46,9 @@ jobs:
         if: github.event_name != 'push'
         with:
           name: index-json
-          path: public/feed.json
+          path: |
+            public/feed.json
+            public/history.json
           retention-days: 1
   persist:
     needs: build
@@ -64,7 +66,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- public/feed.json
+          git add -- public/feed.json public/history.json
           if ! git diff --cached --quiet; then
             git commit -m "更新论文、行业索引与精选导读"
             git push origin HEAD:main
@@ -82,3 +84,36 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deploy
+
+  weekly:
+    needs: publish
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Publish one reading list per week
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TRIGGER: ${{ github.event_name }}
+          TZ: Asia/Shanghai
+        run: |
+          set -eu
+          day=$(date +%u)
+          hour=$(date +%H)
+          if [ "$day" = 7 ] && [ "$hour" -lt 20 ] && [ "$TRIGGER" != push ]; then exit 0; fi
+          if [ "$day" != 7 ] && [ "$day" != 1 ] && [ "$TRIGGER" != push ]; then exit 0; fi
+          week=$(date -d "$(date +%F) - $((day % 7)) days" +%F)
+          tag="digest-$week"
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          npm ci --no-audit --no-fund --ignore-scripts
+          npm run build
+          grep -Fqx "# 频域手记 · $week" weekly.md
+          gh release create "$tag" --target "$GITHUB_SHA" --title "频域手记 · 每周精选 $week" --notes-file weekly.md
