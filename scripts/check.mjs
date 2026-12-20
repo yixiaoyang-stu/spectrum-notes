@@ -21,6 +21,18 @@ test('project-relative assets, no private work files',()=>{
  const html=read('index.html'),css=read('main.css')
  assert.doesNotMatch(html,/(src|href)="\//)
  assert.ok(css.includes('observatory.webp')&&!css.includes('url(/observatory'))
- for(const name of readdirSync('dist'))assert.match(name,/^[a-z-]+\.(webp|svg|html|css|js|json)$/)
- for(const name of ['index.html','main.js','main.css','feed.json'])assert.doesNotMatch(read(name),/appgprj_|@qq\.com|@gmail\.com|github_pat_|BEGIN PRIVATE KEY|\.github\.io\//i)
+ for(const name of readdirSync('dist'))assert.match(name,/^[a-z0-9.-]+\.(webp|svg|html|css|js|json|xml)$/)
+ for(const name of ['index.html','main.js','main.css','feed.json'])assert.doesNotMatch(read(name).replaceAll('https://yixiaoyang-stu.github.io/spectrum-notes/',''),/appgprj_|@qq\.com|@gmail\.com|github_pat_|BEGIN PRIVATE KEY|\.github\.io\//i)
+})
+test('discoverable pages and anonymous statistics',()=>{
+ for(const name of readdirSync('dist').filter(n=>n.endsWith('.html'))){
+ const file=read(name)
+ assert.ok(file.includes('rel="canonical"')&&file.includes('reader.js'))
+ assert.ok(read('sitemap.xml').includes(name==='index.html'?'spectrum-notes/</loc>':name+'</loc>'))
+ assert.doesNotMatch(file,/appgprj_|@qq\.com|@gmail\.com|github_pat_|BEGIN PRIVATE KEY/i)
+ }
+ for(const p of data.items)assert.ok(read('read-'+p.id+'.html').includes('查阅论文原文'))
+ for(const id of ['fourier-5g','ofdm','laplace','amplifier','isac'])assert.ok(read('read-'+id+'.html').includes('id="knob"'))
+ assert.match(read('rss.xml'),/<item>/)
+ assert.ok(!readdirSync('dist').includes('history.json'))
 })
