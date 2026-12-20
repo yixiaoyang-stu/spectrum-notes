@@ -12,6 +12,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    outputs:
+      notify: ${{ steps.notice.outputs.urls }}
     runs-on: ubuntu-latest
     timeout-minutes: 26
     steps:
@@ -39,6 +41,24 @@ jobs:
           npm ci --prefix scripts/ai --ignore-scripts --no-audit --no-fund
           node scripts/ai/guide.mjs
       - run: npm run build && npm test
+      - name: Prepare public IndexNow verification and new paths
+        id: notice
+        env:
+          TRIGGER: ${{ github.event_name }}
+        run: |
+          printf '%s' '45e3e92226dfb2a846d2583c9d5bdecd' >dist/45e3e92226dfb2a846d2583c9d5bdecd.txt
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'
+          import {execFileSync} from 'node:child_process'
+          const current=JSON.parse(fs.readFileSync('public/history.json'))
+          const old=JSON.parse(execFileSync('git',['show','HEAD:public/history.json'],{encoding:'utf8',maxBuffer:1024*1024*64}))
+          const seen=new Set(old.papers.map(p=>p.id))
+          const urls=current.papers.filter(p=>!seen.has(p.id)).map(p=>'read-'+p.id+'.html')
+          if(process.env.TRIGGER==='push')urls.push('read-fourier-5g.html','read-ofdm.html','read-laplace.html','read-amplifier.html','read-isac.html')
+          if(urls.length)urls.push('','library.html')
+          if(urls.some(s=>!/^[a-z0-9.-]*$/.test(s)||s.includes('..')))throw Error('invalid path')
+          fs.appendFileSync(process.env.GITHUB_OUTPUT,'urls='+JSON.stringify(urls)+'\n')
+          JS
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
@@ -87,7 +107,7 @@ jobs:
 
   weekly:
     needs: publish
-    if: github.ref == 'refs/heads/main'
+    if: always() && needs.publish.result == 'success' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -117,3 +137,23 @@ jobs:
           npm run build
           grep -Fqx "# 频域手记 · $week" weekly.md
           gh release create "$tag" --target "$GITHUB_SHA" --title "频域手记 · 每周精选 $week" --notes-file weekly.md
+
+  discover:
+    needs: [build, publish]
+    if: always() && needs.publish.result == 'success' && needs.build.outputs.notify != '[]'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Notify IndexNow of published pages
+        continue-on-error: true
+        env:
+          URLS: ${{ needs.build.outputs.notify }}
+        run: |
+          node <<'JS'
+          const host='yixiaoyang-stu.github.io',root='https://'+host+'/spectrum-notes/',key='45e3e92226dfb2a846d2583c9d5bdecd'
+          const urlList=JSON.parse(process.env.URLS).map(s=>root+s)
+          fetch('https://api.indexnow.org/indexnow',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({host,key,keyLocation:root+key+'.txt',urlList}),signal:AbortSignal.timeout(20000)}).then(async r=>{
+            console.log('IndexNow',r.status,'URL count',urlList.length)
+            if(!r.ok)throw Error((await r.text()).slice(0,200))
+          })
+          JS
