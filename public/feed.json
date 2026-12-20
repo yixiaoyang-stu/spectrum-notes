@@ -1,16 +1,16 @@
 {
- "at": 1797730888073,
+ "at": 1797732077252,
  "stats": {
   "arXiv eess.SP": 20,
-  "IEEE": 0,
   "arXiv cs.IT": 8,
+  "arXiv cs.NI": 19,
+  "IEEE": 0,
   "Nature": 11,
   "Springer": 15,
   "Science": 1,
   "3GPP": 4,
   "华为": 12,
-  "arXiv cs.NI": 19,
-  "Ericsson": 49,
+  "Ericsson": 47,
   "Nokia": 8
  },
  "items": [
@@ -111,7 +111,17 @@
     "6G",
     "无线通信"
    ],
-   "authors": "Sergiy Melnyk、Qiuheng Zhou、Hans D. Schotten、Wolfgang Rüther-Kindel 等"
+   "authors": "Sergiy Melnyk、Qiuheng Zhou、Hans D. Schotten、Wolfgang Rüther-Kindel 等",
+   "guide": {
+    "title": "6G Next: 混合通信与计算移动网络",
+    "summary": "研究6G新网络的关键技术，探索通信与计算融合的架构。",
+    "intro": "通过智能无人机和全息通信两个案例，说明通信网络与计算资源的联合架构，实现未来应用。",
+    "finding": "提出基于split computing的分布式计算架构，实现通信与计算的深度融合，但需考虑网络延迟和资源分配问题。",
+    "application": "可应用于智能无人机和全息通信，但需解决大规模计算节点的协调与能耗问题。",
+    "course": "与信号与系统中的多路径传输、通信原理中的网络架构相关，涉及傅里叶变换在频域分析中的应用。",
+    "prereq": "通信原理、信号与系统基础，建议掌握网络拓扑和频域分析知识。",
+    "question": "如何优化分布式计算节点的能耗与延迟平衡？"
+   }
   },
   {
    "id": "arxiv-2612.27685",
@@ -174,7 +184,17 @@
     "信号处理",
     "无线通信"
    ],
-   "authors": "Yinuo Du、Ziping Lu、Xiao Shen、Hanying Zhao 等"
+   "authors": "Yinuo Du、Ziping Lu、Xiao Shen、Hanying Zhao 等",
+   "guide": {
+    "title": "MIMO ISAC中的多样性与复用贸易",
+    "summary": "在MIMO集成感知与通信（ISAC）系统中，感知与通信资源竞争，导致三者（感知性能、解码可靠性、通信速率）的权衡成为研究重点。",
+    "intro": "在MIMO ISAC系统中，感知与通信共享资源，需在感知性能、解码可靠性与通信速率之间进行权衡。Diversity-Multiplexing Tradeoff（DMT）提供了一种研究三者权衡的方法，但需考虑感知对码字几何约束的影响。",
+    "finding": "作者通过分析感知约束下的DMT，发现感知对多样性与复用的影响，并通过出错分析和随机码字实验得出结论，指出在大块长度下，DMT的上界与下界一致，量化了感知优化下的性能损失。",
+    "application": "该研究可应用于MIMO ISAC系统设计，揭示感知需求对多样性与复用的影响，但需进一步验证在不同感知约束下的SDMT表现。",
+    "course": "该研究与信号与系统中的曼哈顿距离、通信原理中的码字约束及傅里叶变换中的几何约束密切相关，揭示了感知对码字几何结构的影响。",
+    "prereq": "通信原理、信号与系统、傅里叶变换，建议掌握基本的码字设计与信号处理知识。",
+    "question": "如何在不同感知约束下进一步验证SDMT的性能表现？"
+   }
   },
   {
    "id": "arxiv-2612.27721",
