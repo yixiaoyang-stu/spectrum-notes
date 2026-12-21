@@ -29,20 +29,13 @@ for(const p of all){
  const article=p.guide||p,desc=article.summary||p.title+' · '+p.source,link=url(p)
  let body='<body class="leaf" data-page="'+p.id+'" data-topic="'+esc(topics(p))+'">'+nav+'<article><small>'+esc(p.n?'从课本到前沿　/　0'+p.n+'　'+p.topic:kinds[p.type]+'　·　'+p.date)+'</small><h1>'+esc(title(p))+'</h1>'
  if(article.summary)body+='<p class="abstract">'+esc(desc)+'</p>'
- if(p.n){
- const [label,min,max,value,step]=p.knob
- const axis=['amplifier','fourier-5g'].includes(p.id)?100:178
- body+='<p>'+esc(p.scene)+'</p><div class="formula">'+esc(p.math)+'</div><p>'+esc(p.explain)+'</p><h2>动手试一试</h2><figure><label>'+label+'<input id="knob" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+value+'"></label><output for="knob"></output><svg viewBox="0 0 600 200" role="img" aria-label="'+esc(p.caption)+'"><path d="M16 15V180 M16 '+axis+'H584" fill="none" stroke="#aea8b9"/>'+(p.id==='ofdm'?'<path d="M243.2 12V180" stroke="#746c88" stroke-dasharray="6 5"/>':'')+'<polyline id="curve1" fill="none" stroke="#14917d" stroke-width="4"/><polyline id="curve0" fill="none" stroke="#7653c1" stroke-width="3"/></svg><figcaption>'+esc(p.caption)+'</figcaption></figure><p>'+esc(p.example)+'</p><details><summary>'+esc(p.ask)+'</summary>'+esc(p.answer)+'</details><div class="ref">延伸阅读　<a rel="noreferrer" href="'+esc(p.source)+'">'+esc(p.ref)+' ↗</a></div>'
- const rel=all.find(v=>v.id===p.related);if(rel)body+=line(rel)
- body+='<h2>继续学习</h2>'+line(lessons[p.n%5])
- }else{
- if(!/^https:\/\/(doi\.org\/|arxiv\.org\/abs\/|www\.nature\.com\/articles\/|ieeexplore\.ieee\.org\/)/.test(p.url))throw Error(p.url)
- body+='<div>'+esc(p.originalTitle||p.title)+'</div><small>'+esc(p.authors)+' · '+esc(p.source)+'</small><p><a rel="noreferrer" href="'+esc(p.url)+'">查阅论文原文 ↗</a></p>'
- if(p.guide)body+='<p><small>AI 根据公开摘要生成导读，实验条件与结论请以原文为准。</small></p>'
- for(const [k,h] of Object.entries({prereq:'阅读准备',intro:'入门解释',finding:'主要发现',application:'工程应用',course:'课程连接',question:'想一想'}))if(article[k])body+='<h2>'+h+'</h2><p>'+esc(article[k])+'</p>'
- if(!article.intro)body+='<p>尚无中文导读。读原文时，先找出研究目标、实验假设、对照方法和评价指标。</p>'
- body+='<h2>相关课程</h2>'+line(lessons.find(l=>l.topic===topics(p))||lessons[1])
+ if(!p.n){
+  body+='<small>'+esc(p.authors)+' · '+esc(p.source)+'</small>'
+  if(!article.intro&&!p.guide&&!p.summary)body+='<p>此条目提供论文信息和原文入口，暂未配备中文导读。</p>'
+  if(p.guide)body+='<p><small>AI 辅助导读，结论请核对原文。</small></p>'
+  if(['preprint','unverified'].includes(p.type)&&/^(doi|arxiv)-/.test(p.id))write('entry-'+p.id+'.json',JSON.stringify(p))
  }
+ body+='<section class="access"><h2>继续阅读</h2><p>使用 ChatGPT 账号登录云端书房，即可'+(p.n?'阅读全文并操作互动实验。':'查看完整条目和论文原文链接。')+'</p><a href="https://spectrum-notes-reading.glacialdrift5.chatgpt.site/'+link+'">进入书房阅读 →</a></section>'
  write(link,page(title(p)+' · 频域手记',desc.slice(0,150),link)+body+end)
 }
 write('titles.json',JSON.stringify(titles))

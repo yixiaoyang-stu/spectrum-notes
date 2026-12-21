@@ -1,3 +1,4 @@
+import './seal.mjs'
 import {build} from 'esbuild'
 import {cpSync,rmSync} from 'node:fs'
 rmSync('dist',{recursive:true,force:true})

@@ -13,7 +13,7 @@ test('public feed contains only public records and source links',()=>{
   assert.ok(['preprint','unverified'].includes(item.type))
   assert.ok(!item.abstract&&!item.note&&!item.owner)
   assert.ok(!Number.isNaN(Date.parse(item.date)))
-  if(item.guide)for(const k of ['title','summary','finding','application','prereq','question','course','intro'])assert.ok(item.guide[k].length>1)
+  if(item.guide)for(const k of ['title','summary'])assert.ok(item.guide[k].length>1)
  }
  for(const a of data.industry)assert.match(a.url,/^https:\/\/(www\.3gpp\.org\/news-events\/|news\.google\.com\/rss\/articles\/)/)
 })
@@ -31,8 +31,25 @@ test('discoverable pages and anonymous statistics',()=>{
  assert.ok(read('sitemap.xml').includes(name==='index.html'?'spectrum-notes/</loc>':name+'</loc>'))
  assert.doesNotMatch(file,/appgprj_|@qq\.com|@gmail\.com|github_pat_|BEGIN PRIVATE KEY/i)
  }
- for(const p of data.items)assert.ok(read('read-'+p.id+'.html').includes('查阅论文原文'))
- for(const id of ['fourier-5g','ofdm','laplace','amplifier','isac'])assert.ok(read('read-'+id+'.html').includes('id="knob"'))
+ for(const p of data.items)assert.ok(read('read-'+p.id+'.html').includes('进入书房阅读'))
+ for(const id of ['fourier-5g','ofdm','laplace','amplifier','isac'])assert.ok(read('read-'+id+'.html').includes('进入书房阅读'))
  assert.match(read('rss.xml'),/<item>/)
  assert.ok(!readdirSync('dist').includes('history.json'))
+})
+
+test('public pages only expose previews',()=>{
+ const sensitive=['intro','application','finding','course','prereq','question','answer','scene','math']
+ for(const name of readdirSync('dist')){
+  if(name.startsWith('read-')&&name.endsWith('.html')){
+   assert.ok(read(name).includes('https://spectrum-notes-reading.glacialdrift5.chatgpt.site/'+name))
+   assert.ok(!read(name).includes('id="knob"'))
+  }
+  if(name.startsWith('entry-')&&name.endsWith('.json')){
+   const {guide}=JSON.parse(read(name))
+   if(guide)assert.ok(guide.sealed?.cipher&&!sensitive.some(k=>guide[k]))
+  }
+ }
+ for(const f of [data.items,JSON.parse(readFileSync('public/history.json')).papers]){
+  for(const p of f)if(p.guide)assert.deepEqual(Object.keys(p.guide).sort(),['sealed','summary','title'])
+ }
 })
