@@ -1,9 +1,7 @@
 {
- "at": 1797786237027,
+ "at": 1797828722646,
  "stats": {
-  "arXiv eess.SP": 20,
-  "arXiv cs.IT": 8,
-  "arXiv cs.NI": 19,
+  "arXiv eess.SP": 16,
   "IEEE": 0,
   "Nature": 11,
   "Springer": 15,
@@ -11,9 +9,119 @@
   "3GPP": 4,
   "华为": 12,
   "Ericsson": 51,
-  "Nokia": 8
+  "Nokia": 8,
+  "arXiv cs.IT": 5,
+  "arXiv cs.NI": 14
  },
  "items": [
+  {
+   "id": "arxiv-2612.30137",
+   "url": "https://arxiv.org/abs/2612.30137",
+   "title": "Seeing the Channel Beyond Position: Attitude-Aware Large Multimodal Model-Assisted Channel Estimation for UAV Communications",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Jiayang Wan、Yafei Wang、Jiawei Zhuang、Zheng Lin 等"
+  },
+  {
+   "id": "arxiv-2612.30039",
+   "url": "https://arxiv.org/abs/2612.30039",
+   "title": "Flexible Continuous-Aperture Array for ISAC",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Yuanshuo Gang、Tianqi Mao",
+   "guide": {
+    "title": "柔性连续孔径阵列用于通感一体化",
+    "summary": "提出一种柔性连续孔径阵列（FCAPA）用于下行通感一体化（ISAC），通过优化源电流分布和孔径形状来平衡通信和感知的信噪比（SNR）。",
+    "sealed": {
+     "wrapped": "Z7pHgKzMxKlkok15x2TV1k2+MHQBT/wf71FLWIXSOQrBlaaNPQeZeLmfv8lVGuGXuD/3VX6D3aerKuP34ENwFfZf8cJqjmpmtIRRzwuW+XYhBLiNpB+zWyzIUrHF55roTpdji7xE9mkCoQyImT5RURSmgtyaSrwKmHfoIyBVb2KuNVWXO0X2vkGpqEdGstMvIuqfRWylSs4fjizoZZlh2sAwNSWLSGhTP5ajxr80nFyzeuRKTvafYhWGYmlM2KWVEMWLcxBXCpTGqBBysKPAWKpqfd9+SMPeenRyGFquXUvcAukW/GOLa5SUl6kW07i5MARDc5B84FNQfXYEsHtJQ+PX5y3yXsg5lNf2oxN/AxCRh9NKoQ0hD1rne93nSe9qc18PV6tgqg6cEDKwKZh8SitWiofrPH05FWgMNnwEHiV6vm/ykieWtUlpLDIbPU0NOSu3DrUTm4PJhhMQoVCy75XrokLkRgJlmJPQL6iRHKddwFiTrCgDcvpSNTQ59EM9",
+     "iv": "NhtjzhHES94rYu3a",
+     "cipher": "ts3AP4VHfmI4b3dw2mGxOR8wlYFoUhs/KRdUQFyJ85uCbeGojep1etZLmQ+zfpLc6EjkMGSr3JCIy3As+jqkRKEuNdgEjwz1CX3CJvdUebZxgrGnWWgc/aKoHg1dUwhiKzNNXOWy6Whdzis51xDvU9nN9ka1fbTYZi9FjJ8kE+w6gsNSB7kytd7C9qYr2AFj84+8MNqLTAzJSmIZuEXzrTld1gyfNsxh6udw00r2FGeEbcOsyhS35aiKsnU46oksn9jwmzbEk73wClwaJdQSzuJIuM8YuNUmizEpf+S7wTh25laIXVm+g3D0C0ftN013N8oGuHpPghHTwJqqyk4lCfH3WVSCkik4EpLv+pXt8QxU1DKfVKLgCHFCEZnTMgbyaxO99J7/+U02mEoA+2LIFEMizF1tXk8Qqrge/LxJMVXx5HP7U/Iftpyf15RgRTUHzae9vOQEpnfBuk1PElJ/o0wwfJSvrXD0ztgsoY4UBsLYO+TGAYvWgxB5XXpDYQq9A4j1l2hxCWb840n8TNusPP2Za6LuQ1cJAt/kAmewpbEotx0JWqSujTfR8cZkKcVOGw96+MVPM2S3p6T+DwCWo903+NJdXd+Sfm0R+WyJqdm7wlHBStvhtJ/NpuSus/YrfJMs6JBp9s+705UvqW+LWG37VC+8VPnIxkAYeRq4oOvesRX5SjNDtvfwRyrHcPSUG+6nkUO6RR1g0RGn8qNeku/HH31m/xRoGj5bDhP2S43EjXhrcMpin/CbUe6zqZugsO0l/1ECACuVRU4qLdfaOwHra3sKJy6ThFXXrZyaRtbr65Z7aUCB2bJf2w5isDmIvtxGnCjxLBHqIZ7hBGzRvcHKCNtrouSC11byKoeGNklLLXB1gMV8foFJdz41TppucfHE734YlAa40maun1oK2uhrOBcSpZ2wXedBSKS+xlhyxGYDlJPT+PIYGBp6A1InpcpeDKfRTlSpnVM7g/IG4w8V9jjyCaUHK/0wolYksGdFLpLC4oBqaZ5Kx4fBwCunRCSEgUpfqLzprhEYNc7R24C2SKrEgG8FntpQ1Pj65hDZwhWOm+/8aYPOCtOZrfgXEw+w05tmyLnhCawsMW8AN9Tc4yxGe3hZXrDI70FR25QB1keQ/uttayWVXcy5gP4H3n68eLQVIPZVkxB2XJdwUf3PgVO5m1aXnJsWdcXVN7X+aeACX/gCtyNJIA9zYWsfH0oLrqVHV50MJbZf331k/MeQDDlq2HpMarlX0nuuzwEdUbPOejDKM/ajZV9d4AfjV3DF/eMPsa+e55vfZRE78iVahUzFdIDAYQhY9xwjk3vlJawWQ4u+JtA="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.29941",
+   "url": "https://arxiv.org/abs/2612.29941",
+   "title": "Can Fluid Antenna Systems and Active RIS Assist SWIPT? A Joint Optimization Approach",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Zhenguan Wu、Xianhua Yu、Tuo Wu、Maged Elkashlan 等"
+  },
+  {
+   "id": "arxiv-2612.29839",
+   "url": "https://arxiv.org/abs/2612.29839",
+   "title": "Queueing-Physics Aided Wavelet Denoising of Wireless Network Traffic Under Class-A Interference",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Priyalakshmi Sheela、Indrakshi Dey、Mohamed Khalafalla Hassan、Peter Phelan"
+  },
+  {
+   "id": "arxiv-2612.30676",
+   "url": "https://arxiv.org/abs/2612.30676",
+   "title": "Diversity, Multiplexing, and Sensing: A Fundamental Tradeoff in Integrated Sensing and Communications",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Dongsheng Peng、Lei Yu、Ping Chen、Jun Chen"
+  },
+  {
+   "id": "arxiv-2612.30613",
+   "url": "https://arxiv.org/abs/2612.30613",
+   "title": "Learning a Shared Beam-Pair Subset with Beamforming Gain Guarantees",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Allahkaram Shafiei、Quan Zhou、Ming Zeng"
+  },
+  {
+   "id": "arxiv-2612.30927",
+   "url": "https://arxiv.org/abs/2612.30927",
+   "title": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "智能无线系统",
+    "6G",
+    "无线通信"
+   ],
+   "authors": "Dani Termaat、Marios Avgeris、Chrysa Papagianni"
+  },
+  {
+   "id": "arxiv-2612.30706",
+   "url": "https://arxiv.org/abs/2612.30706",
+   "title": "HOLA-DISAC: A Hybrid Optimization and Learning Approach for Distributed Integrated Sensing and Communication",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Yan Kyaw Tun、Kitae Kim、Gyorgy Dasn、Nguyen Van Huynh 等"
+  },
   {
    "id": "arxiv-2612.29171",
    "url": "https://arxiv.org/abs/2612.29171",
@@ -228,6 +336,18 @@
     "无线通信"
    ],
    "authors": "Zhuoyi Zhao、Yanan Ma、Tao Li、Xianhao Chen"
+  },
+  {
+   "id": "arxiv-2612.29757",
+   "url": "https://arxiv.org/abs/2612.29757",
+   "title": "Massive-Scale Covariance Estimation for Array Processing",
+   "date": "2026-12-17",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Lucia Torres、Nakul Singh、Mark Davenport、Justin Romberg"
   },
   {
    "id": "arxiv-2612.27621",
@@ -620,19 +740,6 @@
     "无线通信"
    ],
    "authors": "Felipe de Sousa Nobre、Flávio Geraldo Coelho Rocha、Rodrigo Pinto Lemos"
-  },
-  {
-   "id": "arxiv-2612.22454",
-   "url": "https://arxiv.org/abs/2612.22454",
-   "title": "Position Is Power: Joint Motion Control and Transmit Policy Optimization in Multi-Agent MIMO-BC Networks",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Vlad C. Andrei、Xinyang Li、Aladin Djuhera、Amin Seffo 等"
   },
   {
    "id": "arxiv-2612.22019",
