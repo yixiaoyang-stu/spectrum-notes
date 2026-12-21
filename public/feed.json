@@ -1,17 +1,17 @@
 {
- "at": 1797828722646,
+ "at": 1797886619032,
  "stats": {
-  "arXiv eess.SP": 16,
+  "arXiv eess.SP": 15,
   "IEEE": 0,
+  "arXiv cs.IT": 5,
+  "arXiv cs.NI": 14,
   "Nature": 11,
   "Springer": 15,
   "Science": 1,
   "3GPP": 4,
   "华为": 12,
-  "Ericsson": 51,
-  "Nokia": 8,
-  "arXiv cs.IT": 5,
-  "arXiv cs.NI": 14
+  "Ericsson": 50,
+  "Nokia": 9
  },
  "items": [
   {
@@ -889,6 +889,18 @@
    "authors": "Yangyang Shi、Zhe Zhang、Zhongyang Li"
   },
   {
+   "id": "doi-31302e313033382f7334343435392d3032362d30303130322d36",
+   "url": "https://doi.org/10.1038/s44459-026-00102-6",
+   "title": "Embodied brain–cerebellum federated learning for satellite-assisted low-altitude wireless networks",
+   "date": "2026-12-02",
+   "source": "npj Wireless Technology",
+   "type": "unverified",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Yi Jing、Chunxiao Jiang、Jiawei Wang、Jiachen Sun"
+  },
+  {
    "id": "doi-31302e313033382f7334313539382d3032362d38323235342d37",
    "url": "https://doi.org/10.1038/s41598-026-82254-7",
    "title": "AI and ML-driven deployment and optimization in wireless sensor networks",
@@ -1051,6 +1063,30 @@
  "industry": [
   {
    "source": "Ericsson",
+   "title": "6G RAN architecture in 3GPP, an evolution of 5G",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkFveTlpb1MzZ1I3SnVmbmFFV05DTUpvYnNBeWNpdzl3SWpZOW8xNWdkMDk3V0tMVGw4WlF4c0p5dElNeGN6MHZGVjJHdlMwNzhsaVd2RGV0T1VfRlZadUtMLVRvM084RGM2dzF2ZDBRSlNHVjFaN0NFRk1LZGcwVnhjZ2RvdEZLQ19xMnhyYzZ2V1I0ejhvbVZvRjhmRHVvOHlHS0VaSWFVVDJJODN0Yw?oc=5",
+   "date": "2026-12-21"
+  },
+  {
+   "source": "Ericsson",
+   "title": "Ericsson and Telefónica Germany show quantum-safe 5G roaming",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX290VzJpVzBBanhSdEszR1RaakIzaVN1TzM0OUVYdlI1VGhqOV80ZUVPaXBTQU1sTm0xN3NCd0MwcWpMUE1iTjVXOXJ4SnBMYnRNcE9pdE9HbUFWWEVVdzEyUmFWT3UzSVhxUzNoMWU3aFdLUUswR0tSci1mRTBfZHloZXNpSGhMZWczdnY3QktrTnhFT1FmLTd5SWpLeTF0N3ZTRlBuX3cxYWw2LXBVSjFLN3J1OUNUNFJWaVpTamdXWURNWkE?oc=5",
+   "date": "2026-12-21"
+  },
+  {
+   "source": "Ericsson",
+   "title": "Ericsson and KDDI to boost 5G performance with AI-ready, world-first wideband Massive MIMO radio",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSUJkRHNVak1ub20wbm1OS3p0cU5nOTRVMFMxN1UxXzRwSDFMOUp4dndLOFBCS1lOSE5LQk5TR1ItdXEzbUFzU3FMTTFwX2xoTFk0WnpRRDZLOXJsR3poRTlyeEVUUWF3emNmZ1dOV2FXdzhEaXFSdThYTjZ2VFAxOTdNakJxb3lqaFFpWnVvdE9jbGt6V3l6UHg2ci05cDZodXZTc0lRdl9RckpOTk4xYXhfV3JvWk1HcmZmby15VXM2cnFyM20zWlV3ODN2ZUJYeUVVWkVzTXJ3dWRxWnc?oc=5",
+   "date": "2026-12-21"
+  },
+  {
+   "source": "Nokia",
+   "title": "Nokia and Airtel Africa pioneer new technology to boost mobile network capacity in Zambia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXlmc3lyZW1PS0MzcWU3WUJVeXdMRnZSa0FMVkZsZTVoVnVJdjc1RHFoN21FUzRrVDROTktTbTN5aUVWeEstVG1XcVNtVkY3QTFXQU9FcEJPOHJsSUFpY3piVTRxNjhpWkx4MHJGeFA2YzhXclFKdDRTRjRZdVNWT1hTLTMxYmEtWlZ2enl2c1RORGhjMnhxWHdzTWRsNDEyOGNpcDNFT1ozNko3ZkVPSWpXal91R1hBZUhIMFRn?oc=5",
+   "date": "2026-12-21"
+  },
+  {
+   "source": "Ericsson",
    "title": "Telstra: Advancing network autonomy with 5G Advanced",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iQXA4alFuZEhwdUNQcjBpcHl0eC1KV3VFMi1id1FESk9yZGlrWGhKdG41dUpUR0R2Y2ZNRE90OXl6dE5DZjZDNnpCcnFyMFc4ZXhIcDFqc21NQ3VTYVMwWk5aOWtXWWhtcUltNVh6NA?oc=5",
    "date": "2026-12-18"
@@ -1059,24 +1095,6 @@
    "source": "Ericsson",
    "title": "VodafoneZiggo and Ericsson become first in the Netherlands to test upper 6 GHz band on a live mobile network",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVUpieXZmWmFSQUQzTWdnbjBZMERXRm93S1d6ejFQbmJkR09vbTQtay1Yd20teFRKN1czRWEtNlVwaEZjSzFCRVdMaEgxZldpaS1PMk14VWhYYmM3NXkzWVZUSG92VFBjNEZvNEdMTlNsN0p3bGJFSHhrQWtpR3dMSXkwajJVWVBGc3FKbUQ1NVpoMGRjTmNSVzNWdHdXUEpfWDVNX0czSWx2TzEtSFhmYl9sVTJ4dkRXNks2ME5vcm1HZVMwdTNzMW5IbzdCaFJRQ1Jxb3FfN2hGZWxHd3RtRm1xQ0pCaTZKN1pNNFFB?oc=5",
-   "date": "2026-12-18"
-  },
-  {
-   "source": "Ericsson",
-   "title": "AT&T: Boosting uplink performance with 5G Advanced",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JdVpXWVM5NTlocjZuS0Y4NXJTVWt1Y2NXa2MwenBQZDNOdzF5Qm1uZWluN29CT1k0RGotSHBlQlN6bEstZDhsdVhrVnFXZVFmSW1QTVFZM1ZOMEp0SkdYaUhrbWVEckhvNnc?oc=5",
-   "date": "2026-12-18"
-  },
-  {
-   "source": "Ericsson",
-   "title": "Singtel: Delivering premium gaming experiences with 5G Advanced",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NN2RCelo3MU1keDc2bFpMdkcxZDVlcC1pcllEZ3R2SWZDdHBqREtOZ3JEbm9qblNrSWdKSkhuVXQzOVdiaTVpZXQxS2d4SEFsR2FsMUdpMjVjdFE0eXJZS001YVhNWktKRS0wc3E3VQ?oc=5",
-   "date": "2026-12-18"
-  },
-  {
-   "source": "Ericsson",
-   "title": "Vodafone: Mission-critical connectivity with 5G Advanced",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WOVNCT094X0xBZERpbC1MdUdWQXRhRGpYdm90MDhpX1pBazBicjMyc0oxTjgwSjJLak1FbnJJWk5WdmZCQ3k1TWh3Nm9UeGgzR3FMZ2s4enZhSEh3cXIzRzZCS0xtYkVNUVNCdVl3N0Y?oc=5",
    "date": "2026-12-18"
   },
   {
@@ -1132,12 +1150,6 @@
    "title": "Nokia and SoftBank Corp. agree to conduct commercial AI-RAN field trial in Japan",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1RCbWxKMWh4YUlPSWwtLXBlUUhJMkpwNk02c3UxR2pDMVUwRWtIVjU3Z29jeTRjbTZHYzA0QjJDNHdoYUt2VXVYaWFuZ0syN3ZUYjRuV0R5WW4yLV9mdVU0cW5oVTZPc1NjaS00SEJJX3B6NzhzeFIySElnRDRBYl9DSjlVS3JkV180OHJJWXItYlZEdEp2dGVic3JWcUZiWHN2UG4xUGVWMFhma0xEbQ?oc=5",
    "date": "2026-10-20"
-  },
-  {
-   "source": "Nokia",
-   "title": "Nokia launches flexible 50G/25G/10GPON solution to accelerate AI-ready fiber broadband",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEM3X01pZlFNc3RjTC1DWm5QWU9aTnZGb2VyYnVuRXUwaTBkSHh0aE15UnFhaDBSTXZBN1ZWejFsOFdLdW5uaHdyQ21KaWFxN25QOFZSWUNLSHdDdmNwX1hmdXFWMFJ6cWxXalliZ2ZpLUFLbFlkZTFERU1YUDQtWHU2d1l6cW5fQnpiOEJ1ZXZGNDNfT3VjX2pjMzRQamhmWUlBZzEzNGFEaHV1TmtqdFdvU2hvT1U?oc=5",
-   "date": "2026-10-12"
   },
   {
    "source": "3GPP",
