@@ -27,7 +27,7 @@ test('project-relative assets, no private work files',()=>{
 test('discoverable pages and anonymous statistics',()=>{
  for(const name of readdirSync('dist').filter(n=>n.endsWith('.html'))){
  const file=read(name)
- assert.ok(file.includes('rel="canonical"')&&file.includes('reader.js'))
+ assert.ok(file.includes('rel="canonical"')&&/src="\.\/reader-[a-f0-9]{16}\.js"/.test(file))
  assert.ok(read('sitemap.xml').includes(name==='index.html'?'spectrum-notes/</loc>':name+'</loc>'))
  assert.doesNotMatch(file,/appgprj_|@qq\.com|@gmail\.com|github_pat_|BEGIN PRIVATE KEY/i)
  }
@@ -52,4 +52,9 @@ test('public pages only expose previews',()=>{
  for(const f of [data.items,JSON.parse(readFileSync('public/history.json')).papers]){
   for(const p of f)if(p.guide)assert.deepEqual(Object.keys(p.guide).sort(),['sealed','summary','title'])
  }
+})
+test('homepage always selects the current preview bundle',()=>{
+ const bundle=read('index.html').match(/src="\.\/(main-[a-f0-9]{16}\.js)"/)?.[1]
+ assert.ok(bundle)
+ assert.equal(read(bundle),read('main.js'))
 })
