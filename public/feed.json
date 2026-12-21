@@ -68,12 +68,11 @@
    "guide": {
     "title": "功放失真后，怎么找回微弱的回波？",
     "summary": "上一帧的回波能帮下一帧找目标吗？研究者尝试把功放的失真规律保留下来，再按新数据重建参考波形。",
-    "intro": "基站每帧发送的比特都会变，功率放大器的失真规律却可能在短时间内保持相似。直接沿用旧回波，会把上一帧的数据和噪声也带进来。作者先估计功放怎样改变了波形，再将这个估计用于下一帧真正发送的数据。",
-    "finding": "在作者的仿真中，与不补偿和直接复用上一帧估计相比，新方法提高了弱目标检出概率，降低了距离与速度估计的均方根误差。摘要没有给出实地测试结果。",
-    "application": "强回波旁边的弱目标容易被失真掩盖。实际使用时，需要检查功放的工作状态在两帧之间是否变化过快。",
-    "course": "在线性系统中，输入加倍，输出也加倍。功放接近饱和时，这个关系会失效。可以先在 MATLAB 中比较正弦波削顶前后的频谱，看看新增的谐波。",
-    "prereq": "进阶。先复习频谱、非线性失真和互相关。刚学过模电的同学可以先读功放模型，再看目标检测算法。",
-    "question": "若功放温度突然升高，上一帧的估计还值得沿用吗？你会用哪个观测量判断？"
+    "sealed": {
+     "wrapped": "TmS+EsvXVSPOEfLfgq/jyPTsINQP1uGZiTVtdABK2yhILFJiKbryTobt6xE1zGbmdvmD/BtSSof8+oziAGdncJqGucAhkjkUuDapt0ctBBpBL7Ek/HAfNNQLx7ZhNomXldut4UmQKslUGfRye0EIvL0/Z6FZkD8d/K9s+uNmtyRiX1MtNP5BlCrYgDZldA3btM2HeFQupt7q1Fm3Z6oyka0EYxu+qGeJpAbfkJNiBZUFNe0J6S10TFGbnqW38halRVrBeYdI6oLC9FJzdeQT9Z8gX+Gf2gaJRJSUMdl4q2e16pxLR7K0S1di5WgoAD4G+A1R/FmCGWtmSlrfxhBrXfseVnV6gvZIZL4BUNRKTNvwnwC1aTDK4Y2Dk49yrd3LGaq3T1Lzl/NFVTAvVIem2iArsPxF+uDHHFOZnmehs9/XL36yOw8uzasBMzaP2zIXgihUZjaZ11PPUKDucFgtgNjEP6/qPC0WYCBIkn35L2ygV9L6AX8pzWjHgISabB5c",
+     "iv": "rKisZbihUzz+fb7y",
+     "cipher": "GyfVU+hwAyaVxuB2WZzbh4hJLAR82dd7ZkG2OaS1ZasL0tVidNxz7ItpsxUJHdexkyRebypm7KSwv9m4n3EYAM/qF2IaXHaYhaVOWSaIXXeAD5HuwdMaIqBkQGz68+CKXPq8M73gNn7tWoZXhI/hJszZIbeLm+BddS3pi97L/kDx+v9iMOVJauZWoS8QKbaZupd8T82VBSMByY/UxLP360K78M3bK8VGrzqbsPfYPk1oD0AI60dkA4QGpnoPtWPtKvg7aelkq4jby4GHSSNxKrU6Q4TX5KRrOix4/JMo7WcjSIz7AM+Sflq11XLeBPjrrFCL1ytBszGhwYosMoesvO51YSzuLITS4hnV3S9TvWYlLI+h3nfkq5TUo9IQIIpA2FFwje3WMnyGYq+NNdEk1c/EVzZ8cLUeb0rw2G8wK70q0qG+gQGzalhUX4EVBPz2HQowkD/QSQQojCTSvPM14MpzGKedZoXFW7s0foVcvWDBRORadoTjq/sxm6E9aRQkioEBtEWtzcYS1OoUPIehnMsMaV1CnVwlKuvClueM3GxI4mT3zAel6yIB+2qNMTp9WsxQJo6MrP95echg1+NeZOvcMUFRS2AlqEkkRSOnIO47e7yBxm/sE77eMFAD3d3n7gVQl0aw+ryOGffZWtT1/xGWwsgHQbeoGWY5cZG0k8il5xAPG4APCty2FAIp9UlY6flu6CDQJce2u/CnwG1hx3poChixwP+R/rNLyvlOWm2NK6qyScEOS+W9xKcjBEVHcoZ8AKFzVXoRlcMKRNmGRJMsRLCMLQRda+NejrHhf4SYFRo8EjKfexM7k5cJmfTD2nuvUFKf5Hv/jSfOsh/v9ssuBXamXSWdPPl+uFgaM8bApbECB2ySCbFUXGtaETH7R1T2veU6UMuGqdLwF1op1rvWhwZg8g7J4WdOEwO9WvNMlDsozTVROn8Z1r0+jjtWmAVyX7ZKiCEHx1ujeWXGYEcRRCCPLFudCrZXSzgRXogs+CixbPx5GDBt+y2qRa27Z6e6Lw+UorbJQVfSwtdbvRq6XZoyWnDNfvvF98Lb8naJET8uqGicqk1SQ/ua8xFHUb5E2cGq01oZlguUj/ePDWmQlJCkntcp/BKQ1srIIPjjh/XN3Mbduin8WzdeWI2mqUR06UeQjIX7c5/Ky0fx150RYw1xJcxZeIVVW74iPP9STHzAwtkbBhwqxxF1Xqbc/8OVTzuIHc2yyrGfLOIgQRxOGDcsmMxtAWprFokMmtyXmhT4w8V9iGt4spO3eSMZqEWPaSvIANOyOqdHvQugjHtN44iX6yyY1tWjgRoiN2MsOAohb2jPnyJFoxqf6/4/xYwCGzoQIlmjVo50DCZTPgWvAPcL+9BqDftQa+FaRCbSNx0rkRPXKxARiPtS3e3du00PY3yBk95wevgTqmH5tZ5eJ46gaimV0SVbtUVkEQqae3XR/FUHDxaJuW5lXXaFJznl0GzBNYpDKCGA9MkUCd/87qd+rxMsW5ZyFwZbPQMwKBAa6Z4ScJCMCoTttth3QEMZvrcoscUy2KI6t5mDMV34fHFf1BenAshabWl2Oy+CkZCg4MRd74YDaX0/PsB70ysPwqRWrsYgDHYztMgTpzJcOZTwbgTSKxY6+N0ebLrhDSdrZbg7mrTXCMf/Y3HI8H6X9GmLaKXQlDANCmISXFrOww4KWYibbP7xkwKQES11r/bqIjte145/5VwEc866Ro9UAeOOggdqwxPHzxrcyL6H2AFJGZH3eAEZEoWBQPLvIEP17dAuwku2x3btZPGMoLdsXN94GgItFIxZtoY="
+    }
    }
   },
   {
@@ -92,12 +91,11 @@
    "guide": {
     "title": "无人机通感，哪种波形更合适？",
     "summary": "相同带宽和功率下，排序会随着信道、硬件和测量指标改变。用六种波形比较通信速率与弱目标探测能力。",
-    "intro": "两架无人机边传数据边测距。若只有一条明显的直达路径，接收机较容易还原信号。有多条延迟不同的反射路径时，波形和接收算法的选择就更重要。",
-    "finding": "在论文给定的比较条件下，有主导路径时六种波形每个数据符号的速率相近。没有主导路径时，多种扩展波形能降低未编码误码率。OFDM 在强回波附近检测弱目标时有动态范围优势。",
-    "application": "需要在强反射附近发现小目标时，可重点检查旁瓣。若主要传输数据，还要扣除前缀开销并考虑均衡器的计算量。",
-    "course": "把两条路径近似为两个延时不同的冲激。时域中它们与发送波形卷积，频域中两个相位随频率变化的分量叠加，部分频点会衰落。",
-    "prereq": "进阶。建议先会画多径信道的冲激响应，再复习 OFDM 循环前缀。想理解误码率和净速率为什么可能给出不同排名，值得读。",
-    "question": "如果所有波形传输的有效数据一样多，前缀长度翻倍后，单位时间的净数据量会怎样变？"
+    "sealed": {
+     "wrapped": "hSP3dJ3OfCFgVfWsIkn7tiu750yKga0jy2LW+IKCsUs3RD8Lg3+7AhYL0oihnIx93kaTfyP80ZQXQQ/frETRbgECA0c3OKjbEmlRAkVxmrU4JjZYFegD6shzLjS5LVdVhZ0SYA0poH4fl30f0NZ+EVPlhqr5SxtWPcZhPUJd5xlDtcML30RSf8thII6f9J6OEchccgJ/tO1Nsx9PbT/umPMClRRnVwSs0W4glRpz4VON5Li+QnPLwKPaweb189uAc23LzSKZfFUfKC3nTZpq8JYZikjRhY5XQqox35r0ATJlcjSiVF5atY5bEY1E+yqeCkHmebAUaJBLXp8zBmYk8usXR3QuiqSm6oeiajc9fh5eMI8wi+27TjPJyEiLH+Iny8XEJqM7gRTnt7j7EVpPEtjMzxz0M7S7/J4tM1OrZH1sKYcWI8QvVa+wPL0uoKtjBwUAxZ2GtGKAaodteqRaueGHzyFxPSMi/ID2S2vtsHm8ISoXJBQlqFCLFPDCdSMv",
+     "iv": "O9cfvGxSor6WoZ1X",
+     "cipher": "WHqQ7SRlzAXnvXGhJXJTEwpoQ+wC6xmp3wv0wkkoNKIGbiG1Sfvr4CYICXLeOFJtqISrE6A3WKTA9ERp8/WNQ40fGGawLZRKb8cUC+f8k/ykyV6VeNemYvZBqUNMPUq8t8Xap7QH3e/Ck4+bO3GlWknnb2jwWefxOKraP8qLOLUV2DqHPd91vCZhjAbsZbS17NobRTp0awC3aN2VoxWdxxl7TMz0dmgXl+QswC74jERjaCnnIBkZGtWKwvOmTN556us5A/veEykPA9KV/mkqIMeYoNLm9Zh2UzupmW6EuUhlGfkD1dkPxDFIlG6jsPrDJevGzCyHF4VD7fBa1iD5vGUmI8XDmGPmM28tbDaO2SK4P6amyWiUVd/H/rTPXGErVlEX6SPOmLTREE6dAPEciuc/fkqTZ65my2ydiGtCzPm+WyEFI6NIErjMqsnGUtrebMinCUB0EJem2bWK2/Fx/Z6kYbRFbmhxDQ4JaPV72t+7xsyNSwTsD2L2C0wUGw+4q698K4fhTktE6c08YhbjydWUGICmQTagd0Sp2T/aDe4U5gWSU1rPEVWpzkIoSY3xXiD6LY8TpquTDeKfZ64jYloYTRE84Ga5cq0jXCBrrCqDyYFwe59Ba1G7HOZFqEa7LlUFK3QNWZ/uM/AV9WH5OqKhfOXHNoEXxC8EU298K4l7neIGHE1AFHc3wOcxQReR8vkPw1r+Hk+fDuJwWuzhFgrGwGagCpUYRUbGZH2R1gIQgncSKfLfKihWLdfYLW/2Ssg/q3vCZtO4mT/V+7SfWMJvCkqAODEaxm8ISWR8uno1LQoOo0jTzIzXzRkUaoE2IQ1STyzPlW5Hh3gvfz8y2tusgGyCEhHJuScaDVh4u6BkfDEGBsOhhJi4WKG62Fujgegl+T/2nx1nysiqNNpvTse+VCWGgnxo14IthO8G0boULSvbP1AyC0dqkKfHl2u5hW8LK7TbblcxehDcShqSUTD/pmZbV78CF92lJqrs/VQlPD6n9ITK+54PNu8bwPAmoxc+lkY/KEd30LhVwxaIK9Sy1Lr2Xe0jJyRuMnt+9rWJhAaZuDQZNyPeXKCH7CoWX8PzHtowlhvfHxE5BgfcFAGe37Nk3czR5myZaJBSFsP/XYJo9Q4cGA4imVdF7CaPNK0QhHXN6FVXtTxElZk1jmLK+zvbDcXhN51LKwctyPMICwl12z9uldjLE6Tg/dBcWRF3iePGuO7OwhTXxAL/Rh5yfNH/NyNhaxZVWmuq5CytShjguC9FzSZOISbcrvS6a40ktid6eZdW8cyUfjRYdVgtH3Kv/Ac84pcJE/aAWJRGUp9bsqtV+hccZUrzO44767AJW/oFItzdjCOwBqIBLKv8Wg6jLcvPFpGOY0HXwwg3HQZJPRq2FAItxl/0Vt+WF5roDCBbx0HHNv3C2koG0ed9clQN9uAfThb1zk9LbTyYGCkg+M9XlKj8QCGMF27HoAouCgUuTD0zdO67QloFr/dqxNxPCPXt6O4j1U3tDeHqSB3uOPz2SaKfRYyaGzuCEXuNSZEMuC+kD5F295FkRrKeurFwD3U50IacQ9X7v443FhPuyLopdanJW9KyqIqRYzFQEdc5f19DoyAtqh1M6guHQjw10P+LD6Hl8dZeggcbK5F+Mlox5NkFEVh1uHx7VOB8uMPuOPaSJGbkBf8s3JxnqCKFsCGlEyBkonldvoPvvRlA+ZTMsDe8r+37h3N8/4CtWCG2BR8Y5nyqHmgOSfvqozB8/ks6P2vYP2q7Bds0SSAPZD2WX53moDM="
+    }
    }
   },
   {
@@ -115,12 +113,11 @@
    "guide": {
     "title": "无人机的数据，交给基站算还是云端算？",
     "summary": "6G NeXt 用智能无人机和全息通信两个场景，探讨如何把计算任务拆分到基站附近和远端云服务器上。",
-    "intro": "设想无人机拍到一帧图像，可以先在附近的基站处理一部分，再把剩下的任务交给远端云服务器。这是理解拆分计算的一个例子。不同的拆分位置，会改变途中需要传输的数据量。",
-    "finding": "作者讨论了无线接入网、骨干网和计算设施协同工作的架构。可用的计算节点从基站边缘云一直延伸到中心云。摘要没有报告具体的时延改善数值。",
-    "application": "无人机避障需要快速响应，全息通信需要传输和处理大量数据。两个场景都要考虑数据传到哪里、计算又需要多久。",
-    "course": "一段数据的发送时间可以用数据量除以传输速率来估算。再加上传播、排队和计算时间，才更接近用户感受到的总延迟。",
-    "prereq": "入门。先了解基站、骨干网和云服务器的分工。想知道提高网速为什么不一定能解决卡顿问题，可以从这篇开始。",
-    "question": "如果附近服务器已经排长队，远端服务器空闲，什么情况下把任务发到远端反而更快？"
+    "sealed": {
+     "wrapped": "dta0H9fobWycmtfoaO6WgjvNZLY/6PtsafxOoiPWb5pT78qMWvRvM/TDUEpjLuIzwYDBSjfXVHEbtBsZYfyGbicq0I9TGE9jn7Zug7UA/rptlavCOjZYhfd+QPHpBSbtKfkHLLQ1f+NzLLkvyicWmYAXxGDGIiqrtBaBeulonlleTgpPZC1HlHdj1GlD23FzYW7A95Pcx9nlx/nN0uPb0rnt8pSGupSVREX7AuVY/tgHFsoa/5+B2KFRV89TED8qSYV3e6WJ3X/z9KiP3yExa7mqLOPd1pSq4GInJtE/Vo28Rdk5+sFjYdQzgAjSAqxcRq3MHIE4P+VuSimnRT7PV/mi/L6x9k/bWiqQPrNsFSjrJYuQn8rtw0DdNbGTXWzNEzv2PfoTBa7yxVuP2EfHjIApldvXEb6Qt9YOIeIzMtQPWJUGhoPoFR7YPpTSZwTUJRLMglFIslp/BwJoZRTeWgwzblEobtDtVrlbjaRxvotZ2dPfh+JsEIdLO/snsEWO",
+     "iv": "S1h6UJF8pff5G4LO",
+     "cipher": "0DC+XgtZSXC1KvgUrRkwOOZSbroawPy2JSWET9Cm4822bH8nV9JXZLzb0xYPTA7nB3N7eB/GqiJTwxEpWcFdlIyJdgsWah3Y9kR32X0cdMQZ2RcFz5v9HbLVQO1791BFZnI0wYl5mtpGYgWNdbcvMJplDrE8B456jS7WtAcBBByOYdSvwIYph3F0gKHAUb4ffyMKD3M9GKY/cG7C4ROlivvCA8OcvUdR176cmFFZmJqDtn6IP5ukLqVb+RfZuBiDCpmvOJuNq3IEuwTrVgG2ERcg1TNkWpvJOP0yTTQyTX3eUNs9Y54ZF8btjemA+2mWPpj6fZB85R73G5JIRYO+GSd8inno80km8Pm8M01dsvNOr2Z7O/eqzkqOb5nmDUSLonC+JEsZaDd9o8mOR8cSq5Ni+iP3XCvFAH8jlygugUdLXuQZS0T5k1q6C1sdHP5TWipdQKMoEsCyFcQLdarT5hLhjO0t+gcO0RPCL3HbkDKTXYS5ua/wiRfp9T24GCcS/mF0I7cGWLGnCNftpkvKDnkBnHZrC2eUJLPQHxu3fJq7V6XnCXAXP3F6QmP7CBfEeBWg7il6bH3mowEeEj7VlR8eo6oJt2aQ0Xv5UIEGXcGV459T7mA6iY5JBdXDWoCFQeolRchmCqx0onyd0ApLfBAGcjZ2ulNmHs388ZnKb6wHxHTVYeyoBBEw3JduZdR+6l063ZlA9nXdhRFRWR0hvRpR/A+5kyuLmgBLGObt7CoeaduUTp9njKzQSbvbO9Ag1PvrLpZAxhVLefDOu+WNgoE7/tB6DBjE9ydnXug/Y5aPjszKp4vcJxlKWlH34crVl13kEI+l0tJLSi3fhNGtMh2MJkQIE4HlOkYNLggBhwA7DS69Oqv+A99CLbiO4JLYSjUCfqeJ1OE//yITIFNbesWRNcU4pXUVyBOhTb4/nzqn6CY5tMK+uBGR4yoP0KpOLVok3mqiCn4muyOvrTN/aTdYe35J3ORDdPTZ3AhyGtrd7fn7rHjazmgnDvewh6+RVDiT0Yc/wpDhf/OaoiDLOF47Mtg4dQS/EhBKpxUK1gVtpMt19EhH6wMyD2brbJ2vquUrvRJEeyd9Ctkes+LFIDv1qOBxUhE0nxlHVsB9DjMp7GKm9bSQz1Ubar95/G52xxkE0ju/xPeSfhBhh1ffham80ZTqeMXM5ZYlbYlgi6kFEFR/3T07H/Xa5uxgv4NYN9N8TtQOLcvAGT+EV85CWDVakEVlcNPPIGagUpy2euvesKS2LjMeiif4wuzKJ4bAWQrMxYIkFU98bU3QEBuwOGC/uWpQhpIyyI145aVtsndVmQddJVIr1GKO27ZtvuniF/2MKUiMevRtma+rbAoen1cAhwEY+h1kiB54tHBalGg0GxezsJ1C8ubKw1iNBqq3baHmHjfPoE4+yHsWsFy4LeSaFOE4Jk0u71dt2TJbBe2+VXTbU10fsDYTZKHb/IKd7RicQAkH4vwn8k4vZyNq+jlFTQHz1psxD6HTMMH7qUPYWM/T76qR6v71BmM2CT1jrZHFRhd4tjJvbXRu/cNzyewQNsjLEDftgH6/552GFF+UFKjr+oKr2JYRokZd2Qo0mXc3Zq+3HvlpEFnZSaw/M5OrtBDOdQUQIxInfsqzyUY/BH+PKCgGccbg5DigmbpB0RtSnhXmjiRfkgBJ0RhkYRUBz+kuXO9XOOeGylYBn7YWV9ArEkdF4nUDekznb2tVitoMLV4p3bc1H/OI4dEYKl0="
+    }
    }
   },
   {
@@ -188,12 +185,11 @@
    "guide": {
     "title": "通感一体化中，分集与复用怎样权衡？",
     "summary": "多根天线可以让数据传得更稳，也可以同时传更多数据。再加上感知任务，留给通信的选择会发生什么变化？",
-    "intro": "把多根天线想成几条并行的传输路径。用不同路径保护同一份数据，可以降低信号衰落造成的风险，这叫分集。用它们传送不同的数据流，则能提高速率，这叫空间复用。感知任务又会限制发射信号能取哪些形状。",
-    "finding": "作者在高信噪比下推导了分集增益和复用增益的理论边界。码长足够大时，推导出的上下界重合。放宽感知要求后，论文进一步刻画了感知性能、解码可靠性和通信速率三者的权衡。",
-    "application": "设计多天线通感系统时，可以先确定感知要求，再看通信速率和可靠性能达到什么水平。短码、低信噪比场景不能直接套用这些极限结论。",
-    "course": "在线性代数中，矩阵的秩表示独立方向的数量。把多天线信道写成矩阵，就能理解为什么天线数量增加一倍，可传输的独立数据流未必也增加一倍。",
-    "prereq": "进阶。先复习矩阵秩、信噪比和衰落，再了解多输入多输出（MIMO）信道。初读时可以先看两个案例，暂时跳过流形上的证明。",
-    "question": "如果感知任务允许使用更多种发射波形，通信系统可以怎样利用这些额外选择？"
+    "sealed": {
+     "wrapped": "ECcGK+s8sYMxKCzGeTCNdlMZzZKIu1tnGgkyZmkYlHXWrR4eL00t5IBIvFr0N0Be7xLRnduKlKTWPV1YzDfWcUMn7K8uSC4dBVxgcXh+swpAuGNXmjigYhx/SpMAmtxm/zY9Yb/NWDqgmQSYlOg89e9RODwbRHSh19pV51BDZSko3LSb+eAJHFjBvbAfTEYhhZP0EXGPq/HcZUdTrOHNNplcroC4bI6uBQbrRU6dHbWVgkcV7/VASsd2Zi2nOhcyYqKm/Dv/2ka7IV+xlzWDgqRrh4b5JhALReOH5Mjnm+7eP6/3dTOkW0VgRIbazgiqYiYuk2oNWk1+to9YeIlHE+ypJ2oq8EWmZpG6Q7VwAG5+DNHLF5/Sz1IPDx8EsPpPlZ/9YMa9vdlxFzqrQCyYPx9rJsMtsUtaLnf2Rptxu+fpbgrkEnSMeWixzRmrPlH90B6sgrZKtlvGc0NuHu0ZO40vx9iywZN9YE2IctFd36tgA6y9Eo+yoqt/9+1wECCv",
+     "iv": "GXUeLy5BN2rvDUU1",
+     "cipher": "fsdB1vnFpgcma10tNhjHo2A1ByYgDMBC7cDxlWNE4G36N2vvPEZie7TjPTL7u0H66LSfSSFZ88CeICjkaKxoAY5CJHhL/qP879mKZfqTBPjQZodR9XyqTbil/BbUz80rmKZ4mCmNC/NLcTrHUDnz3IPOEFelPcqImE62gCQrRV+ibcjDjmSL6hYw0l0Nq2qyY+DmIW6ORBIBJeHCuE0LSonrJe60btKn/H53tX8HIAP7pDikQkRV8W7d+FmdUm4x1LkneTN6vYcYPUtn3lxghsZM5mZaT2lTUQnPq2qXWzO+O5mBmpmiQWcVQKJS4YsftmC0RZ4oBSdmG7fZKrFCtn32x7S0LHhDblgSlzoGZNrHzawygr2++uyAcxgqfRMzHprPDJKM2DNZlguUCIivUnntUp9SNLUICgf9kYdUjFFGbwL2IyYfQ9YSeEoqPUrEC2Wur/R75zjQa+tqx+6ltvxWy96uwVpbKsvRk3TrWIWJqgx44G4AprcuW+O9sXN7OaGrXEy5zsvNUkfa0CXX8vn1MIMA0IuAMO/fCd8EGGr8DH2ZVCZLcuvO01PIvjqelaAq1Sf4/cf/ceyECvsiRlmYC5pRT8JIRhKa1suPdtjKd99A7HU7+1eTJJkQ2BPf7ZlkQaEWWUsuOUo2htvFf2xo/81kHHHNRPwrsyNRMpYOMPvgskT1B64tMpdP1BBBYL6ZkZxD77iA4l9XYJ2QnOXpsVgHotFF5VdYjJvwU4fAUrBjV2bhVOaOokHxvg01zlWifT24QOjXN2fjDkKBdSHV0kj7ePOqJ5A1JOUbqYvHmehu3i6zWifbYIaigwZEa7t9s+suZUYdCrYjGbOHaG9ahud0ggJajEmgZzADpk6kXyQ2f6cz5p5hGYT36nXz6bvNQt+FDwVZCdiNOU/lfCO+HRJi+kXFDf4vPKsskghWNj+PyBvIGf0KWRgqcvBesBqPfYJEDuNdxkE5Uld7nDo83XNoBDnswG1NEnWDr8Uh0fOyhEzoaZNpsDVbQDobhQcvayxL/4Qz/J4GGL2qHl/vUXKQ9wWoLYLICV1GxOYn5aq7z75BMAbvVARmdMmkKdowJhzqMKMD9UPyCBs4gRGOilxQH9ltVqSz8bm8HEfnyRpXRJmMWnsup7YdTxu+pXFrdI4d2qrbylLhpjchXir7Y8desgksdzp5QHVgdM05XgKfriZ97ZXewY0k8or5Ojo3xx1Gd4+TA9dfohEoCmMgXOk1iiMRlyLEmkO638XY+8jphrOLaymjNim24zbUh52ekljkfV2rYJx83j7Vgmr3prho/0ljgwSWgFO3smA7/Dx6n9VjebtFZ3vhTB+Lj8HrE+KBcY5OTiMN64pcROWn+G71wlIT9VFG65qzUXrKtbOWzyEz6wn5bpK+lJ8C5T1T3rx+fPK7ZT3MYK4TlhFDBUmWlKFiUU8kh1txcZxGZ+zNWKozVbGmViorZxwvssChAJLJcoG22CBAStDpZIRN4mVHKfAnVqKJzjwUtMEBxJmfxhA7jHVOfcx6J2UCZQ8ZU+1UnOAB3QwMgDEcidiOdie5XVyG9KM54dBhVIGa1xicQqmlMQc68fgVRkm8lBPvhzqRRLiccrRqvrwWNIG4XUZCOfFoT1cvrDcmRYnl34sN1Bo/Zhb8cKjltzyD/KDBM7aLx2KpjNu1ST2cNh1UKuBu3CG/ST2RtyxoVJW4ONXoWVGUWQzhpgaODOSWwUxdBVpZD5rq1abDeVm3SHwvh13hnzDrhlwfCJY+9241jiQkyjgicVlDXNi4kmiW6N+yd86IhUO0ceDDT4xJvPfdKkR1/OT40wJ1UbvkgRnKIofv8mq/t4J8jkUbVFPINmNBZ9ZyjhysiCa0Zc71ubpx+forQuPKcXB6NSdxr7xQ/tojv3BEQQwMfa3L7SJU9lUDDvSXRcPAVjYAjSVBqXEQS2iLDmakZAOUjwt4przogbH6IfYVWnqnMav6Aw=="
+    }
    }
   },
   {
@@ -249,12 +245,11 @@
    "guide": {
     "title": "多目标感知中OFDM ISAC系统参考信号模式设计",
     "summary": "提出一种用于OFDM-ISAC系统多目标感知的参考信号（RS）模式设计框架，通过优化RS模式以提升感知性能。",
-    "intro": "通过设计RS模式，可以提高多目标感知的准确性，减少干扰，提升系统性能。",
-    "finding": "通过理论分析，证明了RS模式的互相关性与频谱峰值旁瓣之间的关系，提出了一种基于旁瓣最小化的设计准则，通过模拟验证了模式的性能。",
-    "application": "适用于OFDM-ISAC系统中多目标感知，具有低互相关性和抑制旁瓣的优势，但需考虑实际场景中的干扰和目标分布。",
-    "course": "该方法与信号与系统中的稀疏性、通信原理中的多址接入原理相关，体现了信号处理中的优化设计思想。",
-    "prereq": "通信原理、信号与系统基础，具备一定的信号处理和优化设计能力。",
-    "question": "如何在实际场景中进一步优化RS模式的旁瓣抑制效果？"
+    "sealed": {
+     "wrapped": "NyNSiMO65D37nhrmHYmkkXbo42ukCIDuD9mIV4HjFFrS5nurbQ5qlJ60dwVk6PQPanm7iIw7pjSqc73ZQvN/eyWRc0ETDbVTRDdxvSfQ6YbbA9UjAoYVxGsayaybH31ZkVPXSBeUsUHDVlReZZ+rWD6NuB6sDZjjI57xsdybqWxxpflpRITkcCxyQicHyVzwxMHxBZdN3JEzejNZSEf99Wb7KbFwd3bjoSv4xIMPYzWiAyHebhmPk3yKiIbgxvDQw0Oed09nY0qTT4rhNU2MUG29WFLAf+GysOSAuTZ7fYNnSkP9UCwqTCapWsdIGCJyasNLtXG6tnQpDzbIL57dUJjFpFsWv4e6xxxIi8uUmU1m5feFH6e/PIW6X5MeTWU60jz4f6mdDt/4kz76AzLvbChDtVpjfJxtYS8pp4lMx6x63lDSGXizydKooGu4vy0tVibbkdRvGw5MZIyz+Yy21rGx8cGDkX7vlDyGawARVoe0QfYotfHmaLlc/WzOvlxw",
+     "iv": "SIzLdDqbFHuT/YzJ",
+     "cipher": "x5uM6RDrzh7HShtplbn70DIMCWlvlFxIBn/9ANMxoplB6V0znayhIcBHP9bsJE1mjY0v+q1L86OY7JVTVwi3kT+tG1zlICwYIFOueoP1xvwLuycd4hPmUPH1O5ynEAgjdTlZWsv4Zvs8jn1uP6hoxiOOs8LFPNIMOj9wXboB1gKnK0bOFAgb65BrZX21bxi4Jd7pXmmUrZrGH5DuhKCyJI5a+6pGGY2Za5ZswBuqJEERrGDZd+E5c69enThHDEYotq0IpSCkNBUOUK5Hxfcl+Ca0PbhryJqQm+ulI4c4Uz9Z+KDuvljl7KugMQgkCiSCwI1q9iWoNA2hgQCTwmmht7hWQzbdDS9YNcf7lrLUNEXparyHyZf7JR/Ywh24v3HcN7O3u24U/iQkOgTKVLS2/OWHo6KgXOBWRfRsBXPgE/NKco8o3XVnEzIJrrUC1Nu54A2v/5zn1oGd0PKh9UAqVSO4O020a2DmbAhywqR3ibDlERzhIt/cNO3jeWO6lzkY6VbCYAkl21+a1d0MElGjQNwUFFqgO0i+waZqHPeGeKJpbQ/ZH9hAs/B2SExkT1rDVdIi87rkoVkz1mgx7JdTH+DrF2k8VodJIm8ujqAd+L7ZAnFB2uyoO9jQtkSCwiluMz/evWc422NfrHhfh5doD4KUK0T+wWG/ilMei2NWQ18FTXzzkOLHlcaOSReqRxfV4ZR/ldjLg2WKivImrVnsu5wlOoPWlwE9zFf1PR55DkxNCb97iR1bPk74qAYRSua4AqCmQG8RLLSHtRNYQ1ymNlaA45wlAf4cMs0fB/9+6fXQggOmZTksmWgwD3lpCncF+7cx+msbKseCs72aSiYMLp84+MHH4dadEF0Y4FOKBwrMAYO7Gvk/3CxRrMIbKtPs6yETNaME7Ltf/hnejLy53H70NLMbiolJt9qrTufvbkNo2atjSqluxIGI8UvoVW5tTwx1RbFgk+KBtOpf6t4eSnqu/heACuSZ1snnLtyNWE91w/lckt5bMkbBKiTFX725QX53I9PN0EYegXNpcd9fkb4DYKnGSSDGK7oiJma5GJsAUXebIuDbhrxAufICPEa7+Bv1froFAs0NT8pOOsW8PS8GTPEQaa4BID6Xd0FSo87aBkG1+z0klY2qcYv2Jw0mX1czt1APnsioHqHkXrqcz7gNCOV4D23KJdkREPwqTSHKzO0q7uEhe0V2hJ0L+f7tYPihm/b2jLdnD1yt1LRbR43PlOHkSbOp1bXOmu11566m6QhcKe9cM2BYfvzxV1Upc8+NejpihzTp/t0upfNscdlOmHYvfbSxpt9Dpg+zYBbR6wfGyNtiRCt3XAN/BWtQtToAdpN/T3b5zU/BCxznr1zjMv1jgU2iUWsNt9sCcSjADRx0ag=="
+    }
    }
   },
   {
@@ -423,12 +418,11 @@
    "guide": {
     "title": "怎样判断无线网络的 AI 决策是否可靠？",
     "summary": "视频突然卡顿，问题可能出在调度策略。论文尝试把学习到的决策转成可查看的规则，再检查运行时的行为。",
-    "intro": "设想手机播放视频时，算法要在清晰度和卡顿之间做选择。研究者把强化学习策略转成符号规则，将实际决策序列、奖励和可信基线比较，再尝试引导异常决策。",
-    "finding": "作者在网络切片、大规模 MIMO 调度和自适应视频码率场景中验证框架。在论文的视频场景里，动作引导让重新缓冲时间减少超过 30%。这个比例不能直接套用到其他网络。",
-    "application": "可用于检查调度器何时遇到训练中少见的状态。效果取决于基线是否可靠，以及场景与评测条件有多接近。",
-    "course": "把视频缓冲区看成离散时间系统。下一时刻的缓存量取决于当前缓存、下载量和播放消耗。若平均下载速率低于播放速率，缓存最终会耗尽。",
-    "prereq": "进阶。建议先弄懂离散时间递推、吞吐量和时延，再了解强化学习里的状态、动作和奖励。适合对 AI 调度感兴趣的同学。",
-    "question": "如果把奖励设计成只追求清晰度，缓冲区快空时算法可能做出什么选择？"
+    "sealed": {
+     "wrapped": "UdxxDnQ/1J22Vk7CZG6W1cpjmrHiFnNUNdpfl9MDSOBHq6o95gIq61O3nGsL3bEcIQSUFDLbiRr3burhJR8SMbF/Vv8Ccll8MMnywejVUpIqrRzhAzDJP1Odnon90sbF1S63x98Zz+qoDSeDt+PR9MpcnLlUffsUgyqozt5plpebnPwr8+39/0c144IuNz6r2UQHqBBglOAlOnpUrDlBit6/hjuclcKTfJgg8862UZD/2SZ4tFBCfQ+uQrl25Px3tgRcZg/AJgPiCm35xKi5yXNSgL+0ngBJ1pc8cSeIyCiTl8bY8PhCHD9xZoX9Wklv0uIXx0dpU+L3BSe5Txpg4lcLO6TIbq7JCAtNtHbtjjovqLuR8+8m76Ha3eHnO64ddFnFEJ4JjcYcI4J7oRGfqfUV+gDbiVvNlb3oX9/aqoEEVQffhGcI3pZQhxgSb6zm0Yu92t9p3NK6mUjN6XdFFA4jofHK6N7oEhaKS9pf5ttk7rWLf442XAXukd0eycgl",
+     "iv": "8iSZOW8RdF1Lhn1Y",
+     "cipher": "Pko5jrjuieU62qoGZK+s8/ewccp+ZXIRa2QJTe4IAd8ffWlMR84XJOugWVgOmHIWIJZKTeYcRWMA/I72LTuO3n0WhMnUdGk1r5SLJvbM9IjOaLOKW2/wVJFnojHOMBG80mVLIijglTGQSDt9RWoJtiHfS4TlGE2vWvv1Tg5oWi90nVulUBnQ5xXMg+T/kVBrbTF7KS9GZ0oJCVxSwQor0dfCDJNXUrgxBLek9J11hRlHxMa6k6kN5NuZuoM3JeoYmFH9mU4LZE490RA8EydcZXVxFv4RvIVBo/vvVEfgIu12BfOO11PpTf9AVs5tKfHI+mVKv9APZaUHAR2I+e2uYPISf9T85djQYg+OnXcIar7UbMBGtxRAaKDFu5xMtwyowxswDKL7oaFng9rYikhBn6Jgoyz9WTbCUgT/6DLSgac03+cK9wQjw4wSZSZaIkyMaVcfwQAZ44he1yAfTQCYuWnEO7TTWHAVSiee2i7qcAkzdmuYHPF289F9Wo1wz5c6f7ifDNbrm9ybsoFgLcwbZ4OfAkGJQQc7qjb1oMaRSpWnxJ1EDgrE9+l3FaV/kD1fuY1w5qOVRgUCeSGp6gS42aUfQu+Pc/OvI9rKENS1D0WzzWJoIROnhj6qoFBUQUdEqLiqVnZwd9ADKlio+NR8+zFYvgMbOYhVa5kLzAowBpM3D1FaKLbXtX4bwwcerQJr2iLtLs0F9JZE5PbnyGwqKDUMt+L30pN5yaj2q0HbhVMlxRfoqqmMJhYDWLCtzI5fD4g7WkyI1qyDS+ZAB5+BkO2jdlE6sUP9hWgpHYWRjexLcNEKVSkZ2k25LmmczPZLBF7KIGa3hv80+zLsGwQLSaF6dzf5gjYeK0mXdXLUbSD6Sy73Mam9rckHdquTQM83/KjpA/8vtLCUlltqd3lmbfCjIF+KXPcuQUqwA0dnbeewBwHofzmuF+pL8JPnIoAshN7csvb2NPHqp+iqgJ50/OSoNzSPM2wTTrmj3hjOKCattsfXZ8fkAyhIBr5SIeuDp+LIoZKVXo2YpGLjrB0Sg40bZ33mYqOlSlctK+V48YjxkMYZg+yj1PtNrsqyJI/T3I4cpJ5aeu/Iw2fg2CML7ncjuHYkvN5RfqvGSsYaDyh4AHQ/va1pmQ3KPQfu2nICchFMRu9I7ddlRyh2udxMziqBRJ/MttsNgTQ7O0uU4igyOLPsTn6AKfVr0WgDpTRdW5bHiFFtNVzlDGhsLUHrkLIU5vf0CqA1wsPLneljvJKJcrADq42ozwFZ1tgsfELGnW7FoTw9jAJeiSTcQGx+ZmzrrKBg1oXjfLiUpsH51SA0PDRWCskqdEWtj939zoQm/9LzYEvOlevmtTHy2ne8bq263mV4vjY8N1rcKL9uyRNzWoYNlU65DQwU9C6a5w9EpUGInzbyFdDsj5Ryv64dvF2ZmYTWXB5qc7zO5Mpcun3bbm8TStLP4+e0QEOw6DqQQXCnNNNA75jz44EaAkKjvjSYdEfXAXBSsxMkM0OJs1dO+zAK8Ve+CGB9Mtn4sw+dgt9gQF9LWL4k0SrA6CXIuNPo9ZU+dI3abvHphHiYxACdjBe5JQxsmHqu3347E1dXF7kJgcCL+3yEIZNy2kkMm8mTMCSGo06HCSTokNrhwMk9Auky0JTEj5cygROURcIA7hj8YEEK2QPP5yJopB6TfLezqdSTwAEbRahgGy2ZKWm/h/OuCg45t5vm9ZBFF175klfNTtkmAlgAF5rNkMqfc+Judmfqq5fSW8nKq87+gy2hRluRqKmT"
+    }
    }
   },
   {
