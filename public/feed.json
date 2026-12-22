@@ -1,19 +1,43 @@
 {
- "at": 1797886619032,
+ "at": 1797919683567,
  "stats": {
-  "arXiv eess.SP": 15,
   "IEEE": 0,
-  "arXiv cs.IT": 5,
-  "arXiv cs.NI": 14,
   "Nature": 11,
   "Springer": 15,
+  "arXiv eess.SP": null,
   "Science": 1,
   "3GPP": 4,
-  "华为": 12,
-  "Ericsson": 50,
-  "Nokia": 9
+  "华为": 13,
+  "Ericsson": 49,
+  "Nokia": 9,
+  "arXiv cs.IT": null,
+  "arXiv cs.NI": 12
  },
  "items": [
+  {
+   "id": "arxiv-2612.33688",
+   "url": "https://arxiv.org/abs/2612.33688",
+   "title": "RFSoC-UE: An Open-Source Self-Contained 5G UE",
+   "date": "2026-12-20",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Qiang Liu"
+  },
+  {
+   "id": "arxiv-2612.32429",
+   "url": "https://arxiv.org/abs/2612.32429",
+   "title": "LoWiLay: A Software-Only PHY Overlay for Wi-Fi Range Extension",
+   "date": "2026-12-19",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Anatolij Zubow、Sascha Rösler、Falko Dressler"
+  },
   {
    "id": "arxiv-2612.30137",
    "url": "https://arxiv.org/abs/2612.30137",
@@ -120,7 +144,38 @@
    "topics": [
     "通感一体化"
    ],
-   "authors": "Yan Kyaw Tun、Kitae Kim、Gyorgy Dasn、Nguyen Van Huynh 等"
+   "authors": "Yan Kyaw Tun、Kitae Kim、Gyorgy Dasn、Nguyen Van Huynh 等",
+   "guide": {
+    "title": "HOLA-DISAC: 分布式通感一体化感知与通信",
+    "summary": "研究多通感一体化基站协同感知与通信的分布式系统，提升目标检测可靠性。",
+    "sealed": {
+     "wrapped": "ZMiJSYk7I9xrVcrng9gHza5Lnk5Me+Tcsh3Ppqu6gmCAExAQpNC2u4SjJodw0ajAadAe/0YO0PJ+ogLqTVBtWysR/u1W3JMQtmfTv5E8SumyNcbKYkTtuZPp5aL9d3K07X8eZHFn1jJ17D59ZyEMPQ6UZR5qOhg6FfqCu+nCD4eMdI7mL6q3flGTO2eUKbadow9lU3lf+F/AptUbeBh4Skt2ibq76HgKXJW9aKQC8L82V/N9MROSj6GmzZIcMIxOpLg7ESaysam7+O4fAOt1IzqbpnPYQPyu35gUvYf4QrAtGIfDMAs44AUUo2gihXzoFGv7Ptb2gaI20azgl7YkF6q3fLcP5AyOza/fk8jLRbvG9N+S3/+hLHz1POA61QuVeg4ec0bezYknH9D/zTNJTKxxPlZOdQBLzFHFb4avNQndvns4QE9zMWipdK4TOxUi0Un4lKGL+0Cm2WUvn/xuKfVWhumKWy/kFkT9zAaDDy2Wza2CZ8/G0eq8AcQguB60",
+     "iv": "kwMyvrIoZ1VbM4YI",
+     "cipher": "ZequdU+Y0CcWATqLpCucO4DCrEDPXui1ON5RFrm9CL4Bcmq1eDxPPonhZwBoNySGvCiPbYeE5xvv/z2qoWo/YsJsEO4HgKyFie8lF9Qkk1WPLMEISiN1Wf4ZGrX48C+wl0GCnMKkRKj12e4qzCXEQkpgE5Z2LPwbFUk8IoaOIPEwYLESCphsC8b4auOn7gWEuR+BkcOSv/hLhtzZKH8rqzbA5hQI5Cejr9Um4vBo4g9W5bowqaaLWFYN2x2bNEiV+9dr7hjDfGG0fg2/sHzLpBL7quJ9ANYj0bQfSxFVVVYgMxVaQHQ5yNSbyZgdo4eDpJiC5rzStFbX0kaWgaoFORMYlHYDTpBAbTkfvZ1sL2cPMk5ibGoYu13yXgRKTQQtcr85Vz5IIXVsEgklRJ3ycwGzAJ6bep6umwkr826v9Wza6wB9Voi5lG/FGbtQF2JI0wWeOl8k13tSZekuleoGfHjR7h6UIHxmAY/u1dhi/ZdDHtZ+StWS4cMifUvLC4VBs8P/WLPLvgmkI6XmX1xxvGGMvmywU7wxAJUH4AKylY3K3YEP8BUapdO3cFljNREcv0/c/Cdb9lO5I4H4utSoXMLnLXIfyUUqSHjVGO+PooVOTqahSkeQ9cyQHold8O3WrU9YUIEuHor2SJgnbz4sllIftMQhM0lMjJ0wdDzEOPbmYpxJFyR5vIjDWwDlYe/sdkuf9bYVNCoZRK6/5gw4y7ul5BEYmE896FbEmRweFAejFtR5PyNTeu2JuofS8Q4wPfnGCaR8muosBXcz4T+WBBsZ8DcCPL41rZSI3Oa5I/LQrsSjoui3uJbQw+iTBG2HgYK4AubfGvL7S2B7PzSc5M7CcHd3TULsaWpCffIubiRPq++bV8GQhDLvwFY74dwXgHM0YI9kDOguEinHVZ0TPEq6U/Huh4yq6QIAyayqn8Mtd1fBoEOJV/tAV4GbabFXEeiAusoC7ZREyS6JPpFuEAmHzhxDDY2xcdjbN6RV/YeovbSLXXdwmfb2ih/pNDv532fY1ooouDPHB7XbfdKOcQMGVQvMR1rjxXBSWxRRndirE07uOF6Hpc2p/6g7V/t6Y8Y0ccthBVMEXvvVeTKi7lGctsiM6NZa/ZnLCrex+dDpDrGw852qQKIshglx3a3iZpAi50dpaOhcThf4IzZGSF5HOoyPlIqRHbFaWdbo4eBuleV60P8BI83cO9gnRCHZ78jYols8p+zJ47Yx5CQG16EAgq6NmMEJeQ33kJtOu2yY4wH3NgQSZyDj05S6JDfQkSEZGRRdNKMfSgb+3obeH+Ev5rLiHmzv2mpnEjeHLJTGrFNoJ0R59NIKd0t7VVqOfhAyoGEGKfc+mrPgy706hRMiONW3BJJLmc7WP1os9qYc0Opsgnms7+I7"
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.31445",
+   "url": "https://arxiv.org/abs/2612.31445",
+   "title": "MIMO and Beamforming in 5G NR: A Systems-Level Tutorial on 3GPP Procedures, O-RAN Interfaces, and DU/RU Design",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Gabriele Gemmi、Hithesh Shekar、Chris Wozny、Tommaso Melodia 等",
+   "guide": {
+    "title": "5G NR MIMO与波束成形系统级教程",
+    "summary": "介绍5G NR中MIMO和波束成形的系统级实现方法",
+    "sealed": {
+     "wrapped": "Ob3lmIP+siKwm8LtO7b9fEEvtDSXCjep76OWvezHXHXhuuypiBn7HXFKJ0t6QWJdrEIk93duOA5faQzWDM2m5SXF1RD4F+WS2KiEi95TS6Cp1tMa/2UkxRbBY3fN1DgcD1TkgHf0ohAbLfdozWnEjQhAj+dzcf4bOc/1iwBUw2uLqKsIItuO/h4Ls57w4dGfw7srF2x4SX59pbKRYiTpRl04MokgBmFKZSPvnLxLlD/+Jt2x2E3u3p36+NVk7tb0IYMtccwJNZsro69TYKJD835G3SVnELsofhN0cymEobXMLJrHLAODV2iW+4yUgzrlWsu5YINNM2TaiMBwrR6TFNeKqs5noBLQ2r/g/SuSSB1zB9LouAwixjsSXubBdjOXBqlJTt0d/Y6JQoT+DmZ48/460rI7x1uxO1jYUz9bEuMYpwOhcGuf/Av6hkDEd3miLbP0fHFu+8HIio3FZ2lvXVEgCJOiUJMwGIjHzIkElUCltMHJcbpY+0XrvRHMxoin",
+     "iv": "t+LL6efqTkt2jVrZ",
+     "cipher": "cbHj9nx718UCXtwyU6/M7MwiTgfifc4cDqxTxzkSmoYLoLyw83+T9whCSZPsIIJwqgjYA7QVSTjN4yjZ74WqJX0wpNDmYHOte2i5/qc3RrpQ15ScoXP3OCeDoqVO4nUH6wuRNsl5laBPU1eTz7puDjlOAVV5n+oDXM4SoUv0BedUBAbOYJqqi7STznzZ2wC6/4iyYFoD4T/zO3rHN9UHX5v61++1kxV+30TQxmmnh4uzYhmETCwHi2pBs5AgTJstcrQi7tS0T43bMRJSV1jCig82UKHJsMnoS3l7I3ua1VcuWnSic+5ozu+e2BFH5qQGbYoN57ReytNXU1HEMdJijR8asLWsyiGhziXREQRIYOnbnz8JCVdA/Iu+1iDSFQMID4Us1RTFnp2sLmGI+RQ+cWl9+naKXQP5ywBiQ2thJEplsZ6zTErl+Yiq3xqHO/6T9hAHODhiQ7G8vH60ot/Sd8THaXUbNIytOe6/8yzJoz0wTLrvLQHs7AMwXMyX7z1vDSn6j8ypAe/KGfvOGW+z/QdB4vVEDopU/veCSS4H1bcKfV05jCuVWflDDx3MlLTp/Pz+N7P0uOotlVQIplaSQE8qT+EE5/SEO3lA2v61VdQ7Bf/ExRuUvus2WTvA0gzJhMcSCX1KDySzq+KD4pW+jbwKIlTBeCby2D9bQyNJYLN5f7gqKwav+fMCushKOptq1+D/8T38GXYTDmSr0+F9Ufqtf8ZNJyh7YvPh+aPzZ/2q/B6a6ACFcleNXl2pd4AQOMEYIEZmS9UW/o8WOveUv2FjlXzwF6muU6fTZ496/YW760SWGa3Fs/kmL8mS1BQV1fmyXKlQLQPSXGgKhVsBZKYRi5PzC26brlpk51A+oHU4VohauoMUaWATO/Y7NapJ/637fvN/0ZHs9BiQ3ppp/6iR7lwbhhm98cO6f3R7C2qlWHOEkgkAZrFGgc5WB1FK4na6s0LNwBmW2n6jjxVuW3d3LEsDL/UtVNs0e2RRFkKwgBNcgKgKd5M5OD+RezjjmvyOOzy9uBCW0w89wD6hHmuW+Un0Ryal123IaUfQ0c5EyYVLjDsVjG0="
+    }
+   }
   },
   {
    "id": "arxiv-2612.29171",
@@ -644,18 +699,6 @@
    "authors": "Bhaskar Mitra、Soumya Kundu、Stephen A. Mock"
   },
   {
-   "id": "arxiv-2612.25441",
-   "url": "https://arxiv.org/abs/2612.25441",
-   "title": "Bias-Aware Uncertainty for Doppler Weather Radar: Biased Cramer-Rao Lower Bounds for the Statistical Moments of a Gaussian Random Process",
-   "date": "2026-12-15",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Tworit Dash、Alexander Yarovoy"
-  },
-  {
    "id": "arxiv-2612.24547",
    "url": "https://arxiv.org/abs/2612.24547",
    "title": "Four-Element Sparse Arrays for Indoor 5G NR AoA Estimation",
@@ -728,30 +771,6 @@
     "无线通信"
    ],
    "authors": "Peihao Yan、Ruxin Lin、Qijun Wang、Huacheng Zeng"
-  },
-  {
-   "id": "arxiv-2612.22506",
-   "url": "https://arxiv.org/abs/2612.22506",
-   "title": "Coupled versus Decoupled UPF Anchoring for Mobile URLLC Users in Open RAN",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Felipe de Sousa Nobre、Flávio Geraldo Coelho Rocha、Rodrigo Pinto Lemos"
-  },
-  {
-   "id": "arxiv-2612.22019",
-   "url": "https://arxiv.org/abs/2612.22019",
-   "title": "Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Panagiotis Kontopoulos、Ilias Psychogios"
   },
   {
    "id": "doi-31302e313030372f7331313237362d3032362d30343236372d34",
@@ -1086,6 +1105,12 @@
    "date": "2026-12-21"
   },
   {
+   "source": "华为",
+   "title": "Huawei Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP 5G-Advanced Network Infrastructure Solutions",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMdUhBRUJUM3QyVllmUWlMVkhZQXRYV1RCTDk1b3JsM0dfVDZZaHlJaXZTSXlfMnRSQ2hfa0l5R2ZzT283R2Zrd2VzRW1Sa0otZHUtTmJtZ0Z2S2I4clFjeTBPTQ?oc=5",
+   "date": "2026-12-21"
+  },
+  {
    "source": "Ericsson",
    "title": "Telstra: Advancing network autonomy with 5G Advanced",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iQXA4alFuZEhwdUNQcjBpcHl0eC1KV3VFMi1id1FESk9yZGlrWGhKdG41dUpUR0R2Y2ZNRE90OXl6dE5DZjZDNnpCcnFyMFc4ZXhIcDFqc21NQ3VTYVMwWk5aOWtXWWhtcUltNVh6NA?oc=5",
@@ -1131,12 +1156,6 @@
    "source": "华为",
    "title": "Real 5G Cross-Gen Experience Lights Up Africa's Digital Economy",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Nnltb1dqRTI1aEw3RUdPMkd3VlE5QlFLZDJqT18xRXlHOXpST2J4djVHMGstY0NwcDVESTUyR2o5VHh0NzJOOC1ZcDB6Zm4tdkR4RUx3TWdCRW90OGctdU5kTldUZDhyUVpXUTZ3?oc=5",
-   "date": "2026-11-18"
-  },
-  {
-   "source": "华为",
-   "title": "Vodacom and Huawei Unveil U6GHz Innovations, Building a Solid Wireless Connectivity Foundation for Africa's Digital Economy",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbndJUGpCblhxcVBnWmJyTDEzckN2RmI4UkRyZG9zRVJFcWZkc1JWaDBTT254YU84MVY3d3RlWGpSZnB0Q0xpYl9tVTBqQVBNZG9WNFR4bXJSSlBDVWZxMlBGbG5GWW1Jc0hwQmhEcmM?oc=5",
    "date": "2026-11-18"
   },
   {
