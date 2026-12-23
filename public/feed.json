@@ -1,17 +1,17 @@
 {
- "at": 1798003798822,
+ "at": 1798051884249,
  "stats": {
-  "arXiv eess.SP": 18,
+  "arXiv eess.SP": 20,
+  "arXiv cs.IT": 7,
   "IEEE": 0,
-  "Nature": 10,
+  "arXiv cs.NI": 12,
+  "Nature": 11,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 12,
-  "Ericsson": 47,
-  "Nokia": 10,
-  "arXiv cs.IT": 7,
-  "arXiv cs.NI": 11
+  "Ericsson": 48,
+  "Nokia": 10
  },
  "items": [
   {
@@ -118,6 +118,91 @@
     "无线通信"
    ],
    "authors": "Masaki Nishimura、Shunsuke Saruwatari、Yuto Aono、Shunpei Yamaguchi 等"
+  },
+  {
+   "id": "arxiv-2612.37705",
+   "url": "https://arxiv.org/abs/2612.37705",
+   "title": "Propagation-Guided Residual Learning from Sparse Measurements for Indoor Path-Loss Maps across Unseen Frequencies and Antennas",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Dinanath Padhya、Pankaj Bhatt"
+  },
+  {
+   "id": "arxiv-2612.37699",
+   "url": "https://arxiv.org/abs/2612.37699",
+   "title": "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Adnan Armouti、Rajalakshmi Nandakumar"
+  },
+  {
+   "id": "arxiv-2612.37367",
+   "url": "https://arxiv.org/abs/2612.37367",
+   "title": "A Novel Low-Complexity ISAC Beamforming for Multiuser Massive MIMO",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Pavan Kumar Gadamsetty、Le-Nam Tran",
+   "guide": {
+    "title": "多用户大规模MIMO中低复杂度ISAC波束形成",
+    "summary": "研究联合传输波束形成以实现雷达感知与通信共用资源的多用户大规模MIMO系统",
+    "sealed": {
+     "wrapped": "MtNk4awnFb+YAaehrdyQDlwbOHxbBLh61kwV/PW3MX1Vn+Ahj0DYEkQQ0VkpRKOEMDBqRNKqNwxJLb1HJ0Rh8+y9UA/xkLVOYTXxM4fg9D7IyvV02RtyxDn1S0rUhEXuS+WnQCo9+oUncdaHqOxoHJtnHXDeZje8HRWci5Yf9xpagVMJMdqFDx1ciOuDAol8CnwBYp1B23DUvHffxm/t/V9+SmiPhKGbZUBowOPp/xQI32CSIxjsywynFg6jTHIdjvS8lZJ5Sq+Yp+snBSAqL7X0FZhPLLZ5IkqAKyqkl9LQeWHwOibVNaFipAKYQUWTR75a9ts0TTrBRIIOAKV3D2o0DOAsxsSpJWkZPkiU83DtHRD6jetpoMGUcdWQ4RiNcdkdnNhZWRV2N+39d2fv8oCiGL/x8z5S3/MF5oc2Ubpx8lFM7Ygts50LwG8nz5SzoXRc/6GWqE9z8dujoVrTOU1cyhUEoLthxx0QZn//suCJHrfvSSbrIDQnW23cRDLD",
+     "iv": "6tV4VfMkHqXmo9sl",
+     "cipher": "4ryragz5YBSln6vCE7Bp8ZBkwSQ4QBACFzyR5TbtcGal4xUWTWoJyo44KjoJ+GvAgGZqiKrURWVWSNlP8AiaGgzSSRoRCkjx6jhdidx0gBpzD+kOJecUWUNZ6flJbh/5JNv/3LnES1Qk/vJ3rDT+lt/tI5D94eiwT+IpoYV59C/PvXWyaErAdDWVPb8+oao1i7OE3PgOtUTyGQaGPqrA2gb97Hcq/eAE8ecgTJ+9un3rRdC6tUpgMFeo/hjN+M1q1G7V8PRWceUzDzCSOzK97ReAI9u72J/BTHyQMCMTFMkKTpbjjwEZq5V2tGGTnN7HyL6HgXf/oJG/EpbaSgPF7+M/WGSpgjcZQJ/CoIqCx3HR0zKk5lt1h2SF1BQ0gYXHGAPhbahkKOK/DjUbHd+7Qhfsny9DK82g3YgZ73nkN95/KKKeZqcC2m8AESPEBBEbEGwaou11eCVJSALLoNv5hcEPsRh+euG7XBnNWYBs6vyZmBHynxsfDFnhGNpjakW7I13O4pym/fp+ICnrQ7IVqJrc8bA5J398NDkqqTYBI2OUm8WgIiKox2PJYisvWjrpwaYcpVizsN9/C1ZhHaxzaaqEQDmeVf3VBMzeEDFLjltP3ox3GOCkZaipyUD4u0C+/xNUCdDkAOyB9iXCQ2bqnV9tnEVZrYlqRNyBM3vvywwY4jvWTthmip50KGqveDUht+wzpbKoBn2oOby9zxGpCxNOrXRTibXxqQiQzkFo171lE5H+jMqJtFfJ2/A8xhADteVcha/VMlb+kxOJLpagGG51+mXdkTvAo9lHQZPkJ4FUd4wCr7OcfcTpOuFqax0A5ojBqMGUxZXheUuxmoHIBhia1fn/8IeLEXsh6pGSTuf6AXTXbj3gIVdTu7DqPoXIMNQwXcmZYO2cBeVNPDKv6WXjdtcMXdCsrQP3lMBmnTqiQ7AlPBUUzLUgTn8hkzKGu72CtDoJ6zw6TpD9OsfUwwMby85xBBx0l0EFQKQ10jppC0V9FpkBhwz6gQ4e5v8N+7ZPokrJE+qHlVn3l8/u2VS/yhoz8ah/sUWZPjfXFkdOS6IfhWN+xvcbUaIdlcpeztOrB0vjAcCB/j6umrBeyaxVtj2zOWIX5BpzUkqfOyZ3QKSH1mXLCLWiPk0oRZWONPtqd67uGiXZLhhl23jvqIeJED9Y6rimeepNy40wanZuZXuGSqj9Y0uIppHGT0m2BSwx+bTeISBA5urRUSYI"
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.37256",
+   "url": "https://arxiv.org/abs/2612.37256",
+   "title": "On the Performance of Joint Power Control and Distributed MMSE Design in Uplink Cell-Free Massive MIMO",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Meng Li、Le-Nam Tran"
+  },
+  {
+   "id": "arxiv-2612.37468",
+   "url": "https://arxiv.org/abs/2612.37468",
+   "title": "Conformal Packet Delay Budget Estimation for TSN-5G Networks",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Gourav Prateek Sharma"
+  },
+  {
+   "id": "arxiv-2612.37316",
+   "url": "https://arxiv.org/abs/2612.37316",
+   "title": "MERCUR: GNSS-denied UAV Network Simulator with Decentralized Time Synchronization & Doppler Effect",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Corentin Gautier、Cedric Adjih、Eric Todeschini、Emmanuel Baccelli"
   },
   {
    "id": "arxiv-2612.35503",
@@ -386,30 +471,6 @@
    "authors": "Junfeng Deng、Ziwei Huang、Zengrui Han、Yuan Liu 等"
   },
   {
-   "id": "arxiv-2612.33291",
-   "url": "https://arxiv.org/abs/2612.33291",
-   "title": "Gaussian-Approximation Versus 5G Polar Codes Under CRC-Aided List Decoding",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Giorgio Taricco"
-  },
-  {
-   "id": "arxiv-2612.32429",
-   "url": "https://arxiv.org/abs/2612.32429",
-   "title": "LoWiLay: A Software-Only PHY Overlay for Wi-Fi Range Extension",
-   "date": "2026-12-19",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Anatolij Zubow、Sascha Rösler、Falko Dressler"
-  },
-  {
    "id": "arxiv-2612.32276",
    "url": "https://arxiv.org/abs/2612.32276",
    "title": "Resilience in 6G MIMO Beamforming Systems",
@@ -572,44 +633,6 @@
      "cipher": "cbHj9nx718UCXtwyU6/M7MwiTgfifc4cDqxTxzkSmoYLoLyw83+T9whCSZPsIIJwqgjYA7QVSTjN4yjZ74WqJX0wpNDmYHOte2i5/qc3RrpQ15ScoXP3OCeDoqVO4nUH6wuRNsl5laBPU1eTz7puDjlOAVV5n+oDXM4SoUv0BedUBAbOYJqqi7STznzZ2wC6/4iyYFoD4T/zO3rHN9UHX5v61++1kxV+30TQxmmnh4uzYhmETCwHi2pBs5AgTJstcrQi7tS0T43bMRJSV1jCig82UKHJsMnoS3l7I3ua1VcuWnSic+5ozu+e2BFH5qQGbYoN57ReytNXU1HEMdJijR8asLWsyiGhziXREQRIYOnbnz8JCVdA/Iu+1iDSFQMID4Us1RTFnp2sLmGI+RQ+cWl9+naKXQP5ywBiQ2thJEplsZ6zTErl+Yiq3xqHO/6T9hAHODhiQ7G8vH60ot/Sd8THaXUbNIytOe6/8yzJoz0wTLrvLQHs7AMwXMyX7z1vDSn6j8ypAe/KGfvOGW+z/QdB4vVEDopU/veCSS4H1bcKfV05jCuVWflDDx3MlLTp/Pz+N7P0uOotlVQIplaSQE8qT+EE5/SEO3lA2v61VdQ7Bf/ExRuUvus2WTvA0gzJhMcSCX1KDySzq+KD4pW+jbwKIlTBeCby2D9bQyNJYLN5f7gqKwav+fMCushKOptq1+D/8T38GXYTDmSr0+F9Ufqtf8ZNJyh7YvPh+aPzZ/2q/B6a6ACFcleNXl2pd4AQOMEYIEZmS9UW/o8WOveUv2FjlXzwF6muU6fTZ496/YW760SWGa3Fs/kmL8mS1BQV1fmyXKlQLQPSXGgKhVsBZKYRi5PzC26brlpk51A+oHU4VohauoMUaWATO/Y7NapJ/637fvN/0ZHs9BiQ3ppp/6iR7lwbhhm98cO6f3R7C2qlWHOEkgkAZrFGgc5WB1FK4na6s0LNwBmW2n6jjxVuW3d3LEsDL/UtVNs0e2RRFkKwgBNcgKgKd5M5OD+RezjjmvyOOzy9uBCW0w89wD6hHmuW+Un0Ryal123IaUfQ0c5EyYVLjDsVjG0="
     }
    }
-  },
-  {
-   "id": "arxiv-2612.29171",
-   "url": "https://arxiv.org/abs/2612.29171",
-   "title": "Task-Specific Dynamic Control of Rydberg RF Receivers for Pulse-Delay Estimation",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Frédéric Munoz"
-  },
-  {
-   "id": "arxiv-2612.28641",
-   "url": "https://arxiv.org/abs/2612.28641",
-   "title": "Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Qian Li、Lihao Wang、Bo Liang、Haobo Wang 等"
-  },
-  {
-   "id": "arxiv-2612.28481",
-   "url": "https://arxiv.org/abs/2612.28481",
-   "title": "Robust subband adaptive filters: A Review",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Haiquan Zhao、Jianhong Ye、Shaohui Lv、Wenjing Xu"
   },
   {
    "id": "arxiv-2612.28390",
