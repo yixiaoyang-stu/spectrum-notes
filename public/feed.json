@@ -1,19 +1,124 @@
 {
- "at": 1797965945264,
+ "at": 1798003798822,
  "stats": {
-  "arXiv eess.SP": 21,
-  "arXiv cs.IT": 6,
+  "arXiv eess.SP": 18,
   "IEEE": 0,
-  "arXiv cs.NI": 9,
   "Nature": 10,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 12,
   "Ericsson": 47,
-  "Nokia": 10
+  "Nokia": 10,
+  "arXiv cs.IT": 7,
+  "arXiv cs.NI": 11
  },
  "items": [
+  {
+   "id": "arxiv-2612.36870",
+   "url": "https://arxiv.org/abs/2612.36870",
+   "title": "Joint Finite-Power Feasibility for RSMA-Enabled ISAC with Imperfect Cancellation and Signal-Dependent Clutter",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Surya Harsha、Shankar Prakriya",
+   "guide": {
+    "title": "联合有限功率可行性分析",
+    "summary": "在RSMA-Enabled ISAC中，考虑不完美的SIC和信号依赖性杂波，分析有限功率下的可靠性",
+    "sealed": {
+     "wrapped": "UdznEUPWSq2wpxQQw/tyb4ABIhEdbFFFzeiW/8lXy2GhpGd+ICkSf4BBwGDllyKxKrmVtYvd4K0XrFSyN7Fb9nUL3+SJrphKCKy1dmch9S5cDwPBDxqF12h8UMhz9fsUnCCU6H9n+Ubdob8AI8A4bR9A7vAKtZO2LLAYZwMbf3ILevqy6lwXEAVTqGBtbu3enR/sr1xNRMRxq6zyM6tI718lQ4fI++PYYq/PXQvaa4yEa0qMnersC7PnHYd/SpH2ZszxWTR3L2hcPyPz6Ix0JZOVQK1jhekZPhr/lA6XeDfJeUz/k4sIzQ9bXo5TxcZ3AxvFufCwshNGfB/6yK5DDC+DCSzYv7ObiITAkBY9Ich7YTZs/huzSBdFgXw6rNqU0NE6Zi/n/JgyN4qdh7IUMoVP2tZ3fOxIQpVN8TDGHGz3vIItZHm8aRIU9+C8RqapPIPjBkE1M9E216CHMatDwCKSwtHgVbH2bjoUWAsHW5hTd+WV9HM1v+4CzW6faQic",
+     "iv": "mfcZvecz7YBimWD1",
+     "cipher": "K6BYrTgT+JbQjJscCWF0uXnKr8ZrpKFczDEo+Bogde5NHuIk5AIEhGelqa6H3wskx158G774fjsraPdAsfQYZOOmBGk4zfFghpEED7/jCjvbZmBwOnSIaTA4BtPa+Cl3xwYYdDU4hCeilfPcLnXagXeNNbnRhdZnlK5zEXIlA0f3es0s7qVOp9sAk6/ii4st44pjbmckwRwRJ24A4rxctP+2XFIdVWCE4h1ZoI8dmkWHk8jBaqAdtZ/qf6IDE+CHCC2c4kDGhQoueR8IZ36B0PW7+vRjCRKx4DUgPZYiyQq/EfmfIdihHLEmxSguKqjTteEK1faDjU5IeC8X5C80oTx1mIdZ9S23uGR34APxsEUtjvkPBbop0ImFfdFjnZ6gXwPFhcWh8GbFqVw69cKkrM2Nsp6WYjW5a+JS0pAjSbGTT6HtJzJEHIn5kea2D1oDzPRqt/rMca/s2sIQ2z/mdKQKlhMwAfMd4q7+sAhrro+90UIeTbry+CQKl8kGeWk88+3OLm+A9bKkkN/GxcEqWJq3XqBH0bkA72ApbUxL4Uf+W2lbWN9+7eHh5uR7DC6lgs+An3oGUpJ3g7HQ+4HYiEw2HC1vcoei7qq+pkPIq3+pdN5bhPg9mfL3VUUyfXemwpSy0Hmt9RavPVslVsTn/Z0Q1Ve8c1xjHEM0LA0NJLbCR2BGBDOD9dXQew5ja3V5BmVCPqyyZsfL4BqV0Nb6uWzALbFOuqqzVKu5pXDqf1z4DSSoe2Ca0eyu8ClP2jNyDE96iMf61fnSx368zDUMtXsWmOumf/sAfXPH80wXSGwp0N0CfwjDmNioXBYgUfBA09sj6Az+UUKfSV+e+SSxtfnK3EfeqkaU/0jwlEpP+og4iEr7Cmc5QgXXAcpIFSTmZsG88vqkPau1/80dHgfMERdfPBZfMPqAKh6goUp8B5YKGLXU2j25DYLl1MCuicBSeNudlUjp+FSbiP5eSQ5YgtMekQkT8umGciIXq6evWxQ3ykBRucIBgchDFZSuzlA2P7Aip6J6w5iRgZz4rfovt0qLorCbm0q1plm08Yt1kKe3wNo4h7WC+c3AnHJN6YSUraanPbN5qhkgH8aeet6AxlnoHNcNdPI2OSFfv1N9DePOBrK8nRWkQ5A3onavIFCr5Q=="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.36836",
+   "url": "https://arxiv.org/abs/2612.36836",
+   "title": "TempoWiMAE: Self-Supervised Spatiotemporal Representation Learning for Wireless Channels",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Mina Khadem、Sina Beyraghi、Giovanni Geraci"
+  },
+  {
+   "id": "arxiv-2612.36595",
+   "url": "https://arxiv.org/abs/2612.36595",
+   "title": "Frequency-Diversity Potential of Repeater-Assisted Wideband Channels: A Theoretical Analysis",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Hiroki Iimori、Yuto Hama、Koji Ishibashi"
+  },
+  {
+   "id": "arxiv-2612.36314",
+   "url": "https://arxiv.org/abs/2612.36314",
+   "title": "Impact of Adjacent-Channel Interference Between Private 5G CBRS and Commercial 5G Networks",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Joshua Roy Palathinkal、Muhammad Iqbal Rochman、Vanlin Sathya、Mehmet Yavuz 等"
+  },
+  {
+   "id": "arxiv-2612.36076",
+   "url": "https://arxiv.org/abs/2612.36076",
+   "title": "Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Tahmid Zaman Tahi、Syed Samiul Alam、Haolin Tang、Changqing Luo 等"
+  },
+  {
+   "id": "arxiv-2612.36201",
+   "url": "https://arxiv.org/abs/2612.36201",
+   "title": "Power-SNR Matching Tradeoffs for Electrically Small Chu Antennas",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Nathaniel Paul Epperson、Robert W. Heath、Mohamed Akrout"
+  },
+  {
+   "id": "arxiv-2612.36973",
+   "url": "https://arxiv.org/abs/2612.36973",
+   "title": "WifiRoam: An open-source simulator to optimize Wi-Fi handover in industrial networks",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Pietro Chiavassa、Stefano Scanzio、Gianluca Cena、Francesc Wilhelmi 等"
+  },
+  {
+   "id": "arxiv-2612.36860",
+   "url": "https://arxiv.org/abs/2612.36860",
+   "title": "Experimental Evaluation of AoA and ToF Estimation from 5G SRS Using a COTS Smartphone and an O-RU",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Masaki Nishimura、Shunsuke Saruwatari、Yuto Aono、Shunpei Yamaguchi 等"
+  },
   {
    "id": "arxiv-2612.35503",
    "url": "https://arxiv.org/abs/2612.35503",
@@ -37,7 +142,16 @@
     "信号处理",
     "无线通信"
    ],
-   "authors": "Mohamed Saleh、Matthias Kahl、Muhammad Sabir Sultan Nawaz、Peter Haring Bolívar 等"
+   "authors": "Mohamed Saleh、Matthias Kahl、Muhammad Sabir Sultan Nawaz、Peter Haring Bolívar 等",
+   "guide": {
+    "title": "自动校准mm-Wave MIMO-SAR成像",
+    "summary": "毫米波多输入多输出合成孔径雷达（MIMO-SAR）系统可实现高分辨率非侵入成像，但需精确校准以消除硬件引起的相位偏移。",
+    "sealed": {
+     "wrapped": "X9gW6LnGIJtN+FIClkQM8ioT/ShZbZmy5Sng2+1fYX63HZg08pm9RE0+Pn7Z0hulRvgBwK6EL/fyYw1dhmSlROAYClzcA4BRwPLiNII2nipU6AKDJmkIxNmSxi+AqNEq7OGMQDRIFjAbP1kna0ewnWr2V0sE6Srucv5ioa0+jD0kjOqC6AZ9BwSXdd7gj1Xdl+jcJsic10JD26a6WkCKL2CayIldLkowhxddJ4jkHD0DLOSA7aOQHj3ZY8tn2Fgrga45fzC6REHrj703IhnWEqs6HDjeJDrAE3yc/1WrHvSdsm0JY9yJ5Nb4Pvs3g42tX9TM6mfStt7wXSNQNVdIVb6tHH/mzKezTm1t0mTgrcj1LgMiorTnl1ZaKvvdBK0J9vaqk0YD5fwjWcFFIzMuwzSVoPRU0TUkfQqigtC5lF50RhIh3osNXFw1cITEhAifIu9zFs26mdyUl4OB9Mwz4J6/2j8H3h7W+om7yzMHWKapw0HF1BWU10Z9mzRB3Ykd",
+     "iv": "dAwi38l5EWlcpCJ1",
+     "cipher": "BIWxqxfHOYuFZE7G2+sxUuR0PhblRuRqQ1JPLANBJUpRzAsTOl1jOuMN8zVIh7vaQrtlVfN2IZnii9wjHc2MzE6n/0dMOdDvj+UamuPqxJBTWt+k/35g2p3vg6WWF9nGAboz7qzSteAHbeBHDCfJIYzRMBurE4K9Lpiw8VSD+1G856yRVve8glBSx7VdmCuErYQdWFR9YNIYqsjnHDjjg3RS4fv+NwXa4pfwiDnQUUr9oodOTDRmkEce+rfsKkZ/Q/d4xO6fqobw3yz3TkNeynQjmLwkXmI6bGUOTCAb9zfDq9xLjmV2iK/nqyrqEx+09Nye1wvgaRlaHri8TJBARmq+7y1seecJBFwrByBhq+fZX6tJ/qjXq1i90g4NMbHlykG7qgTZwRyvJG6paTQF2wZi7l7JerVi2bNuHkb79TYZEMOuoVJ96vIbTk4Xwt7VpovS7EApmJbUGUAD8wrbOmzhMk84zhvccfXaifQ1UsdEfDXQ1cE0gmrw04zBpA93mCSHZeuDIvUtQdN0ltrTN0VjkTbnxHXcaXSM6RVe5ZliBcNKPKRLm0N+TfvW8gqEr5EM1t3n4f0NzjBr2odqSjJh/0wxBUyvRdfWitJ019ddkIfQIdwsaN/hhJId1uElAvS0jmuLLhdIv0Tk6pwlgx0R6KUYdR44msJbNq9J5UkI8cXs+iuxlkRxyElcxC0G0E6zhu5j8ZPeirL2C0fTOMEc8b23RxNva1HdiRUSAvJ5++gkBHhwTFUyapkcqTv90cmoeC1arE2EGbcemXzZ6PTZDrycmfakFsOJuzBlmEzTgbhCV3UvudCCEKQEotlpqSA88XiALsVcgQ1Yl8dvO21yLHJw1WYs1FjS7xTqQfbL1OPVTIEh4OdEbRIDKsCqrow97vHarRg7mES4M44TpEGJQz/YFGam+yvBNZ1VWacfACZ79fGitQRC46VGR/pKK/6bClLUEtchfkm3D7aCu0F7lofXoTFEx5me60KdpjWyBLhu2N0aAShZx3y3DXNICZ+cZpBmckOdohozxsdclVpwjTnlJHvei5Wf8hmNpbraivzKEosG17ZW4UEG0a7H3NPPZ4z+FEOfBBfumiCpNRINEiDzyTafbQfrc8xEJkjbqCwZ9oiJ2rf3ygvcJN+2MgUcpJqBUvxstauAFrtw8rRTi0YK/IyuSXPdZBvoJV/tM8j5kokQtODp0TtVaC8jc4JrwPrR3yvqzH2meQPL2SOLmwCyozDpRrIkxGt6Ba6BQ9qbO5uhkzunM5J/9b/EcT0XzR0G7UT8c/07g8B5Zva8ZMp4p/JwKSAOB8RjthjyiVhYS6JT49Js0jQ="
+    }
+   }
   },
   {
    "id": "arxiv-2612.35276",
@@ -296,30 +410,6 @@
    "authors": "Anatolij Zubow、Sascha Rösler、Falko Dressler"
   },
   {
-   "id": "arxiv-2612.32419",
-   "url": "https://arxiv.org/abs/2612.32419",
-   "title": "Performance Analysis of Wideband LEO Satellite Systems Under Residual Doppler Effect",
-   "date": "2026-12-19",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Khaled Humadi、Gunes Karabulut-Kurt、Marco Di Renzo"
-  },
-  {
-   "id": "arxiv-2612.32279",
-   "url": "https://arxiv.org/abs/2612.32279",
-   "title": "Optimizing Synthetic Wideband Channels for High-Resolution Sensing",
-   "date": "2026-12-19",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Diana P. M. Osorio、Kelvin Arana、Karl-Ludwig Besser"
-  },
-  {
    "id": "arxiv-2612.32276",
    "url": "https://arxiv.org/abs/2612.32276",
    "title": "Resilience in 6G MIMO Beamforming Systems",
@@ -400,30 +490,6 @@
      "cipher": "ts3AP4VHfmI4b3dw2mGxOR8wlYFoUhs/KRdUQFyJ85uCbeGojep1etZLmQ+zfpLc6EjkMGSr3JCIy3As+jqkRKEuNdgEjwz1CX3CJvdUebZxgrGnWWgc/aKoHg1dUwhiKzNNXOWy6Whdzis51xDvU9nN9ka1fbTYZi9FjJ8kE+w6gsNSB7kytd7C9qYr2AFj84+8MNqLTAzJSmIZuEXzrTld1gyfNsxh6udw00r2FGeEbcOsyhS35aiKsnU46oksn9jwmzbEk73wClwaJdQSzuJIuM8YuNUmizEpf+S7wTh25laIXVm+g3D0C0ftN013N8oGuHpPghHTwJqqyk4lCfH3WVSCkik4EpLv+pXt8QxU1DKfVKLgCHFCEZnTMgbyaxO99J7/+U02mEoA+2LIFEMizF1tXk8Qqrge/LxJMVXx5HP7U/Iftpyf15RgRTUHzae9vOQEpnfBuk1PElJ/o0wwfJSvrXD0ztgsoY4UBsLYO+TGAYvWgxB5XXpDYQq9A4j1l2hxCWb840n8TNusPP2Za6LuQ1cJAt/kAmewpbEotx0JWqSujTfR8cZkKcVOGw96+MVPM2S3p6T+DwCWo903+NJdXd+Sfm0R+WyJqdm7wlHBStvhtJ/NpuSus/YrfJMs6JBp9s+705UvqW+LWG37VC+8VPnIxkAYeRq4oOvesRX5SjNDtvfwRyrHcPSUG+6nkUO6RR1g0RGn8qNeku/HH31m/xRoGj5bDhP2S43EjXhrcMpin/CbUe6zqZugsO0l/1ECACuVRU4qLdfaOwHra3sKJy6ThFXXrZyaRtbr65Z7aUCB2bJf2w5isDmIvtxGnCjxLBHqIZ7hBGzRvcHKCNtrouSC11byKoeGNklLLXB1gMV8foFJdz41TppucfHE734YlAa40maun1oK2uhrOBcSpZ2wXedBSKS+xlhyxGYDlJPT+PIYGBp6A1InpcpeDKfRTlSpnVM7g/IG4w8V9jjyCaUHK/0wolYksGdFLpLC4oBqaZ5Kx4fBwCunRCSEgUpfqLzprhEYNc7R24C2SKrEgG8FntpQ1Pj65hDZwhWOm+/8aYPOCtOZrfgXEw+w05tmyLnhCawsMW8AN9Tc4yxGe3hZXrDI70FR25QB1keQ/uttayWVXcy5gP4H3n68eLQVIPZVkxB2XJdwUf3PgVO5m1aXnJsWdcXVN7X+aeACX/gCtyNJIA9zYWsfH0oLrqVHV50MJbZf331k/MeQDDlq2HpMarlX0nuuzwEdUbPOejDKM/ajZV9d4AfjV3DF/eMPsa+e55vfZRE78iVahUzFdIDAYQhY9xwjk3vlJawWQ4u+JtA="
     }
    }
-  },
-  {
-   "id": "arxiv-2612.29941",
-   "url": "https://arxiv.org/abs/2612.29941",
-   "title": "Can Fluid Antenna Systems and Active RIS Assist SWIPT? A Joint Optimization Approach",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Zhenguan Wu、Xianhua Yu、Tuo Wu、Maged Elkashlan 等"
-  },
-  {
-   "id": "arxiv-2612.29839",
-   "url": "https://arxiv.org/abs/2612.29839",
-   "title": "Queueing-Physics Aided Wavelet Denoising of Wireless Network Traffic Under Class-A Interference",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Priyalakshmi Sheela、Indrakshi Dey、Mohamed Khalafalla Hassan、Peter Phelan"
   },
   {
    "id": "arxiv-2612.30676",
@@ -638,18 +704,6 @@
    "authors": "R. Angel Hepzibah、J. Roselin"
   },
   {
-   "id": "arxiv-2612.28447",
-   "url": "https://arxiv.org/abs/2612.28447",
-   "title": "Robust Transmission Optimization for Multi-RIS-Assisted Cell-Free Networks via Operator-Valued Free Probability",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Jialong Lu、Kai Wan、Ke Yin、Robert Caiming Qiu"
-  },
-  {
    "id": "arxiv-2612.28202",
    "url": "https://arxiv.org/abs/2612.28202",
    "title": "Diversity and Multiplexing in MIMO ISAC",
@@ -671,30 +725,6 @@
      "cipher": "fsdB1vnFpgcma10tNhjHo2A1ByYgDMBC7cDxlWNE4G36N2vvPEZie7TjPTL7u0H66LSfSSFZ88CeICjkaKxoAY5CJHhL/qP879mKZfqTBPjQZodR9XyqTbil/BbUz80rmKZ4mCmNC/NLcTrHUDnz3IPOEFelPcqImE62gCQrRV+ibcjDjmSL6hYw0l0Nq2qyY+DmIW6ORBIBJeHCuE0LSonrJe60btKn/H53tX8HIAP7pDikQkRV8W7d+FmdUm4x1LkneTN6vYcYPUtn3lxghsZM5mZaT2lTUQnPq2qXWzO+O5mBmpmiQWcVQKJS4YsftmC0RZ4oBSdmG7fZKrFCtn32x7S0LHhDblgSlzoGZNrHzawygr2++uyAcxgqfRMzHprPDJKM2DNZlguUCIivUnntUp9SNLUICgf9kYdUjFFGbwL2IyYfQ9YSeEoqPUrEC2Wur/R75zjQa+tqx+6ltvxWy96uwVpbKsvRk3TrWIWJqgx44G4AprcuW+O9sXN7OaGrXEy5zsvNUkfa0CXX8vn1MIMA0IuAMO/fCd8EGGr8DH2ZVCZLcuvO01PIvjqelaAq1Sf4/cf/ceyECvsiRlmYC5pRT8JIRhKa1suPdtjKd99A7HU7+1eTJJkQ2BPf7ZlkQaEWWUsuOUo2htvFf2xo/81kHHHNRPwrsyNRMpYOMPvgskT1B64tMpdP1BBBYL6ZkZxD77iA4l9XYJ2QnOXpsVgHotFF5VdYjJvwU4fAUrBjV2bhVOaOokHxvg01zlWifT24QOjXN2fjDkKBdSHV0kj7ePOqJ5A1JOUbqYvHmehu3i6zWifbYIaigwZEa7t9s+suZUYdCrYjGbOHaG9ahud0ggJajEmgZzADpk6kXyQ2f6cz5p5hGYT36nXz6bvNQt+FDwVZCdiNOU/lfCO+HRJi+kXFDf4vPKsskghWNj+PyBvIGf0KWRgqcvBesBqPfYJEDuNdxkE5Uld7nDo83XNoBDnswG1NEnWDr8Uh0fOyhEzoaZNpsDVbQDobhQcvayxL/4Qz/J4GGL2qHl/vUXKQ9wWoLYLICV1GxOYn5aq7z75BMAbvVARmdMmkKdowJhzqMKMD9UPyCBs4gRGOilxQH9ltVqSz8bm8HEfnyRpXRJmMWnsup7YdTxu+pXFrdI4d2qrbylLhpjchXir7Y8desgksdzp5QHVgdM05XgKfriZ97ZXewY0k8or5Ojo3xx1Gd4+TA9dfohEoCmMgXOk1iiMRlyLEmkO638XY+8jphrOLaymjNim24zbUh52ekljkfV2rYJx83j7Vgmr3prho/0ljgwSWgFO3smA7/Dx6n9VjebtFZ3vhTB+Lj8HrE+KBcY5OTiMN64pcROWn+G71wlIT9VFG65qzUXrKtbOWzyEz6wn5bpK+lJ8C5T1T3rx+fPK7ZT3MYK4TlhFDBUmWlKFiUU8kh1txcZxGZ+zNWKozVbGmViorZxwvssChAJLJcoG22CBAStDpZIRN4mVHKfAnVqKJzjwUtMEBxJmfxhA7jHVOfcx6J2UCZQ8ZU+1UnOAB3QwMgDEcidiOdie5XVyG9KM54dBhVIGa1xicQqmlMQc68fgVRkm8lBPvhzqRRLiccrRqvrwWNIG4XUZCOfFoT1cvrDcmRYnl34sN1Bo/Zhb8cKjltzyD/KDBM7aLx2KpjNu1ST2cNh1UKuBu3CG/ST2RtyxoVJW4ONXoWVGUWQzhpgaODOSWwUxdBVpZD5rq1abDeVm3SHwvh13hnzDrhlwfCJY+9241jiQkyjgicVlDXNi4kmiW6N+yd86IhUO0ceDDT4xJvPfdKkR1/OT40wJ1UbvkgRnKIofv8mq/t4J8jkUbVFPINmNBZ9ZyjhysiCa0Zc71ubpx+forQuPKcXB6NSdxr7xQ/tojv3BEQQwMfa3L7SJU9lUDDvSXRcPAVjYAjSVBqXEQS2iLDmakZAOUjwt4przogbH6IfYVWnqnMav6Aw=="
     }
    }
-  },
-  {
-   "id": "arxiv-2612.28476",
-   "url": "https://arxiv.org/abs/2612.28476",
-   "title": "Vessel Speed and Course from Single Subsea Telecom Fiber Using a Dual-Component Velocity Network",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Agastya Raj、Tian Tian、Marco Ruffini"
-  },
-  {
-   "id": "arxiv-2612.27874",
-   "url": "https://arxiv.org/abs/2612.27874",
-   "title": "Online Model Splitting and Layer Migration for Split Federated Learning in Wireless Networks",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Zhuoyi Zhao、Yanan Ma、Tao Li、Xianhao Chen"
   },
   {
    "id": "arxiv-2612.27621",
