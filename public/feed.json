@@ -1,17 +1,17 @@
 {
- "at": 1798090463285,
+ "at": 1798137053422,
  "stats": {
   "arXiv eess.SP": 19,
+  "arXiv cs.IT": 7,
+  "arXiv cs.NI": 15,
   "IEEE": 0,
-  "Nature": 10,
+  "Nature": 11,
   "Springer": 14,
-  "arXiv cs.IT": null,
   "Science": 0,
   "3GPP": 4,
-  "华为": 12,
-  "Ericsson": 49,
-  "Nokia": 10,
-  "arXiv cs.NI": null
+  "华为": 13,
+  "Ericsson": 48,
+  "Nokia": 10
  },
  "items": [
   {
@@ -123,6 +123,43 @@
     "无线通信"
    ],
    "authors": "Thuan Van Le、Nam Van Dinh、Ngoc-Thanh Nguyen"
+  },
+  {
+   "id": "arxiv-2612.38328",
+   "url": "https://arxiv.org/abs/2612.38328",
+   "title": "Pilot Contamination and SIC Order Inversion in Uplink NOMA Cell-Free Massive MIMO Networks",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Quoc Bao Bo、Duc Tan Tran、Trong Minh Hoang、Sinh Cong Lam"
+  },
+  {
+   "id": "arxiv-2612.39130",
+   "url": "https://arxiv.org/abs/2612.39130",
+   "title": "Environment Division Multiple Access (EDMA)-Enabled SWIPT Using Pinching Antennas",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Xiang Zhang、Ke Xiong、Wei Chen、Pingyi Fan 等"
+  },
+  {
+   "id": "arxiv-2612.38697",
+   "url": "https://arxiv.org/abs/2612.38697",
+   "title": "Orchestration Is Not Enough: Rethinking Energy-Efficient Compute for RAN",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Yihao Shen、Xiaoxiao Chen、Shan Cao、Zhiyuan Jiang 等"
   },
   {
    "id": "arxiv-2612.36870",
@@ -315,6 +352,18 @@
    "authors": "Corentin Gautier、Cedric Adjih、Eric Todeschini、Emmanuel Baccelli"
   },
   {
+   "id": "arxiv-2612.39300",
+   "url": "https://arxiv.org/abs/2612.39300",
+   "title": "Harnessing Polarization-Aware Movable Antennas for Covert Communication",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Long Zhang、Yong Chen、Yao Wang、Hongliang Zhang"
+  },
+  {
    "id": "arxiv-2612.35503",
    "url": "https://arxiv.org/abs/2612.35503",
    "title": "Carrier-Frequency Tuning Versus Antenna Placement Optimization in Pinching-Antenna Systems",
@@ -497,18 +546,6 @@
    "authors": "Xing Chang、Mohammad S. Obaidat、Muhammad Khurram Khan、Kapal Dev 等"
   },
   {
-   "id": "arxiv-2612.33688",
-   "url": "https://arxiv.org/abs/2612.33688",
-   "title": "RFSoC-UE: An Open-Source Self-Contained 5G UE",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Qiang Liu"
-  },
-  {
    "id": "arxiv-2612.33212",
    "url": "https://arxiv.org/abs/2612.33212",
    "title": "Multimodal Information-Based CSI Acquisition and Reconstruction in Hybrid Beamforming MIMO-OFDM Systems",
@@ -544,18 +581,6 @@
    }
   },
   {
-   "id": "arxiv-2612.32941",
-   "url": "https://arxiv.org/abs/2612.32941",
-   "title": "Antenna Position Optimization for Extremely Large-Scale Movable Antennas via Bandit Learning",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Min Fu、Weifeng Zhu、Shuowen Zhang、Liang Liu"
-  },
-  {
    "id": "arxiv-2612.32938",
    "url": "https://arxiv.org/abs/2612.32938",
    "title": "Self-Attentive Channel-Token Precoding for Multiuser Massive MIMO Downlink",
@@ -567,18 +592,6 @@
     "无线通信"
    ],
    "authors": "Tarvir Anjum Aditto、Utsab Saha、Yue Rong、Md Rakibul Hasan"
-  },
-  {
-   "id": "arxiv-2612.32728",
-   "url": "https://arxiv.org/abs/2612.32728",
-   "title": "WiPEM: Physical-Environment-Embedded Learning Model for Spatially Consistent Wireless Channel Multipath Generation",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Junfeng Deng、Ziwei Huang、Zengrui Han、Yuan Liu 等"
   },
   {
    "id": "arxiv-2612.32276",
@@ -602,19 +615,6 @@
      "cipher": "EOSItLKNScdTMsesEpXGRhZiBGxvDxMsTlZANUu6G/uGPN4iSt1LF+7qFMXPH0gsJEwfTSKcRAekNjHf4cukLoD6W3WebABg31GeM/U26QuAWz5W6FG/cBhfbcdssx4DDzAWDMMnqwDT+csOPnaVyJ/41T90NS1vL0RMNki+mWbczDmrKzvWLpFo12Tk5C38GZGP3BwrbV+8aQKh8Y0enf9k2g9lAVFUnocvtPNLKaXxL8c2Y/7rIdcanKoxS2tum/HQMp/g7trM9gIiG3br+GDE4GCpK5LMdwBE/95xxvgENmg/0kwsRLZMvd7Fa3kyHTr2LhLUHpJm+24a/Ok6TCBa6VNYCSVztyFid/p7R21Qid74e/eTM6i1H4NfpViJ7KorKHN1Tw/NtGg6zfLjSudcoxJqN0YPV9fYids3bqmvvC4ED2Uo33hjwJP7wMS/elS8InnUhna4ScLqSdz4c8Aks7G46mSj0Lx5Hz0omK0sHKgYGZXktSIUtSZYimSPZI8m5I5ycepdWWGu4vV+v/x8GZu2EUN4ZeTPJ15bJIArXE/LscD7u2KrQb+Buf6/pB3hUrGju2UPPnYo4MOvE3JVS9mm66D1Y459pmRhm4OVGaJHNWUFrMoATWTfPhH6tNrBQm1lCP4sjXq7ahRc9pdhh1ncUkipwzhnMKS5u1N4oKl9Hfek9mJksqcVXWPynBP1+RYK/0rR5JQWkq9o3UHcMt+a12e/HsZKefIYQLS/gHzdAzMo1xfGpVZpzHDuK8WPY4YK1GlM0Neu0PeOO9mEBsZZ8gSEmCrCb756dbMyI/1mGQ4UiTkOZZcMgUWWD91M+UkNWvRNtZ1x3/fA3JykFfZQXWmirdi1kckYIRS1cR1xMqICbsSm7pANbIlmTiHwRrgF/4RTI+cqMit9OG0KLlzMyqPo+N+oPWJRLVUT78tP+APKlf1DXgf8Ze3YRJnzGL5JR6t9nbu+lFL+Tb9clAJdlMW/yOYqmRQKVC/A4wZHfV+oHVuAQ+qMuKFHRQwiBJenPlArCU2y3bsSNDwmeFO3CWHwPWgdSUHr6vCeVPLV7aliDsh1D3w2Z+sGstduOtKtKBzYUHsEYQc45TYTlTvR9nwOGO/oUlPS3QedG60Hk1xO3Etdfwz0jVHDC7sPLZ04ESwGy4DRL49vlw=="
     }
    }
-  },
-  {
-   "id": "arxiv-2612.32224",
-   "url": "https://arxiv.org/abs/2612.32224",
-   "title": "Joint Pilot-and-Data Compression for Fronthaul-Efficient Multiuser Equalization in Massive MIMO-OFDM Systems",
-   "date": "2026-12-19",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Rui Shi、Yanqing Xu、Tsung-Hui Chang"
   },
   {
    "id": "arxiv-2612.30039",
@@ -1274,6 +1274,18 @@
  ],
  "industry": [
   {
+   "source": "华为",
+   "title": "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the Digital National Gateway",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00QmVrUXVSTzNPSVFSZHpnOHFhVTFiRy15VS1KaGtYLVZGQUtqb0kwZkZYeHpITHo4UEVodklGZ05jaUQ4X0p5X0d1Nkh5UUt4VlBOeHlLUmlZYnRWeFp4eUJUMC0wRGJJRWVod1FSdFc3eHRI?oc=5",
+   "date": "2026-12-24"
+  },
+  {
+   "source": "华为",
+   "title": "Huawei, Zain Bahrain Seal Five-Year Strategic Framework to Build Experience-Leading 5G-A Network",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HWERmQ05CTU5zVzVhai1iWng1N1U0dkY4Vk9CUGEzcTUxS2lBZE85eXhwNkZnRjZpR3BoNnJHSERtUXhIbURfQzlXdUF1NlZfRGtyRXJFUG56Yl9VSlRmWGs1X2Z2a0FpQ3Y2T2ltaTZza0hv?oc=5",
+   "date": "2026-12-24"
+  },
+  {
    "source": "Nokia",
    "title": "Nokia Defense advances Finnish Border Guard counter-drone capabilities with intelligent connectivity and tactical 5G",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlEtWXFsdmtIeDZjeDlKTnlteWJJRk1pZU94ZHlybDRPaUJ0VGRmXzFfREdGbXBEQTlWOFJ2UnRMU0xzcXFPSDJORUZyVE9rWndxTEdNNGNnZ3hRZFJSZmFETnFLWlZqX29BdUprWjFRQVRxRC1aSV9LLTNDdFhUNWt4R2wtdDRCNHNIbDJBT29GT29IcTRkbVZoeEl1U1FLUUIwYkdDUzNuZFByY2lKdlBUVWg3NERtTzliZmVlV095dHdOMU02dnBCOWplNU1UaTAwZC1DWGU2SHRIX1g2NHBn?oc=5",
@@ -1344,18 +1356,6 @@
    "title": "Turkcell and Huawei Deploy World First 5G-A Low-Altitude Commercial Network for Skyline Tourism in Cappadocia",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzQnlBRDZ1X0FuSkVrd0xJN1NWeVBYMVJOMXhyN0xELUN6LXY2bG1iRzRtc2lyTW96UXl1UzNfX0JMdE90MTlZNUZ4TlZpdlM3clRsazAtQWpwYmlNU2pacW9sVWphcFJBZEE?oc=5",
    "date": "2026-11-23"
-  },
-  {
-   "source": "华为",
-   "title": "Establishing Telecom-Grade Secure and Reliable Network Operations in AI Era to Steadily Advance Agentic Operations",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwSXA0a1NuOE1MOEkwbUtlc1JvZ19qeGxhNk1vNmhtQ3hVRjctMHNoelRPYWJGNldxUmVSSlJOQ0JRRXp0b2xRQjc5TTdLY3ZZaHppakYwSlBOUFVCTWJXWHpmNzl0dVNFTW1PV0hR?oc=5",
-   "date": "2026-11-20"
-  },
-  {
-   "source": "华为",
-   "title": "Real 5G Cross-Gen Experience Lights Up Africa's Digital Economy",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Nnltb1dqRTI1aEw3RUdPMkd3VlE5QlFLZDJqT18xRXlHOXpST2J4djVHMGstY0NwcDVESTUyR2o5VHh0NzJOOC1ZcDB6Zm4tdkR4RUx3TWdCRW90OGctdU5kTldUZDhyUVpXUTZ3?oc=5",
-   "date": "2026-11-18"
   },
   {
    "source": "Nokia",
