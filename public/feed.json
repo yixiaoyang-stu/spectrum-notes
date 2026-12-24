@@ -1,19 +1,129 @@
 {
- "at": 1798051884249,
+ "at": 1798090463285,
  "stats": {
-  "arXiv eess.SP": 20,
-  "arXiv cs.IT": 7,
+  "arXiv eess.SP": 19,
   "IEEE": 0,
-  "arXiv cs.NI": 12,
-  "Nature": 11,
+  "Nature": 10,
   "Springer": 14,
+  "arXiv cs.IT": null,
   "Science": 0,
   "3GPP": 4,
   "华为": 12,
-  "Ericsson": 48,
-  "Nokia": 10
+  "Ericsson": 49,
+  "Nokia": 10,
+  "arXiv cs.NI": null
  },
  "items": [
+  {
+   "id": "arxiv-2612.39240",
+   "url": "https://arxiv.org/abs/2612.39240",
+   "title": "Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "智能无线系统",
+    "无线通信"
+   ],
+   "authors": "Seung-Woo Ko、Chang-Jun Yun、Jae-Min Hwang、Yunmo Yang 等"
+  },
+  {
+   "id": "arxiv-2612.39225",
+   "url": "https://arxiv.org/abs/2612.39225",
+   "title": "A Lightweight Physical Layer Security Scheme for OFDM-Based IoT Systems",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Adil Z. Babar、Ertugrul Basar",
+   "guide": {
+    "title": "轻量级OFDM物联网物理层安全方案",
+    "summary": "针对资源受限的物联网系统，提出一种轻量级物理层安全方案，提升传输可靠性与保密性。",
+    "sealed": {
+     "wrapped": "IjLPCd1e/MgDPfG4OcsebOHgmRV4oCizKjhx9uySJFEsiACbjBquBhrbWjgGFWVujURD4h2aGbSPsPTXfp3jM9l/1dloO/AUOayKFxNuP32BsPVAXTbbEhj6diofSIzWKeZ66KWnfjkg3x6fJMzaVKkwuOqmslj9qXEc+E/en0uwJhHT5gvVVxc2mjMbK6IZJZuuh8fukrjYdoCtm7ePuzsrHH6GQbMUwWV8HxZUXc7p5I/K6GTKa6LasgYnFshfXFPHDb7ruAGg59oFCEm1H/n8pgPtp2QEMq4uQ6JubwoRMzi7KwA/T3jnls73hqgBTl39uCqvM4jYl7/o1rMFxebeufaFHMQFdVugfaUg6fV8j/8W/AoqObvIOcBpaLNiMQsy19xiFDfkpabqE0css96IqTr2x1OQnIfn7K1a4aX88vtPLQdlHjsvMQZwjHXBRDusqT9OK3/owMBJMwAvGCoT43p70VgSXLSEiqpfuxelLNLTQUZ1WiSqgyLhxL4n",
+     "iv": "gcifjJCZZISgXE+m",
+     "cipher": "g0WVlwiLaNC9vTBB6YjIV73vt8aALDBCkcKazeQwkbcUVZDcfxctEV8IPRP83UPCRRSU6KKn4eGRlY/kQq2PfdFVK1PxmdW9cunb+4d92MVamcsw+QeVflm2Q3sKoasTSNTh85TABYRD1S6Eyt4aOtDPO7A3MKju91ATiE/neYntgROGkqcLftfipPqKJ23e/mHvQOKXeWXT55m5qv7sEEgsq8ZLKpAHNKQLWUahwwbPfIQsJLMdWMroObE2pzaGq85XDdsAufBxWQad4+YX7YOYhH9nbG69K5YmbuhnXfGzoEeMlMiQnMMHLtoMPPiG/PFu92mNSnp5l0uG5bnR7LSzv+VlnCcLhpIDqIV3oM1XvHi/MHGczmFq5aTb35bLVImbpiZyUh/Tn67j4TUb3Ka36aCKo2d+Pds4gfv4yQgN054acEhBHZI/pN1VdbkddZuB4CoTvc6Sb5YkPb4u7bjYIpP4x/9791Q8AAa6MEpcfCbtLx88qhDrv3+PGuE2q2MtDHr9LKBbtLOsuotpFTbV5dyEWJRzVUHOX+LIIKxKLUsi1u+irz2B9DhfdafzQ40bbUKRTHjrcMYTIgQg42gpb9ajoQJKmJt5fdq05qe6TX//aCXy0n9wTfTVZpyD3iw5OhdG1ifGeJrS9c+C3kwm73mCMs/I5r23eX8SO0LoTaYl+472pNEC74xMMmyHZCIkx+b/59lflqauQD5HaWP8Ku+OFO+b6WLntCxrQofdweaFm78/fZucXDyW7pvNDjtvykaHLJ0a/u+3uYPhKvyQOTzSsOsPwBr0iP30HkloElNtEDP8TZK0KyUDlOfy9Tq+l6a+YJoQ0NPb8MX5Hsa9uK0h3I5Ria1wmEdeOl42qvECMKTnjvqFTnwLYS2dry72JoCqnrj0UTNgpchjcsYRyjL96oE8BKpRlx5DgZ9km0FbA84mVe2Y4PXEJ57HlsaGksO/XQ6s7YnrRGU3TRjkRSXGZu2EPWkfag12S+LBPf5QyPCnwDy9N9z7Rs3dIBa/YueKP+VZ1amOOJFX1NBT0WYPMVNF89TEzI6+2nsGT6HF2BFVcAlloCyUYubfjT368gVDaozSHkME8JBVwU/r2pQXg2Iocuv8kOkGdIAJAMGt9iiSB6D88AL5OKakWgODvJiq5F3f+3bCxhAsgmAwlLlOav3PFf1W6hzxY7t1wC4BW8xAK/GgcPiJeYSjb3R5kkLRl593vulgQfD9T0P4nzd6hjhcPbmhAaL7ZzO+YrYbDyL/+0K0BEqRkwhvkUPUdIRhQfy78cqtKm1NcYubtLGDXNOtBplgkfzAqQhA8xgLNztdPpwEwclrPdM25cS0tgvZwsZW4Mv4WVJIFVaVBEn2kqsWrg4IWwB/DYLM4mvDGnzcVerVHZOMpf3LU9nhLtnUi/fkuyjCwzVuqA=="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.39084",
+   "url": "https://arxiv.org/abs/2612.39084",
+   "title": "M-ary Variance Pattern Noise Modulation: Detection, Error Analysis, and Codebook Design",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Shiqi Cui、Guangyao Liu、Yuanshuo Gang、Tianqi Mao 等"
+  },
+  {
+   "id": "arxiv-2612.39018",
+   "url": "https://arxiv.org/abs/2612.39018",
+   "title": "Dual-Cluster Architecture for ISAC in Cell-Free XL-MIMO: Simultaneous Near-Field and Far-Field Exploitation",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Muhammad Hamza Jehangir、Nayyab Nazar、Ahmed Naeem、Zinat Behdad 等",
+   "guide": {
+    "title": "双集群架构在通感一体化中的应用",
+    "summary": "在第六代网络中，通信与感知需要同一基础设施同时提供高速数据和精确感知。联合利用近场和远场可为两者提供额外自由度，蜂窝网络使这种模式成为设计选择。",
+    "sealed": {
+     "wrapped": "At1IbKKoTnM9ICG0y8CrEVXv0vw4pttjoAefsn4fkaLuJeZ7xTaGmWrXbncOnvpQRQZ2y9XaEqZTuG/ayZLIjHzOcrjIgkPdCxgYNqukOTfMl3DiK8BmbKn14EZK6fFzn03I0A9lshe6/NYpxJQ6kn6qp5rHK/cRVuOT8KRpBuHxxDk40I8jjQ9VvVR1tDX8UrS7Yw00G0YfKBG51wMxohWF/oZVkxtJWGjf2nBf5zULyACp9TNNCEuil/8CZmNJLJe0sKx5SafIaKQjysuR9HjtT5wrNrioHIxFpO55fmNIFmpFATn/vfdB+F2EfQVg13mV4L7lHWJe5Dx0Z8qlZswC+JNV9gw27cYbwtJsq4ZGNR8iI6cWVUYzXJq5+FyCzNh7R0Xv81m7kesObTt2WSYgFqscb0GEoGaXldWlXIoZCUr0m+s8+XlUpuua3Pxqsp+G4dVpFIIIaTDj5ezPuopda7KejAf2xXTGzvMg9tjxao1puw1g4E+UWHLV0MBH",
+     "iv": "DaIyMszUOib8atSR",
+     "cipher": "+vTCqJ7xgE09iVgGGc0cGDh9nDmqmWhRCKajHyHn78QU0/stxUpwNicRPSRWScH5q61zGp4/0RSBxM7DpxewPzbjXUn3CgJ4hv3pLFnZuu8pdlu1+isdk3YuOL5u+zSTFMERLAuPD9Mi5QmP1UgwnPkMMfhTIXboQFELrDS5hYnEKzJIyXXJTaQ+L5J6OPJ2mdX1N1se5mnXN4m0H1IyRbI2n+NBdePRLipFLece/dWRJ/SCx+F9Il7QrR1Bt30nVBPLFM72oGaFduHuNFtKx9+WzVWz6NPKmZ5E+NGQJWif5SwSdoX7MOV9tINfRlEDIWc5tanpcBAXZWWOS8aSAsBs6WSv3XiKl2TlkZNmUR6x46G1kFulVcG86X4QDxZgT480tGKSxk47EQ3nuIMSSKKNERDfZ4TXhbea2nINEdBwxY9aFWnMP9tgKVksxDRndIt9hKW8KjHmANoxVngCqHZ0bL3EJ+RiCfkF5XzhBdTyQCZSiLnmXfwK58DI5qyC0+Yh3hrqNcPHj5ZqG5SqaAJXx0OZjfeFS7SM24e5q59WTxaQ5Bg1nlMp6ROSs414IaMHKI3zNlzA4NGCQy/YTJQwf7jsM6K7H3Ga8Rk+BetwHSe7S9k0z86mva6PbQn5rA0ddKAUe/QzpQvWjgrVwNL/Q6rCLJ+f7gfyVhdo3n9DY/WMy1jwTJjJgFv+A/g1VCUAXy9LYmkrW6KFndIIlZ6zSh5XqT0w95J5FLO/ar1OFfxXTHjd65DZsycxGRMDgiiL3pnqQHd166C2oDbbEWm+wB1ejq6Ofiy2puB50MbHVQ4zBqeOQHPl0j3ZOvjTBxolnA0tDD53SImR6tZsoolMgx2uBY/m6+vpEixUv41AxNvkLmibCapQTmWX4zzjdK71Vy4pEtoQCxrV5FmitYg5w4/FNjGezbPRvqi3lfqdSaz4llIzNJnMYzEBTgD3eQSQlDTRLTxhbxGD2FxRTaRWJKTWzWOp8loJ1xWmPs8mt6I1/Hoa9yisqm5Wg0WlU990xvxynkxAa7LKCrCnLlaK1cB0rzUbs8gL/NbjP/okZFlQVWQ1+q3jM+D4Ih/JD3aNYBSrxJHrb2x0I0jmXAWGvvwMsVFfLilH5xZwJOH3h2Hi9iTvejexLo7dl6qkKLpGl1KIdsHeyiOLU1oVO3mZb9dewGy5FxMjtZFg2DBDdUuTGS32ST4qjckfIRKXy1J9l6u3z/nI7a30ncYlp/cDTjroXSxsHRqVXNhsI1pQg5LhQJjs4NwvzMnu4aTRAxsMLhK5Rt4AumfGwYgBJD4ITIzzGfUss3haWSZJgJEXuLlT6wkltIsjYWtsY/kn8GhUYYcW+YERHNdI0GmHHroM096boJcBgz6Vn0bzbaTy4R9QXwnaqBfKUcaw3kKtB7qVXvmpWeXBA2o4wn1kDgPhrrLNrRHgWN8UIrRNk2L9fxaInNnjif+LF5pToQrD5GRLCJTlUdavZTIZ/lAdvJ/Q4+ZEyOhowvZSvyw6RyWQuuHie/GaND8UX0Qd8IJ/5ZXNqovxC6l7ordDfHlGrqY+4NhDF+JizOoOtJTblwHbjUg6Jm8oCC1qN4rGMZTO1V0p34Vfp1LkHhaP1qkftwZIjR2E3zBVoEE="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.38847",
+   "url": "https://arxiv.org/abs/2612.38847",
+   "title": "Transformer-Based RL for Energy-Aware Joint Radio, Fronthaul and Cloud Resource Orchestration in O-RAN Cell-Free Massive MIMO Networks",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "智能无线系统",
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Yunquan Chen、Irshad Ahmad Meer、Qichen Wang、Ozan Alp Topal 等"
+  },
+  {
+   "id": "arxiv-2612.38602",
+   "url": "https://arxiv.org/abs/2612.38602",
+   "title": "An Analytical Framework for Doppler Compensation in OFDM LEO Satellite Communications",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Parisa Ramezani、Seongjoon Kang、Ki Won Sung、Vitaly Petrov 等"
+  },
+  {
+   "id": "arxiv-2612.38444",
+   "url": "https://arxiv.org/abs/2612.38444",
+   "title": "Time-to-Solution Analysis of QAOA-Based User Scheduling for Multi-Antenna Users in mmWave Hybrid Beamforming",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Thuan Van Le、Nam Van Dinh、Ngoc-Thanh Nguyen"
+  },
   {
    "id": "arxiv-2612.36870",
    "url": "https://arxiv.org/abs/2612.36870",
@@ -507,31 +617,6 @@
    "authors": "Rui Shi、Yanqing Xu、Tsung-Hui Chang"
   },
   {
-   "id": "arxiv-2612.32015",
-   "url": "https://arxiv.org/abs/2612.32015",
-   "title": "mmGhost: Geometry-Guided Statistical Inference for Ghost Suppression and Reflector Mapping via Collaborative mmWave Radar",
-   "date": "2026-12-19",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Anirban Banik、Upamanyu Madhow"
-  },
-  {
-   "id": "arxiv-2612.30137",
-   "url": "https://arxiv.org/abs/2612.30137",
-   "title": "Seeing the Channel Beyond Position: Attitude-Aware Large Multimodal Model-Assisted Channel Estimation for UAV Communications",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Jiayang Wan、Yafei Wang、Jiawei Zhuang、Zheng Lin 等"
-  },
-  {
    "id": "arxiv-2612.30039",
    "url": "https://arxiv.org/abs/2612.30039",
    "title": "Flexible Continuous-Aperture Array for ISAC",
@@ -563,19 +648,6 @@
     "通感一体化"
    ],
    "authors": "Dongsheng Peng、Lei Yu、Ping Chen、Jun Chen"
-  },
-  {
-   "id": "arxiv-2612.30613",
-   "url": "https://arxiv.org/abs/2612.30613",
-   "title": "Learning a Shared Beam-Pair Subset with Beamforming Gain Guarantees",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Allahkaram Shafiei、Quan Zhou、Ming Zeng"
   },
   {
    "id": "arxiv-2612.30927",
