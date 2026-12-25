@@ -1,17 +1,17 @@
 {
- "at": 1798176078904,
+ "at": 1798223598400,
  "stats": {
   "arXiv eess.SP": 17,
   "arXiv cs.IT": 4,
+  "arXiv cs.NI": 13,
   "IEEE": 0,
-  "Nature": 10,
+  "Nature": 11,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
-  "Ericsson": 50,
-  "Nokia": 10,
-  "arXiv cs.NI": null
+  "Ericsson": 51,
+  "Nokia": 10
  },
  "items": [
   {
@@ -106,7 +106,16 @@
    "topics": [
     "信号处理"
    ],
-   "authors": "Usman Akram、Haris Vikalo"
+   "authors": "Usman Akram、Haris Vikalo",
+   "guide": {
+    "title": "GRAIL-AMC: 分布式生成重放框架",
+    "summary": "在类增量自动调制解调分类（AMC）中，需要在保留旧类识别能力的同时学习新类。GRAIL-AMC通过生成重放框架，避免保留历史信号样本，提升效率。",
+    "sealed": {
+     "wrapped": "VXHOq4RzwIO9kVzkdVSwDAkNWg6sakXZXnKyLg6vHMe+Xsn+MCcy+pkMDR8jYil8FNF57XNiHnJsytxo6VZTKRHtGnG9TtLQgLzuZ56FeDREaW5tRBDYjUbwIAYpWi4U0SoxCjjaE+UGRq4L+7N0s2AzwULSaFlgrbwA1ZWWTfsn1F/hVu6AVy7762TPjAO4fheUtOgknqG7RKLZ8YiEONgHcCWXUq89t4MN4Yvq2/Eyc/KHZLUXKqIbwfC0eDfaM0rIcgtUjeGCD+pkplqb4dgm0I78Q4wabsDowB5KqV+JNe/Je7Jv20JK9xNnTLQuoOdAF6LIGEVzxj72Dk/eZcN68En5c5xaqVRHk2wqOG6E5G4/TAuIlpmK7etFeBzOtjvBviWpgyds5pNej8PzqXnboTQ8Ys7icavNSSqQLQOgzqB1kPX3HhpZz/umyzkLQaF1p+9U6t3jlKn1AVVl0/goIUTs2YRlqgkOvDEuxIVUU5T9VcipdZ4fPCZ7MvtP",
+     "iv": "wVszSk398gD6qz0n",
+     "cipher": "cd/h7CKJj2n+rnWd/1uaGhlBV32RJuVq7ghZoKa10BeKciRJ/n0apUrO51VfJm4jhyI6ekeGBgbe92AL5HeQmCPpsihPGJey5xbh92yHvXuOEVCidSrMyxCtzIrGqVLJVsFY37lrtXXM7N4xkYCbIEL01zCuaBNcNBOLBK+Uhi48XlV3jIhFkS3Ab2YR7T1g49FQtCGXem4+DcmsFQ/GKHFCirLg6XeKXRjB7xiZB610fFd1a7CTZJcTndOszxQSG6jNGooK3/NwtsBPwGg8W+Y/bARVqt2EmHCq9/zWI5QJ1J7ZY+Py8Qz/Xj3dj6OQfacj7wRjJF4Oi52vxIiJGdTKxZrP4fdnX3J4hVCybpcDfuQP5kmU5gadzQIQ8C6wAsyz1WNE1w0KiZa2ucddGSr/J94A/RahHhMQLoC2MkEhqUNxk2qiqUqsL20GoqMOU606f04vGt8Wy1vCyFsq+yNj5aPCzCN+ttfGpds8oqfhJfaar/DD0DSP7cCw3aWomRme3c1HNClKAbgu02oGfC7cQQmFGiaScUPV4PiPbkbV2fQTH3pkmB8VEeL+Yo3IAQHD/xh1cWgoPvHsw17GTakt+qHz0zAQZH5BX+Ar8nfghLTfaUIqHCyIGxMb8L4+iO+VL8aN/bHeR0QPmpI3OH083UT2Es6q1J3E0yc3QwDvNoI8NGVZdGuO78dWnGns+OwDIAEsr5yaWGLoFAFER6ANLTU6GSLN7CSjhWafhPn21jmAnRlWF6/dgxMdAKa+uUv1ODBkFgCtN7uTuQ/oOCFm4suOtV+fRq0wCA1v0ZatMB+iSv+KoyOs/Fo82lBakvnjWF2SpOLeVuZmZy+fTDS5qOsobVrppf4elbmFbNe2eROqh2DaQwdxufEoF241b8WOidX8WxBe0uM39kCHF82vMDwS7vEHwg2vyA5tQtA7ASBZ/6aSliWGB8YRjRRD5mNOglNxifxeh2iuCozDPUXk0crhb2HD5n0zaR6FbggGhKBgDXddZNhGcrXshf1FCBXtH8SvfUMvywXmBZO2CCZow4srZ15azpGi+kpYQgMOn637G7JVgIOVAntEbfiWc5knirq6R+hnY+wSUrWARdze7rCSGFHAmagDWFkl2oE8DkXz2Q77Jx64NIhKSe5fEXzAd3AD+o8zK7DE7MfRhUmxJ55oFDpcPpIWrE08SCbPNacz2QibhUrIvD3G2Zd1MlH3LkLwAnajp+bjeVZA48hbcr3YbaeP9TRBSGnQnVbPm6S5bRg="
+    }
+   }
   },
   {
    "id": "arxiv-2612.40425",
@@ -118,7 +127,16 @@
    "topics": [
     "通感一体化"
    ],
-   "authors": "Zhangjie Peng、Zhaotian Liu、Cunhua Pan、Ying Su 等"
+   "authors": "Zhangjie Peng、Zhaotian Liu、Cunhua Pan、Ying Su 等",
+   "guide": {
+    "title": "合作通感一体化在异构网络中的性能分析",
+    "summary": "研究异构网络中合作通感一体化（ISAC）的性能，分析宏基站和小基站的部署对数据率和雷达信息率的影响。",
+    "sealed": {
+     "wrapped": "QAjsTpk/kkDPRsRY5souNbVJi0Uos8piUYWitLqwmmDdds0q8atug3oKL6qUnC3bLJgI6QuusbuYRo1hiTsW9HkdXv5RR6xjRqkwClwiYZ/rHBA5rCCcOO3olUPGac92aQTJ90vpbXqchtLzie8FMolblc+LuY+32Z7GNkyCf5pKfSDwx4Gb6INV4SFjEd9k+NPHoHY040CBQrSJorSNWd7Jb9ZBX/dzQouBtsbeb8UrmMFSWO4beiIeuGSIrb32huU+LP7ZDGuZchijMbi+Uy4FyJ5QPHIXGgkqfgNQEP4OJwX7DevOuUZ9U2F32BfF0KsNWzT1GmxyPvhNhmL3bO8zS7634mVMsK3BdHwDGbpbxrfvvfOh0sWe2n0cRDt3CLkErhAS2Xtc8gEec6dXalQMQFb8/MMHMcjJaqD6gBzUHiqOzXD2QCB865WNyzrD90fjVrhkHGCTXk8JH3uNB717cVNFFaY1PxcZKMRdeyvUtwAINXoTAtgSsmBio8J6",
+     "iv": "dRqIYHczq2gddbMm",
+     "cipher": "ir54VrebQxzeJEjOjhkbVb54sS9rDSpEC7cU7F5A9AuJHtCq5lnQ7hXo6VxNNOhGMa+L1wHjHp29rLJgJQyfJLu/CsioP4nBG5x9gTkbLkyK8xSPKL1uc44YysM1ZNG12nUnKsuXPGGumHJFRFLy/7AkuWIB3F23KHMGMtb7TztX5V6Fc76F++VJYecoabFYo5//SWz3Fp6QACUoKnSase/bhLpBZnLW1FldLK1xXfFZwWufOxJnZANMblTHWhFjKMTLYXelz7ojj8aJZv2AnWcWT0bFfGDw6yjaYeR/UuFdJitfqLqOaqZK1QjdnqKL4u3WL9t/l0sVH8p5/y1NQq6ee2QcfiUVdhUoys3PL0esRW4vSQoI5s10tR5loiEEGR9htJn9TaWDOWFlhRuw9HTmGp2uVT2tsvL61d/hEqXgrzkietCMg1Y1b+NsfXB0DCSx8EhSzjany+M4cfbHvDsy47IMrSPtodpWXomJwgjIQ6pc7c9EjcOogTEBlHFXRsgKGWlJuTPP+8F6crMiMv5BMbX9F+kgkhLuWLFvEpT5t+z2US9kuEckjyDDdGUx67jCtv3JOyjBNlrOradDItaZQKcjsHeGJFs5E0XJmW6EAckl79NQnxTBnLp0/fX+srFdM54r6xFCoOr2x98F8TDdAMe44sKWNgY/F2bke7DnS8uYWjbVH6EIIT1XFVtOXjyzWl/PO5aFLtRCikFAXqTK04JV6vjqOJtiDuVU/kM+ua/1Jvttn86J4rUZR8T68QZDtRDfAQ/hegfRHh3mJM3omyuwo+OQPipQhcCAudCwKFKKw5dU97TtCOiwWM9+Xeyr7eY0yXmPnkxpTfyFWTxPd5O5VbnyRQmvC1uf1CiGKsW5xyh4NVxL8sQxE32BeoSOoMRJLPYJ52u3PxakMSTyOzqRe2+RW/TPel4fueJuYzQfGc8RIhh7qUMbdXESbtiVswgwH1Fb7OxuuqTHc/1pYOowVkh+tEstRGgi7uEz0IryMlZFcrQdRLtNQOSQLVh0FeHsAkhutp/j1Ootiz8ScX/PrewTtlleg05HVUV4ceJEZgevrqFMWWX6XEMOROjFYy82OSpH9qn4JKnAagry7Aa/RabvNg5/u3zDotlje121aMUxpLeXNdVLEbO+hCHHmvm6/3P3VZ/1pbyNAcEp8zWxefP+Zr2YCi4uDgs0PaNQKiz1mdgYSkpGrKcUz5dIQrFkNjLeUmB9B+2hTKkY1uesVBbJ4JiwJZMF6wc46odkA1ht/VhQE8jEBiHkjwQ0P97HpCf+tpj2aU7j5LN7PE675itt78OklNbUCMTXoC0fCdkCqdO/BSUTxUu9eFM/KP0eUSBtVCVAcByYtsXYdD/e3D7bljicLwP6kyZ4i0M7In/V0pZFxxhUk3juYzRQ162m/CE8NnJFwGApJG11G7EdaJ0MtfWOmPNo7s4BNvOXMQZctB3TzKTMiBYcwIgdMphreJ7fx23S3x/LzeIfX5MpMgPLYalYM+XPyJGaf0ufzVa6SPQ="
+    }
+   }
   },
   {
    "id": "arxiv-2612.41069",
@@ -132,6 +150,18 @@
     "无线通信"
    ],
    "authors": "J. L. Chau、M. Clahsen、J. M. Urco、T. Renkwitz 等"
+  },
+  {
+   "id": "arxiv-2612.41162",
+   "url": "https://arxiv.org/abs/2612.41162",
+   "title": "FPGA-Accelerated Channel Emulation for End-to-End Wireless Digital Twins: From Ray-Traced CIRs to Live 5G KPIs",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Tetsuya Iye、Kazuya Ohira、Shohei Takaya、Haruki Osaki 等"
   },
   {
    "id": "arxiv-2612.39240",
@@ -612,18 +642,6 @@
     "信号处理"
    ],
    "authors": "Ziyi Xu、Chang Cai、Shuoyao Wang、Ying-Jun Angela Zhang"
-  },
-  {
-   "id": "arxiv-2612.34097",
-   "url": "https://arxiv.org/abs/2612.34097",
-   "title": "Pinching-Antenna Integrated Cellular Systems (PICS): A Rate-Splitting Approach",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Hyesang Cho、Dong-Hyun Jung、Suhwan Jang"
   },
   {
    "id": "arxiv-2612.33190",
