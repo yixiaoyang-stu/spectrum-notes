@@ -1,19 +1,138 @@
 {
- "at": 1798137053422,
+ "at": 1798176078904,
  "stats": {
-  "arXiv eess.SP": 19,
-  "arXiv cs.IT": 7,
-  "arXiv cs.NI": 15,
+  "arXiv eess.SP": 17,
+  "arXiv cs.IT": 4,
   "IEEE": 0,
-  "Nature": 11,
+  "Nature": 10,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
-  "Ericsson": 48,
-  "Nokia": 10
+  "Ericsson": 50,
+  "Nokia": 10,
+  "arXiv cs.NI": null
  },
  "items": [
+  {
+   "id": "arxiv-2612.41337",
+   "url": "https://arxiv.org/abs/2612.41337",
+   "title": "Joint Detection and Localization of Moving Targets in Scalable Cell-Free Massive MIMO-OFDM ISAC",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Guillem Femenias、Sergi Liesegang、Stefano Buzzi、Felip Riera-Palou",
+   "guide": {
+    "title": "移动目标在可扩展蜂窝式大规模MIMO-OFDM通感一体化系统中的联合检测与定位",
+    "summary": "研究可扩展蜂窝式大规模MIMO-OFDM通感一体化系统中移动目标的联合检测与定位问题",
+    "sealed": {
+     "wrapped": "QeM41h75ZHL5bPuTuC/E7AXWdh1+IBLsqGCuKzNvCAE26Ypvg0DFvzy93kWhBwqT54HMF0XzbrHJMHi7ia+jjCNU9X0BKCEHlO91hbBwZZ3qVdi7rDFcd6TXrHW2azU7WydNjjVI3AyGE+cHLMSpWD7wfzk2zvUxoYcu6/UmpW+sVtXlTprDRfSZ8sWQyXWhYUnAVDJO9B/Fe5DKjnIPlu9sldZo6492O2bIB01CuwLho0y76HKRkR1wxc7o77VCRvaTxKZmdKxp8q1QLnfNZuMzbLlrvPjPmtTbmo59tc546bqTF2UqRXXq37nqTYqF5ac4+SzJtfHUtxUdjcsrGZZ/v/91Gna4mjts/tpCqX4BDyzRjELINtjKnm/n4DE0cQS6VEN84AgM+kzcTuKJfmtjTz+EykWgUshTXR/+zmoAxxGk4Cv63WrnfqJHubHcfRWq5QtiGqBlWZtfIhGK5xz7baDo06TxJ0Z+am3eyyAiv2YjU01VSnlGJGpM67zC",
+     "iv": "i9M15kmFQqqdwEMU",
+     "cipher": "WdNfIRL5WpYwX+L8xNyT0QviAjVseyCf1litJBsN8O9JmXxpduKann9UoGEUlBXYKiOF4+wh+/+KOBMRuT3/IEZDEYzt+Le9NQRIEp7dqkRc0RQIPPGDL6S1WDqlwCRJ/2UoHqWXT2T14Ei08/F499kQIvpm4rjWq4IhoZYDz4dax/exI/zu4O1ao8YpU1AerPuo2RT0KC+1xJLrcypQybNaDDK1ZRu+WEy+6RCsQZMZucZ0+KENbmkcHNXZ3egcfJ6bFMIsEsd9y04MwHtXx35n/DN1ftYqHui+VcFlyjzKQlUxcbugdBljaJUxPw0ZwdQyCsCA+dp8vJtgMaUOt7m3ozt5j8CkBi9Vv2/3leAqDviyw4Aiy5UsXUygLdWET9irAoktPI/zeotynvaIHNi25jCjrDwGP7PqjsvAGpq2MTO9HaDK2OFI+j7zT5IoDIQKo+i6j2oiwHlVgZqs1WBar0nRNfa0vHyvkHOq4qkN1GBEssCqiRi88Mc93e8iqQXCkFmeSeDPoDg0k4UaN/q0C9rfGCPmdit5122URXaHU0kgMUuMeWfgutqG6HkFrM0I/yTsYbmebARZaxxsrqDcT8dH5wBO+4JSZiUekpshXBITxDUDE1D8S4eA6F7IsAYQFY+md/5iB1AG+ZDfSrU1wyYXFziC1guMQKZrL5A1bStBoVLBRPGGHOy4ysyn1hgJUBjmhe7EZS3T4oX6c2AKV1gH5L2aUS1WkhgMFryNrtPvHXi7ukOwvee9wVY6AY3551g317oxdO1SUFI8TY0WPEAbJwpWxyyMMFX+K40rADmu1jJ0GQNz3zBi9m0CC1grM+mqxhrHD2t2BFRYBZF+onwxIqy5VUvkf7bRRasVDX8vC3ybJ0pR7gqOxD/HME9wlTzf8TC2Kg+lPhO8mZwSvVgcn5z9CGdQCvN0V9QVYqrDg5PAPU1RcQqBDagzocKmzNxGaNRaM8tFwxflMRNqYeserEVGxvic2DKLlWSevDbp/xM0o7V3NBPJxJlrMePlxrsYv7/EKACbOnuQ/ekoutPJE2wK3uDFt/RUm6Gu7gYY0lZLlempp+CvLozSm9E7uAPBLgV4ELbUL5j4x90vvmrIGwF5+/6cWA/EaCmq0eXPmatZJXFm0Ta5Erd5PswEqBSkIA/4Lw236Aakp5ZMv1dCaq505MpSWm8SA7C/SD4MlLtpNxwnwfUvZAcPZ3dOooE4zaXNrgqLXok2PzlL8lqnewX5mZXpsSZAVLV1ls3FpmL/RxmbhsxHvJdBLasQ5XSZrHzgO1cWUvnSl7wRkzFf+0agfrKiEfZe6LmfdTZ0OC7X9ANLhDouniCDYY0gm2foWRciMwhVjq8IDzYCLrqDTkKw+AhGpe/7UpPkBW7Xhj1hqHUCRy0N5OS+lpJA8quaMliF7AIxE1FIgsuNmDCO4ycwUClJeZ+V1sJsVkyuMcZfoLNZyNSBa/9jMgv2ETIyO1nYNgq8qe98ZloMDRaYzMmE/caWY+GeGfTm7EIc39bFawP88oh5NzX2MZCtS7CVSn14bZwUoMxHWST+sH7ceuODVTZIc2yn4hVFNZkOVHSB3GHMNlsV86ZuzRiQmyzXHyOCLbiRD8zNOxSPp1ZNM++EgEnm4DqxgiB2h5z/DmkYGoZjg408Uj7fRxoqCgW7upsFI3IVCblPMphFjxRSbQoXS8OS4UpcFHr4JXqTpjaNf7aobg8BYZ/cp0tQNJg8KSiW7AJabiBHagHVIA=="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.41050",
+   "url": "https://arxiv.org/abs/2612.41050",
+   "title": "Generalized Pinching-Antenna Systems: A Radio-over-Fiber (RoF)-Inspired Framework",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Hao Jiang、Chongjun Ouyang、Yuanwei Liu、Zhiguo Ding"
+  },
+  {
+   "id": "arxiv-2612.40930",
+   "url": "https://arxiv.org/abs/2612.40930",
+   "title": "Joint Detection and 3D Position--Velocity Estimation in Cluttered OFDM-Based Cell-Free Massive MIMO ISAC",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Maryam Darabi、Sergi Liesegang、Emanuele Grossi、Stefano Buzzi",
+   "guide": {
+    "title": "联合检测与3D位置-速度估计在OFDM基Cell-Free Massive MIMO ISAC网络",
+    "summary": "研究在OFDM基Cell-Free Massive MIMO ISAC网络中联合目标检测与3D位置-速度估计的问题",
+    "sealed": {
+     "wrapped": "hO1e30OgW7Ej6ZJPfvN7w3e1McFPk007CTRTIH4mA37EnqQGchZ9tZcyODKZUwgQ4/ImsT6qr3a4o8vtCXzZfvLHrNkLWGXBIj6gx/lD7PLKCRu2Jce3RPqOmCEMyAs8g5/vSyjiLSE7N6LynptMCHFD2Jm5y/QsuCHTN8Qu16A+UtwhTXUBqVrMamVw4xiSCALVfaEu08R95k9ivyJcLAistxhx8arjYMb6npBdyEBeBCEb591aAtyopR2nSvM+3Pe8GV6v9zmRDvUS2chomj4uaFwCEGQRtdzc7k0R6ppBYYvt/Xk21toMF6nLhiPp/OSE8q9gFUUpInQJT/cmQ35Q+YFUN7EQm6yKec8ie22beoIQiUi2jpFJ77jLeosq3JJPh4j81Thc7GCP0ZXFpmAYBDfwtaEnpgV8yRgiWJu/aNOpoZOlm//51DqGee4KTI6diwAeYA7XGVdZMOpQWiBMh3KuR+6XrEpzHROW8aPMuLob3SMJV0Q7ZhlydwE7",
+     "iv": "dXVKxN96tGwXf8/D",
+     "cipher": "AeRElbVJFuS7QvOntaRaG3LGL1+0aBu2BG36l02Yc3bsWCOOZAiuaLl5SkfkKhWuk/NyQM/XmHedXk09k/rAAb4B09MAijjH4X4onZppHZ04HIUubZE5fXZJv/9b7nEeIQXOMPWXMGGbP9nL5eu+RFeZyFy+jDBKDBjPpast71CuofgGbdm+39r2PEb0hOCTqmut6hEdgXK+4Ny6Iyf6zdzn1av0UURzMrTcA+lg8rpo+vsWMVs/CHEe8FbQUGvYX21jOxrl1SjYmrQ7HKgC2lxEQJOKhLHicN8vuvRUPNwzwbtDZBvNooHbnV30AuogrXcGXDbV1YhIMItYHJ2w3beV6ScJeqtIolUeHMZyHdYCrQTy2YoY8JbIup0cJ6V+IUIfaj8npm19FxnBu8xGEh6tU6JD3ehOq7lH7NdvvV4T/pP9JA8fsE5J8JcG1CzyVz88CmkJXCvhcMTPv5tqHhjQwlshNuIAF/KJq3SCUoBwLcAlGukviu+9xWtxw5kfaieO9NUztc4M9OH+9zMlvkdoyNvzQieZhT9ci3UwPZQnB06DIDRs6Bnu2AnjejCrdSy4uD8sExBrknlTStcrtYb0TUgGot8L1bEOBayt7YrVVZmtDvy8CCNdZjo+t/taN1AdatDp7KsI1G5uIl1Sc/LZ0Yz2/POd4dz5szeytRqe9kHsHnfVLuAWMO3ZJ9MTB836E5dvuq+XInxhR/4Wm99oMTa/RREeoraebl1V4guoGOeKBOXg1GXb1e4SndQ/vd95YroUnUCisK1WGlZlj4jwA7ZzzNZX/eOvoUwZqBXain73oMZfIZOOFiNihrphxda7h/OSEeNuzW1TH0i2gC76FnqBUgiQiazlOQ9NUsw9dffxqiXrfeGhJ0yH0QS5GIzXxM2MEC/J9ac4R/BGthgZnFv9L2eWuGJH8mNkU2xQh/A68+ZNvxs47NwwjVemsTCZrlceVfDW3WHvhkPa5HHTlk6fYJP+grmuzMXubRxH5IxtWMV0hQ84TVWlV0+S4iBTBVLPFEbpiYEZcdtnuwveyOF36BVRQVlSkrse3vQDyViSnWcsAQ54QbWovYHMCmbMLIazsSvAJhDiOTT9ORdvxDO62+leCPygbhBPNMklIhhwKjfu26YucRrXZABKD6evz+8qRXICxnkhxzcithOm5Cgov/4b31MdcplfeiW0DByObb6sJWfmtIROg3FetT+xLg5AwHcnhF47F01omCmUr5zjknW4S2dWrsbdkzAyYOouCRlaFcfVJHXkGOrS/5WeNxDeE4+q1xLLEUVt9NqQKY/KEIEee9tKG7qagzrG6BJ1hMLtwib2JS1a9kJQ+erAbraVge69D/OGVBlrW1VYFscdwY8mTfydjAA7VnA2vZCA"
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.40822",
+   "url": "https://arxiv.org/abs/2612.40822",
+   "title": "Kolmogorov-Arnold-based Multiplier-free Non-linear Equalization Algorithms for 112 Gb/s PAM4 PONs",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Rodrigo Fischer、Patrick Matalla、Sebastian Randel、Laurent Schmalen"
+  },
+  {
+   "id": "arxiv-2612.40771",
+   "url": "https://arxiv.org/abs/2612.40771",
+   "title": "One Receiver, Two Formats: Joint Demodulation and Decoding of PS-QPSK on DP-QPSK Hardware",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Daniel Platz、Rodrigo Fischer、Jonathan Mandelbaum、Gabriele Di Rosa 等"
+  },
+  {
+   "id": "arxiv-2612.40431",
+   "url": "https://arxiv.org/abs/2612.40431",
+   "title": "GRAIL-AMC: Diffusion-Based Generative Replay for Class-Incremental Automatic Modulation Classification",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Usman Akram、Haris Vikalo"
+  },
+  {
+   "id": "arxiv-2612.40425",
+   "url": "https://arxiv.org/abs/2612.40425",
+   "title": "Performance Analysis of Cooperative Integrated Sensing and Communication in Heterogeneous Networks with Matern Cluster Deployment",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Zhangjie Peng、Zhaotian Liu、Cunhua Pan、Ying Su 等"
+  },
+  {
+   "id": "arxiv-2612.41069",
+   "url": "https://arxiv.org/abs/2612.41069",
+   "title": "Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "J. L. Chau、M. Clahsen、J. M. Urco、T. Renkwitz 等"
+  },
   {
    "id": "arxiv-2612.39240",
    "url": "https://arxiv.org/abs/2612.39240",
@@ -160,6 +279,18 @@
     "无线通信"
    ],
    "authors": "Yihao Shen、Xiaoxiao Chen、Shan Cao、Zhiyuan Jiang 等"
+  },
+  {
+   "id": "arxiv-2612.40039",
+   "url": "https://arxiv.org/abs/2612.40039",
+   "title": "Marrying Delay-Doppler Waveforms and Parallel Computing: Zak-OTFS on GPUs",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Chung-Hsuan Tung、Junyao Zheng、Shachar Kons、Anton Monk 等"
   },
   {
    "id": "arxiv-2612.36870",
@@ -483,45 +614,6 @@
    "authors": "Ziyi Xu、Chang Cai、Shuoyao Wang、Ying-Jun Angela Zhang"
   },
   {
-   "id": "arxiv-2612.33994",
-   "url": "https://arxiv.org/abs/2612.33994",
-   "title": "LUMEN: Learned Uncertainty-Aware Manifold Estimation for Satellite Positioning in Massive MIMO Multi-LEO Networks",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Jalal Jalali、Mostafa Darabi、Natasha Devroye"
-  },
-  {
-   "id": "arxiv-2612.33948",
-   "url": "https://arxiv.org/abs/2612.33948",
-   "title": "Near-Oracle CRB Optimization for OFDM-Based Multi-Target Ranging With Limited Prior Information",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Jialan Tang、Fan Liu、Yuyang Lu、Pinjun Zeng 等"
-  },
-  {
-   "id": "arxiv-2612.34380",
-   "url": "https://arxiv.org/abs/2612.34380",
-   "title": "Gradient-based Parameter Learning for Discrete MALA in Coded MIMO Signal Detection",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Yuto Kawai、Shunta Arai、Satoshi Takabe"
-  },
-  {
    "id": "arxiv-2612.34097",
    "url": "https://arxiv.org/abs/2612.34097",
    "title": "Pinching-Antenna Integrated Cellular Systems (PICS): A Rate-Splitting Approach",
@@ -532,31 +624,6 @@
     "无线通信"
    ],
    "authors": "Hyesang Cho、Dong-Hyun Jung、Suhwan Jang"
-  },
-  {
-   "id": "arxiv-2612.34170",
-   "url": "https://arxiv.org/abs/2612.34170",
-   "title": "A Mobility-Centered Survey of Federated Learning in Mobile Networks: Challenges, Taxonomy, Applications, and Open Issues",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Xing Chang、Mohammad S. Obaidat、Muhammad Khurram Khan、Kapal Dev 等"
-  },
-  {
-   "id": "arxiv-2612.33212",
-   "url": "https://arxiv.org/abs/2612.33212",
-   "title": "Multimodal Information-Based CSI Acquisition and Reconstruction in Hybrid Beamforming MIMO-OFDM Systems",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Tan Song、Yanqing Xu、Chao Shen、Tsung-Hui Chang"
   },
   {
    "id": "arxiv-2612.33190",
@@ -579,19 +646,6 @@
      "cipher": "SVmyvP8IkOFbkYztls0dTbctb6Qi6TzWhi4JVqjzWEJh4PuXOesraJ1G9ws9GoPWpd3xa+JUO8z9Mxtd+H2jRhz6CwrOTXJj+A04wtNV9sl7rk2tjOfgX5bciDwcefyKjUjqMN/1LwE0WVR/i6w93POku21wEsaPjAJgxYyBnp0H4yjYzK1piah2q53AjDWx9hB/fZ8tuVPZ/Qw9lcVbZ2/iRmRydRYcm0ggOPhOhIXk1Pb1P2FTkuDAJ/nYPd+5TJgUQ0XmqTRlPbUIT9yvlRVzgGDjq4Z7IBJKw7smF0aN6n/s6dgoxncXTiDYg9igG7vfDKVK9peeeGTwukdQU3J8fHSiSZCfBHXgGG3u2cu+BuKnXM+BdQwAzVKNjkii16Lkca+sbFi1nXUr6tIRU7vc0+GivnUx1hhuZHBSjthWOtPuzsZGV7Vsz5rt6nieitsSj3ICvTo4jX8JUxYlOa4RO3cy18Zj5uLYwYhWajXIjJg4KqUPiMR7PUaDEGMD+CjjvEx0z+bKjJL+e0K3LyYvO+avnY6IlkzNdybUvlaNiGTkuaW7amJtUsSZfiK+tgR0jl0c443dgIakPa3RxbmMdbLMlR3aCWJhb8yX4xM+GEsMwQU7BivxKwEH6Jt1u/88Un+epQB9fPWrOrwS98NcsHbJSIYnKGn7i883r3nTiksk+To03WHBN7K89sTdX5EuC6SA22fV22MasLoEAeZ2c0IwC81vi+oflyWLNSRaKsu3sl1JNG5eZWhWgOCUss581nrjHQ8jILcY7Xs7Y/AGtUH65FSZ344bqLRPyWPM7IC4sZ9Yn+Px95/hUJmTEk9QnAhHuHn7Rq5uBxEBufgZ+5M1Dewe+p8Ce+GefGJ3pdesIA+Y9NUJ0Z+7q55hHjJUAvf/csHwpv0pjibirpOojFDVhF0Nr6aZxYq34N2C6rh1uNMVPCQIxetWSqEvgKJPP0xIReGOZ2p2/N9G1JA4PaZgsllQ9kYCcc8AiGRFoFG7Skk0Mbq6g0UlOL6InHSalaQxTnIphnbUxYyW3MjDuwEKK74uaOZJTn3QOGpcUkE1I8LuXpbbWbOrYEeBcaX1l7qkJjDm1lTGjI5QmiHS+nV+ooiAecE9lLAp+9RsQS5RW948rYqvM+iOG13whlvssJBhTpx3WjTLfkEWVJaUFUKXKblJly8TGXHfJBFWmYN3YvjBrceMtHa/GPAhdtoqeIffEgY4kkRMxGeFNtEDeLB6UBgR4mPGFBEkFwO6wF3yE1dk+LAleZwqFjrGKEQsLUeNBNBy5Nc+jybAGhOrQcUYT18RBuVcdh55I0mtaPlarp2WZrD/UYE2FmUeoSzJ5vnzfke+d+/JIhrrJwjYt3oyFCUjT3LQQ0QY79Qwf084t3xPODLP0WSZ7MI7z7IUuEdwZwGDO7/9tFUqhCkPcu5V2p2AyxBHeuncBNMzzHrcYK0f5oiIQNh2AQlXdaEPq1gUnMp7YB1hq/3Qaa6Cyge86fN6p7IWGvf5bpVkkG3LFLWP2QG5jPd/re1EBTzyZX91x96WkS28VwFDTy2xjAWL5+LFf27o9cDfnNPMB3WuWll8uXYTp3lBjeaoEYqZe+T4csrhcNh7Ue1xnVsgOeUpXWsZHyioqE329Ts2jpRRf1YOnkEgKpv1MV4LzmomRhOKJK2bvxEdn/QKiU8rWgSwTK85sCicYSskyca5z5m8zQ=="
     }
    }
-  },
-  {
-   "id": "arxiv-2612.32938",
-   "url": "https://arxiv.org/abs/2612.32938",
-   "title": "Self-Attentive Channel-Token Precoding for Multiuser Massive MIMO Downlink",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Tarvir Anjum Aditto、Utsab Saha、Yue Rong、Md Rakibul Hasan"
   },
   {
    "id": "arxiv-2612.32276",
