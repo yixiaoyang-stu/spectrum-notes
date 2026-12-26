@@ -1,17 +1,17 @@
 {
- "at": 1798262341304,
+ "at": 1798306330821,
  "stats": {
+  "arXiv eess.SP": 17,
+  "arXiv cs.IT": 4,
   "IEEE": 0,
-  "Nature": 11,
+  "arXiv cs.NI": 13,
+  "Nature": null,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
-  "Ericsson": 51,
-  "Nokia": 10,
-  "arXiv eess.SP": null,
-  "arXiv cs.IT": null,
-  "arXiv cs.NI": 13
+  "Ericsson": 52,
+  "Nokia": 10
  },
  "items": [
   {
@@ -47,7 +47,16 @@
    "topics": [
     "无线通信"
    ],
-   "authors": "Hao Jiang、Chongjun Ouyang、Yuanwei Liu、Zhiguo Ding"
+   "authors": "Hao Jiang、Chongjun Ouyang、Yuanwei Liu、Zhiguo Ding",
+   "guide": {
+    "title": "RoF-GPA: 高频通信中的分集增益与复用",
+    "summary": "研究基于光纤的广义夹心天线系统（RoF-GPA），用于高频频段（如D带）的实现，提升LoS链路的利用效率。",
+    "sealed": {
+     "wrapped": "V8+X3rCKvM/o2pW9mBNYQIDNdgP9J74wpYWQrv9/QyQ2v8Gl/SS+KruhQ/zC8zmMt6xieR1qIvUwHuzoqL/cUEL69k6kTVXUfj41htzmPin+Mu6b9TDVitmp6oOmAjxhypmBZNCDbFsGWXY2UusPVBnwzJjZEUISfVgqbJUCqpf+j8dt6Xt92UwWcKtGOnYeh/5ii5eLyJh+IeK5rI+6Dby9w+/zOMEPAJT1brdsx+tbo9lZr9NpLAnGtnPhtVd1EEZB1sB/ME6KLv/0grMjUwcKZNsOggC2PEnaRozMBrYhhqrXtXbQiikB6xXkJSchYM/+BI3Sjuqj8AR+kPAb+YzGa6dlhtw17/IFcFOsaz13upABd3ygaw4nzls1objlX/p2rLsdP+KfwydROzsqas2K3Tj45Dfu/7ojRKLF96LO3jfJHKLXZryoVN7N3wZTDXICjn62dWntxBTz8ibACpEkf+J3rezAzn0UZwdk95lhwm93o4gzEIlHNz9WhYvz",
+     "iv": "lKOA8DM8+cp2tqNN",
+     "cipher": "PASFc9khMqtr2SIbCHx5Y63++yXTOeYuve8s1owAOs6JU2QNRPwd06JzogwueOxFfiPAYjXf4gAMX2w137FRBrpv8FFHHU9m1wvKU71PSkUwB4ipJ5AxCxPwzHNwQXQ/mEfkOb7zaBtfeWqJEpUe6P3C4m6EXACUCZ594IYpMZhELTXca+Vg47+AyYVOICFdwhwoDvxqWp9MdJnHZBj+u+Wf0SMEkvCO1g1k9lhqXiSvwsV6ctULy1rxW/NxtyDC8I3n5k0LhfIITBlkFLNN3temarY9tPnSZEMY8oBmn0B7+Ec90dDSArxYNCe27R1yV9z/SRAKp7Yc4EKUeuKflA8MzTJWZjuES54g5gIaGnemXI2RJKukJRB3QuozOTl5Sv9DGrCHXmwIjkhVIDAI0jodaxd5RHhIREOeK5L4/NkUxsTpgrDB5t+sxP5CR/R73T+76b2RH0Jp9oNMIvhVOrk05W3C4hG34dNOEgNKiqOSLBrHXlSrAeMVQwoj5n/HoK6UibhkY3fSyxSDo9AMbyx5VKR8Xj7R49pXmsQYc6DaYd15QBwWLUtlh5OPeHnNX8zj9Gx21U+P5sKuDNHFTHr4MVVDnB059et5kFtzMWSnrQ5qf+fU5JIMhEyI8WS9al02phjHKXmYPUOZZlZKB1GPuf9txbzEpn/n/o9P+IkFXOBwEtzI0vxgDzqapuhbV4XZkuO9gxBxuQk3jHsA1K26p4q4FF2jUryugb2gW/l3BKialDMFNeEYYShyQ9KfXV8IeCS6B7oJjDL9b/whxG+ePsAL+/RHRC46nd2e3bwc9aSVPV3j44+9tdHn40hDcfr/6Md0M2O6pDlL+k8TjYxN3vGhpyh7PvzKiClJLJZWhMoPxdwhMan4yhlUqkulZAAXhj9Zyl4eOGMSNYL9TrT7N5Mcmj9cXVI7yIVNKr73FDJVm1j/oCy6Xcg5W5laUgNc4f0PrVSkwcEN95hnDbf+u/mWVeBXqI6x30H73yaqdetvgIi4iKjejePori2dEzXNsoWdGqq6nRUZcWi6rdcFutWia5w1NZ+WXATMREpmBSFCXnxpFCH3/PyiZNlKTOGbjFKp/5RE3RmbpRSVnyxg8Mez3JsGtyH8L5f0/iu8Uc4PvOrfveOyCfBfu1UqzyX4iV8TiExVDDTueg=="
+    }
+   }
   },
   {
    "id": "arxiv-2612.40930",
@@ -149,7 +158,16 @@
     "信号处理",
     "无线通信"
    ],
-   "authors": "J. L. Chau、M. Clahsen、J. M. Urco、T. Renkwitz 等"
+   "authors": "J. L. Chau、M. Clahsen、J. M. Urco、T. Renkwitz 等",
+   "guide": {
+    "title": "多站气象雷达中的相干与非相干MIMO实现",
+    "summary": "评估多输入多输出（MIMO）处理在多站气象雷达中的应用，提升风场分辨能力",
+    "sealed": {
+     "wrapped": "cJRgVy/idP1fQLej9wHeWqwj4qIX5DyDY3eQOqAe6X0UcYDwu4Z3Jsi4qsZ+DccW7/jv7/q4hWcasjrJ3bWgSZmWwxVcgjU2zdiytdwCPkHrH2804Z92nNrPCi5YvEbBiknsDvhlr+qce87a1aidRIhCqTU2/c4C1m8zuOh4vqHmainFR3mxypOqlBVdq52crB+VsKRqCZ/ow2Szj4i70Fc7mQ8T1CFn9kjBbO8k/Qg0Y4jJTSNp9F6Ov0MCdY+XOARbsVKKpBiTilnwUBwoW1LRVtn4qkcoL3LCpLmV/9pzwP2WWDkganieD/LQoJii9UF88npaSnL/IQlTF5NGUFfsC+86E6EKaUwibD4TAW54UVstjOGTwaEND8DOspjcLNcXoKz5MsLGi+9yaONrDbtsvwW+dW0FXK//WyIXIPt4CxvJoXGuiP/wawcnMCnmbakTJhSfZ2V8iiH8Mr+e4JSiHIatLw1gT7djmoJXThTa+OOu6kSGgMDQvD7/3JSL",
+     "iv": "3LkdB+5uVMz19enO",
+     "cipher": "wg95k2rAeAozR9b7deY1/ODUo6P2yZTU1kOih+NjjycId0UgvkRXDvJ0dTDNX8mrNNk+c7E0a6mVDae8Dsu7vbgCIqZBpL8cYgp6NU3DURrVY4IyglL+t/UMZ7IqPdDxbR0+lCbE4GXvYdYho9elheB9CUW73Wzt9WQjwq1UJOZ7AhdDwEMCqdRZKZc9CC4uUVoalHN/RFVFCa83Jgr7O75T1SaoLzLaHpVX79AQXCKLXNCKtdVl6HQkKUzjM4RrP9XDH6DfpwDrXUfnJWyj8mWEbO1Sp/rrSVCbtCAzQVxoIRRATyl0jxa1w4EWSlFhF5mNvkMpthUfggDVF6qQiRmtpJ/Lr3Zpruyr0Sg3XarxpuL4Yxv8WCzNL4RJvmQv5dkT98MUzw1E9TLCxV1Zs5hqhISZzP/ZspRS7B0414VhEe0osEhhl/jnTGHEaBQszaiztuL2QTWCzHOoRNhy/cq/VzF8JWLJk0sCL5rEx5eo6YQ6tIVlEblnpwcJdSmGkz3wj0+smxV6046oOwq1i7fvjIDN8caHDOU/jPD67AZeflhEho3GuMMhHprE/qVcIcCyPYyZynluQX2dkomnOPxEXe8yXj9fzAqWcyDzkllrpTMmQC3pGaK1in7AN2SDz+pyGZdzyCuQS1vE+uZySzsuBOVlghSVm9EUDg97sKPJEwg0V6xZj0cBtXBFCQ59z8kOWppa8HLzvoJAYtSRsNSts4KOlYaKPoD49zcOAhnNWqq74/jYmXlFridLx/auHWC9jkAKzEyYn7SMw6Vz4Wbo1uhwzLjBRrbkvO4GnqAebWuPjACc1LDiZuAW/Yg7Y4NaOmV0jbmFeE/KhucaKrpcS2NjwR27K4PfYOM0GMjUenQRp1Kc6MO7HUni4awDXIF89QEWeJpDdOCdvxgW9IEBPledh7qyoOm8+GH1LkmYvWIGBPeqcLYVYC/gGF1L0OwSrWtaM72hPgLON4UiDxb2g8ieQC5w4HcJR+m53EGcAktM2o+es5gCiZyjsXIhy9/1UDQtfz/X9rWDN6PoDQC+g+geoK1WngXuTttK"
+    }
+   }
   },
   {
    "id": "arxiv-2612.41162",
