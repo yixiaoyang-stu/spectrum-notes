@@ -1,9 +1,6 @@
 {
- "at": 1798223598400,
+ "at": 1798262341304,
  "stats": {
-  "arXiv eess.SP": 17,
-  "arXiv cs.IT": 4,
-  "arXiv cs.NI": 13,
   "IEEE": 0,
   "Nature": 11,
   "Springer": 14,
@@ -11,7 +8,10 @@
   "3GPP": 4,
   "华为": 13,
   "Ericsson": 51,
-  "Nokia": 10
+  "Nokia": 10,
+  "arXiv eess.SP": null,
+  "arXiv cs.IT": null,
+  "arXiv cs.NI": 13
  },
  "items": [
   {
@@ -161,7 +161,16 @@
    "topics": [
     "无线通信"
    ],
-   "authors": "Tetsuya Iye、Kazuya Ohira、Shohei Takaya、Haruki Osaki 等"
+   "authors": "Tetsuya Iye、Kazuya Ohira、Shohei Takaya、Haruki Osaki 等",
+   "guide": {
+    "title": "FPGA加速无线数字孪生通道模拟",
+    "summary": "通过FPGA加速实现无线数字孪生，模拟真实无线信道，捕捉快速相位变化",
+    "sealed": {
+     "wrapped": "CHwEfRu9H93X4/aUTCkcJ7kqMWMxd26XI2vKchIWvdXvlqS8SavH4G3fovdb/3AMl9LaHBeK1AcMD34WVCArMPmJP3DsIM7d5vrBqZ243CODEwhrC8nY+0gTul0Qu87Q5VD5T5nIvlBT1pWYVouSKg1i7bLE8sCzmptm8XzzTJmaYm4GL66WtoFwaLznw6bsPnDGKX2G03YH7UE85G8ClqRR9N9sUP4rNZXj6Pf0xUd5SVTqqJDw17q7F/OH7yFTsPXDQt/lkX/+hyjupzY8SQRz84JZ8h2RVfopmxEXI7gt0DJc/p9nyCIbXwVs0G7gScmTEViVqTihLEpASRXcW80oLkRcBXW16qy9amy7K/NKjhoZYWV8D2JnyTcxhTZR5zbTXnZpBqj04dOnUteLbpMEf3b3eA78UWC2c1ujdN+pX7HeCv7Owo+AOkhc63oCSSHmkZGJI/xK9fKhNvmAdEtHdPZOMa2sDehbvqzHBasTAYlpNRbi/aEmbl1nDdmT",
+     "iv": "rHwm9Ep3k6Hhjxd/",
+     "cipher": "P9MzNwLDgRNEJLwsWU0P2IBNDkA6S5aHgyK7xsGb9jq86hhl6Lr2k9o+90iBVMYxjz/JAwxNypqDuA01BfZfVTllD+LHYqVNRMhJ3vCvWQFKq1AwXJCIqU9AdhrsIz3jUsDR8QQP0SnAvHG43K/h4/+BI/jFtUtO1fqAoCHEyDDKGLfpQ5NlcPN2fmbDHDanEGi8SDVZv8Z2d6a+nliekjipk+5V4vsH8W5k43WRrPwrD7CKzgX1Hzp8eCut0GWXhIAYCCRX1Hvxct/pnTyaLY2MdwbbhmCSrExmG3Lo5nvekqbFJi55wtzCEjBq4sLdabCsqzdmsRZSnDThWmL37jTfLXjMBVF5EsIbxcfcB6BWU4MHnjZ2V5sU41o0udq3I5WsAwrbpdk/9lXfOy7sliNPPVqmatyqwaH36lpsncgsbZjk+TfDF/TTIM4VB6ws51wzLPIxisF5YG4gO/1pX3Y5dVOYkyfr2DUYAETZeUgjxX2Z0TC9FY3TaFRTmUPr/e+MOjt55HK4btnKFPrF/s8K5GhsAy2bfhbKTX9YmwoKTstaY3pywPigL0HN7bBdcUjTit89SP8jw1fbVRQd4iRAvo9YdxKbn3OhO6owG09RJYZ8wUDFpEeYV7d2fx7nCP9vhKlZ6PFqeajQIu4gj9a0msvJVHh/tlxySQhM8Fs7EAjDpVJmGgzZM5N0O/dDgYle/utvzZRDiH9mv+/ohtgjEYbddlT8YglC4HvZciQtcZeLqOL4E9drtSN7uGVomfCnGNglPLX5gbg+HrsvZpJVs/mFArA2QBK1/zpi0wiW05NpbWykr2+bl30Rd2gyuj2OMNA5kZeFHWMskt66apw8ymDW6OE+nWSRTeEeMfrJTtJ40zDNihrusFhct7zO/SgRDe4dQI30Ub7Y8H+FUgPkLSAOkgmvLAPOk1Rv"
+    }
+   }
   },
   {
    "id": "arxiv-2612.39240",
@@ -1039,6 +1048,19 @@
     "无线通信"
    ],
    "authors": "Kareem K. Abdelsalam、Mahmoud A. A. Ali、Mona Shokair、M. Mokhtar Zayed"
+  },
+  {
+   "id": "doi-31302e313033382f7334313539382d3032362d37323031382d38",
+   "url": "https://doi.org/10.1038/s41598-026-72018-8",
+   "title": "Efficient NLoS wireless channel automatic modulation classification based on gammatone cepstral coefficients",
+   "date": "2026-12-12",
+   "source": "Scientific Reports",
+   "type": "unverified",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Mohamed A. El-shazly、Fathi E. Abd El-Samie、Abd-El-Hadi A. Ammar"
   },
   {
    "id": "doi-31302e313030372f7331313037352d3032362d30323534312d32",
