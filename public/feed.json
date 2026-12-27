@@ -1,17 +1,17 @@
 {
- "at": 1798306330821,
+ "at": 1798347865039,
  "stats": {
-  "arXiv eess.SP": 17,
-  "arXiv cs.IT": 4,
   "IEEE": 0,
-  "arXiv cs.NI": 13,
-  "Nature": null,
+  "Nature": 12,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
-  "Ericsson": 52,
-  "Nokia": 10
+  "Ericsson": 51,
+  "Nokia": 10,
+  "arXiv eess.SP": null,
+  "arXiv cs.IT": null,
+  "arXiv cs.NI": 13
  },
  "items": [
   {
@@ -1081,6 +1081,18 @@
    "authors": "Mohamed A. El-shazly、Fathi E. Abd El-Samie、Abd-El-Hadi A. Ammar"
   },
   {
+   "id": "doi-31302e313033382f7334313539382d3032362d38333531322d34",
+   "url": "https://doi.org/10.1038/s41598-026-83512-4",
+   "title": "A lightweight diagnostic framework for evaluating cluster structure in wireless sensor networks",
+   "date": "2026-12-11",
+   "source": "Scientific Reports",
+   "type": "unverified",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Peyman Neamatollahi、Abolfazl Ghavidel"
+  },
+  {
    "id": "doi-31302e313030372f7331313037352d3032362d30323534312d32",
    "url": "https://doi.org/10.1007/s11075-026-02541-2",
    "title": "A fast algorithm for quaternion singular value decomposition with applications to signal processing",
@@ -1246,6 +1258,19 @@
     "无线通信"
    ],
    "authors": "Meet Kumari、Jyoteesh Malhotra"
+  },
+  {
+   "id": "doi-31302e313033382f7334313539382d3032362d38303133332d39",
+   "url": "https://doi.org/10.1038/s41598-026-80133-9",
+   "title": "Alternating optimization for active and passive IRS-assisted B5G/6G wireless networks",
+   "date": "2026-11-23",
+   "source": "Scientific Reports",
+   "type": "unverified",
+   "topics": [
+    "6G",
+    "无线通信"
+   ],
+   "authors": "Ayalew Tadese Kibret、Amare Kassaw Yimer"
   },
   {
    "id": "doi-31302e313030372f7334323438362d3032362d30303237392d33",
