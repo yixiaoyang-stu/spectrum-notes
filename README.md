@@ -1,14 +1,26 @@
 # 频域手记 · Spectrum Notes
 
-从信号与系统出发，追踪无线通信、信号处理、6G、通感一体化与智能无线系统。
+**[打开信号实验室（免费，免登录）](https://spectrum-notes-reading.glacialdrift5.chatgpt.site/lab/)** · 从信号与系统的交互实验出发，读懂无线通信、5G、6G 与通感一体化。
+
+**为什么 9 Hz 的信号看起来只有 5 Hz？** 打开[采样与混叠](https://spectrum-notes-reading.glacialdrift5.chatgpt.site/lab/#sample)，保持信号频率为 9 Hz，把采样率从 14 Hz 调到 20 Hz。先看采样点，再看基带波形怎样从 5 Hz 变回 9 Hz。
+
+| 想弄懂的问题 | 打开实验，试一试 |
+| --- | --- |
+| 改相位时，谱峰也会动吗？ | [傅里叶变换](https://spectrum-notes-reading.glacialdrift5.chatgpt.site/lab/#fourier) · 调节相位 B，对照幅度谱和相位谱。再把两个频率调成一样。 |
+| 振荡为什么会越来越强？ | [拉普拉斯变换](https://spectrum-notes-reading.glacialdrift5.chatgpt.site/lab/#laplace) · 把共轭极点拖过虚轴，比较二阶系统的阶跃响应。 |
+| 正弦波能拼出方波吗？ | [傅里叶级数](https://spectrum-notes-reading.glacialdrift5.chatgpt.site/lab/#series) · 逐项叠加谐波，观察跳变处的过冲。 |
+| 两个矩形卷积一定是三角形吗？ | [连续卷积](https://spectrum-notes-reading.glacialdrift5.chatgpt.site/lab/#conv) · 改变窗宽，播放平移过程，观察重叠面积。 |
+| 噪声怎样影响判决？ | [数字调制](https://spectrum-notes-reading.glacialdrift5.chatgpt.site/lab/#digital) · 固定符号信噪比，比较 QPSK 和 16-QAM 星座图。 |
+
+实验在浏览器中计算，支持按当前参数导出 MATLAB 脚本。站内文章可预览，全文需登录。论文导读由 AI 辅助生成，请对照原文。
 
 [打开网站](https://yixiaoyang-stu.github.io/spectrum-notes/) · [文章目录](https://yixiaoyang-stu.github.io/spectrum-notes/library.html) · [每周精选](https://github.com/yixiaoyang-stu/spectrum-notes/releases) · [RSS](https://yixiaoyang-stu.github.io/spectrum-notes/rss.xml)
 
-A Chinese-language reading desk for wireless communications and signal processing. Explore interactive examples and follow research with links to original papers. Preprints and publication records are labeled separately.
+Free interactive signals and systems lab in Chinese. Explore Fourier and Laplace transforms, convolution, sampling and digital modulation without signing in. Full articles require sign-in.
 
 ## 从课本到前沿
 
-每一讲有一个可操作的实验。可以从感兴趣的地方开始。
+下面五篇导读将实验中的概念用到通信问题里。
 
 - [傅里叶变换是如何应用于 5G 的？](https://yixiaoyang-stu.github.io/spectrum-notes/read-fourier-5g.html) 观察子载波间隔和有效符号时长。
 - [为什么 OFDM 子载波可以相互重叠？](https://yixiaoyang-stu.github.io/spectrum-notes/read-ofdm.html) 调节频偏，观察泄漏。
