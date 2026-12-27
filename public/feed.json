@@ -1,17 +1,17 @@
 {
- "at": 1798347865039,
+ "at": 1798394123449,
  "stats": {
-  "IEEE": 0,
-  "Nature": 12,
+  "arXiv eess.SP": 17,
+  "arXiv cs.IT": 4,
+  "arXiv cs.NI": 13,
+  "IEEE": null,
+  "Nature": 13,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
-  "Ericsson": 51,
-  "Nokia": 10,
-  "arXiv eess.SP": null,
-  "arXiv cs.IT": null,
-  "arXiv cs.NI": 13
+  "Ericsson": 50,
+  "Nokia": 10
  },
  "items": [
   {
