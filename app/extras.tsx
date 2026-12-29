@@ -19,11 +19,11 @@ export function Account({rows,sync,restore,refresh}:{rows:RowMap,sync:string,res
  }
  return <div className="modalbody"><span className="pill"><Cloud size={16}/>{sync}</span>
  <h2>{cloud?'云端书房':'在手机和电脑上接着读'}</h2>
- {cloud?<><p>已通过 ChatGPT 登录。这里的收藏、进度、阅读记录和手记按账号同步。请在另一台设备打开云端书房，使用相同账号登录。</p>
- <div className="actions"><button className="softbtn" onClick={refresh}>立即同步</button><a href="/signout-with-chatgpt?return_to=%2F">退出登录</a></div></>:<>
- <p>当前记录保存在此浏览器。清除网站数据会移除记录，使用共用设备时请留意。</p>
- <p>用 ChatGPT 登录云端书房后，在书房内的阅读与手记会随账号同步。公开站不会自动上传本机记录，也不会读取原站的手记。</p>
- <a className="discover-button" href={cloudUrl} target="_blank" rel="noreferrer"><Cloud size={16}/>登录云端书房<ExternalLink size={14}/></a></>}
+ {cloud?<><p>已登录云端书房。请在其他设备使用同一账号，同步收藏、进度和私人手记。</p>
+ <div className="actions"><button className="softbtn" onClick={refresh}>立即同步</button><form method="post" action="/auth/exit"><button className="softbtn" type="submit">退出登录</button></form></div></>:<>
+ <p>当前记录仅保存在此浏览器。清除网站数据会移除记录，使用共用设备时请留意。</p>
+ <p>可用 GitHub 登录。打开书房可查看当前可用的登录方式。不同账号的记录分别保存，本机记录需手动导入。</p>
+ <div className="actions"><a className="discover-button" href={cloudUrl+'/github/start?return_to=%2F'} target="_blank" rel="noreferrer"><Cloud size={16}/>使用 GitHub 登录</a><a href={cloudUrl} target="_blank" rel="noreferrer">打开书房<ExternalLink size={14}/></a></div></>}
  <section className="reading-section"><h3>迁移与备份</h3><p>先在原设备导出，再到目标设备或云端书房导入。相同记录保留较新的修改。文件包含私人笔记，请妥善保管。</p>
  <div className="actions"><button className="softbtn" onClick={save}><Download size={15}/>导出记录</button>
  <label className="softbtn"><Upload size={15}/>导入记录<input type="file" accept=".json" onChange={async e=>{
