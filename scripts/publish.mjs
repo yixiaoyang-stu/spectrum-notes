@@ -35,7 +35,7 @@ for(const p of all){
   if(p.guide)body+='<p><small>AI 辅助导读，结论请核对原文。</small></p>'
   if(['preprint','unverified'].includes(p.type)&&/^(doi|arxiv)-/.test(p.id))write('entry-'+p.id+'.json',JSON.stringify(p))
  }
- body+='<section class="access"><h2>继续阅读</h2><p>使用 ChatGPT 账号登录云端书房，即可'+(p.n?'阅读全文并操作互动实验。':'查看完整条目和论文原文链接。')+'</p><a href="https://spectrum-notes-reading.glacialdrift5.chatgpt.site/'+link+'">进入书房阅读 →</a></section>'
+ body+='<section class="access"><h2>继续阅读</h2><p>在云端书房选择登录方式，即可'+(p.n?'阅读全文并操作互动实验。':'查看完整条目和论文原文链接。')+'</p><a href="https://spectrum-notes-reading.glacialdrift5.chatgpt.site/'+link+'">进入书房阅读 →</a></section>'
  write(link,page(title(p)+' · 频域手记',desc.slice(0,150),link)+body+end)
 }
 write('titles.json',JSON.stringify(titles))
