@@ -1,17 +1,17 @@
 {
- "at": 1798526225397,
+ "at": 1798573654347,
  "stats": {
-  "arXiv eess.SP": 27,
+  "arXiv eess.SP": 24,
+  "arXiv cs.IT": 8,
   "IEEE": 0,
   "Nature": 13,
+  "arXiv cs.NI": 15,
   "Springer": 14,
-  "arXiv cs.IT": 8,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
-  "Ericsson": 50,
-  "Nokia": 10,
-  "arXiv cs.NI": 16
+  "Ericsson": 46,
+  "Nokia": 10
  },
  "items": [
   {
@@ -26,6 +26,166 @@
     "无线通信"
    ],
    "authors": "Kuiyuan Ding、Caili Guo、Yang Yang、Jiangbo Dong 等"
+  },
+  {
+   "id": "arxiv-2612.45230",
+   "url": "https://arxiv.org/abs/2612.45230",
+   "title": "Noise-OFDM: Estimation and Detection for Noise-Based Communication over Frequency-Selective Channels",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Hadi Zayyani、Nargess Sadeghzadeh-Nokhodberiz、Felipe A. P. de Figueiredo、Rausley A. A. de Souza 等"
+  },
+  {
+   "id": "arxiv-2612.45147",
+   "url": "https://arxiv.org/abs/2612.45147",
+   "title": "Rate-Invariant Precoding: Chebyshev-Flat Per-Antenna Power for Energy-Efficient Massive MIMO at Zero Rate Cost",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Hernan X. Cordova"
+  },
+  {
+   "id": "arxiv-2612.44704",
+   "url": "https://arxiv.org/abs/2612.44704",
+   "title": "Performance Analysis for LDPC-Coded Communication Systems: When is AFDM better than OFDM?",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Shuntian Tang、Zesong Fei、Xinyi Wang"
+  },
+  {
+   "id": "arxiv-2612.44678",
+   "url": "https://arxiv.org/abs/2612.44678",
+   "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "6G",
+    "无线通信"
+   ],
+   "authors": "Bruno De Filippo、Carla Amatetti、Alessandro Vanelli-Coralli",
+   "guide": {
+    "title": "6G NTNs 中减少 DM-RS 开销",
+    "summary": "6G 无线网络通过预测信道来减少 PDSCH 开销，提升频谱效率。",
+    "sealed": {
+     "wrapped": "jcxvKt5ioWkKnaCcXZQ8sILKreW91ZT4Ur//gcDgORXgz51+IAh1PvcHWtnMY3UwrKCPjY9iGNb8vp4So5gq9PPeicIo6vLGMHC1DWTDOOaHQMrlJfDF+kaBNQWowoCa8qeHMaANsixHCrpSrBZeP2XH7k5019zQ5bWNZXG2VtF6ezvlLtCEcWlOT64E91mfDqH3He3jr6AmQOMfCfliScV49sO8CKfrMwfqf6uCROvmEp0J6slC1Id3r2RCSDxOD8O4haIVyMI6Et7xWYPphdWqzscuCKbUyXqFzc0pVQsQadABKozJNCJ//pSa4JtM9J0xqXr2i2UFRRUxxZuBgRMPrV7uG8W6hYvdQIH8jwqmPWWTygb91UnHo67/TZ7BMN2ME8Gf4HYIQR+/OjhE9FQhrRDu6RRG2rvX1ae8t/qzNNI8iwA7ItB8Y4Jzvz5lEf8okadbC6L+5669HXZVwlr6hP9dGgHA39n2L7gKwc4IjDfNe0WImGLQCnHODchs",
+     "iv": "T0MdpBnhX5xZps3s",
+     "cipher": "9fXGGXwM6JNkS7oYsVv1p+92RIHo2vlZ48LMA1LMVmy8CB7N39/q3KTvYE9xiGvCVQo/XXM2n31OCetx68kiDBgQjEfROXhEmohyAB6h7xQCh2xzc4IbjLDCRDswkNHUmdjwVPpwt4QMml4wQWvfjEcHdmw8wxW/JRge7Rglf5sZFxhkVQWYesRtOyaQgtp9RE8qpmjtunQY/mIUSAamARp9Cfqt8R+vBJm5B62krgTRzN+v7gWserN5zMhAv9FP2LMqaHFh6BGSE/X47Jc0Vs6zxy6olna3p0/csIriNlWKpXLMZ077axGRrfTqwSdO8NljCdx6TfzWOIvw9Fw9YjPXGMNA3/jYQ8Nmkblv000wPXW2tY8XB7UXwRulsvmyeTiyngK4bVS859NqByPLPyXK1PqQWrNLkSd3wevBCJR4LKApzOzmvAbJvdNWPoywrEPmwHMT2geWAwmK4x6GFw7Awm1D/tYgtVl9Sl7dFmpr6SPr9JHM6PjDzqKsRVNKhR85I7By2HD4F2OKQi718vv1uaP9WZnQbpyl3TT1URqoSZ1M2edIHxrGpS+vG9YHvT0v2dP6ZH36J99bltbjJXmAAiLPm3szTgM7SDY2tE6jC5RFG097QgSW0kqlpepGPSLe3yR1OqdaCWz9nrW5uCq1G8JQ/6rcVUI0DdoeLv3VuU8DlvQsC8xWSDXCJYcRWkchYkb7vXxmOB4qeO51qCBW2sI9XPoX1PzFYNjNspdr2eVurJHcKZHIFxcWr5WkrRvX9+gHrjYlfdNXCaVoWwtjeN9831Mjv28ALuMe8CyQYaNPAv3mLpITUrURI+xhj3CjcOSMVXI3NmreSkLv9+KXlc4Qy0pLmu7bkLX0Bd1cvaHcJfnh1CyXpzAHXTVqzq167oHE6e6rzwYNZGqBhPBxp6IX4m2p6TGNxlcrmxkAAz4KmN5J5NmVe//Wxsl0aOYt9hySvNy6AOyyAznywl5ZFU0XXOE4a/1BAGsCrtyHgLKLm084Jzv/y4GUNHdE5/3i90FWHjyA0XM/fVy0QzGT+2wYMvVcWt/LsPx/EZoOLVitZ5N3D9cI+C3nRJYoEPY="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.44552",
+   "url": "https://arxiv.org/abs/2612.44552",
+   "title": "Exploiting Jamming Periodicity for Joint Suppression and Radar Target Recognition",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Mei Liu、Xunzhang Gao、Xiangfeng Qiu、Bingning Li 等"
+  },
+  {
+   "id": "arxiv-2612.44422",
+   "url": "https://arxiv.org/abs/2612.44422",
+   "title": "Liquid-Metal Reconfigurable Intelligent Surfaces With Per-Element 2-D Beam Steering: A Full-Wave-Informed 3GPP System-Level Evaluation",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Spyros Lavdas、George A. Ropokis、Constantinos B. Papadias"
+  },
+  {
+   "id": "arxiv-2612.44380",
+   "url": "https://arxiv.org/abs/2612.44380",
+   "title": "SWiFi: An Open-Source Wi-Fi 8 System Compiled with Siderix",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Wuqiong Zhao、Xinyu Zhang"
+  },
+  {
+   "id": "arxiv-2612.44929",
+   "url": "https://arxiv.org/abs/2612.44929",
+   "title": "Enhanced Fractional Programming for Beamforming and Its Connection to Legendre Transform",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Kaiming Shen"
+  },
+  {
+   "id": "arxiv-2612.44520",
+   "url": "https://arxiv.org/abs/2612.44520",
+   "title": "RIS vs. Relay: A DRL-Based Comparison for ISAC Systems",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Hamidreza Hojjati、S. Mohammad Razavizadeh、Jiguang He"
+  },
+  {
+   "id": "arxiv-2612.44290",
+   "url": "https://arxiv.org/abs/2612.44290",
+   "title": "Secrecy-Optimal Charging for Nonlinear Energy-Harvesting Uplinks: Power Distributions, Waveform Design, and Clipping",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Ahmed Elshafie"
+  },
+  {
+   "id": "arxiv-2612.44236",
+   "url": "https://arxiv.org/abs/2612.44236",
+   "title": "Ambiguity Function Analysis of Clipped DCO-OFDM for Optical Wireless Integrated Sensing and Communication",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Nam N. Luong、Chuyen T. Nguyen、Thanh V. Pham"
+  },
+  {
+   "id": "arxiv-2612.44924",
+   "url": "https://arxiv.org/abs/2612.44924",
+   "title": "Learning to Orchestrate ISAC Robots for Spatial Digital-Twin Freshness in Smart Factories",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Elif Ebru Ohri、Francesca Fossati、Anastasios Giovanidis、Dianne Scherly Varela de Medeiros 等"
   },
   {
    "id": "arxiv-2612.43990",
@@ -668,18 +828,6 @@
    }
   },
   {
-   "id": "arxiv-2612.39084",
-   "url": "https://arxiv.org/abs/2612.39084",
-   "title": "M-ary Variance Pattern Noise Modulation: Detection, Error Analysis, and Codebook Design",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Shiqi Cui、Guangyao Liu、Yuanshuo Gang、Tianqi Mao 等"
-  },
-  {
    "id": "arxiv-2612.39018",
    "url": "https://arxiv.org/abs/2612.39018",
    "title": "Dual-Cluster Architecture for ISAC in Cell-Free XL-MIMO: Simultaneous Near-Field and Far-Field Exploitation",
@@ -717,45 +865,6 @@
    "authors": "Yunquan Chen、Irshad Ahmad Meer、Qichen Wang、Ozan Alp Topal 等"
   },
   {
-   "id": "arxiv-2612.38602",
-   "url": "https://arxiv.org/abs/2612.38602",
-   "title": "An Analytical Framework for Doppler Compensation in OFDM LEO Satellite Communications",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Parisa Ramezani、Seongjoon Kang、Ki Won Sung、Vitaly Petrov 等"
-  },
-  {
-   "id": "arxiv-2612.38444",
-   "url": "https://arxiv.org/abs/2612.38444",
-   "title": "Time-to-Solution Analysis of QAOA-Based User Scheduling for Multi-Antenna Users in mmWave Hybrid Beamforming",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Thuan Van Le、Nam Van Dinh、Ngoc-Thanh Nguyen"
-  },
-  {
-   "id": "arxiv-2612.38328",
-   "url": "https://arxiv.org/abs/2612.38328",
-   "title": "Pilot Contamination and SIC Order Inversion in Uplink NOMA Cell-Free Massive MIMO Networks",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Quoc Bao Bo、Duc Tan Tran、Trong Minh Hoang、Sinh Cong Lam"
-  },
-  {
    "id": "arxiv-2612.39130",
    "url": "https://arxiv.org/abs/2612.39130",
    "title": "Environment Division Multiple Access (EDMA)-Enabled SWIPT Using Pinching Antennas",
@@ -778,18 +887,6 @@
     "无线通信"
    ],
    "authors": "Yihao Shen、Xiaoxiao Chen、Shan Cao、Zhiyuan Jiang 等"
-  },
-  {
-   "id": "arxiv-2612.40039",
-   "url": "https://arxiv.org/abs/2612.40039",
-   "title": "Marrying Delay-Doppler Waveforms and Parallel Computing: Zak-OTFS on GPUs",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Chung-Hsuan Tung、Junyao Zheng、Shachar Kons、Anton Monk 等"
   },
   {
    "id": "arxiv-2612.36870",
@@ -883,30 +980,6 @@
     "无线通信"
    ],
    "authors": "Pietro Chiavassa、Stefano Scanzio、Gianluca Cena、Francesc Wilhelmi 等"
-  },
-  {
-   "id": "arxiv-2612.36860",
-   "url": "https://arxiv.org/abs/2612.36860",
-   "title": "Experimental Evaluation of AoA and ToF Estimation from 5G SRS Using a COTS Smartphone and an O-RU",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Masaki Nishimura、Shunsuke Saruwatari、Yuto Aono、Shunpei Yamaguchi 等"
-  },
-  {
-   "id": "arxiv-2612.37705",
-   "url": "https://arxiv.org/abs/2612.37705",
-   "title": "Propagation-Guided Residual Learning from Sparse Measurements for Indoor Path-Loss Maps across Unseen Frequencies and Antennas",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Dinanath Padhya、Pankaj Bhatt"
   },
   {
    "id": "arxiv-2612.37367",
