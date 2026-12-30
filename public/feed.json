@@ -1,17 +1,17 @@
 {
- "at": 1798609380078,
+ "at": 1798658141153,
  "stats": {
-  "arXiv eess.SP": 25,
-  "arXiv cs.IT": 6,
+  "arXiv eess.SP": 23,
   "IEEE": 0,
-  "Nature": 14,
+  "Nature": 12,
+  "arXiv cs.IT": 6,
+  "arXiv cs.NI": 13,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
-  "Ericsson": 46,
-  "Nokia": 9,
-  "arXiv cs.NI": null
+  "Ericsson": 52,
+  "Nokia": 9
  },
  "items": [
   {
@@ -183,6 +183,31 @@
     "无线通信"
    ],
    "authors": "M. A. Teeti"
+  },
+  {
+   "id": "arxiv-2612.47152",
+   "url": "https://arxiv.org/abs/2612.47152",
+   "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "智能无线系统",
+    "无线通信"
+   ],
+   "authors": "Niloofar Mohamadi、Reshma Prasad、Alessandro Vacca、Stefano Maxenti 等"
+  },
+  {
+   "id": "arxiv-2612.46626",
+   "url": "https://arxiv.org/abs/2612.46626",
+   "title": "When Does Learning Matter? Evaluating the Benefits and Costs of Learning under Restricted RAN Control",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Gerasimos Papanikolaou-Ntais、Athanasios Kanavos、Alexandros Kaloxylos"
   },
   {
    "id": "arxiv-2612.44120",
@@ -1052,18 +1077,6 @@
    "authors": "Joshua Roy Palathinkal、Muhammad Iqbal Rochman、Vanlin Sathya、Mehmet Yavuz 等"
   },
   {
-   "id": "arxiv-2612.36076",
-   "url": "https://arxiv.org/abs/2612.36076",
-   "title": "Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Tahmid Zaman Tahi、Syed Samiul Alam、Haolin Tang、Changqing Luo 等"
-  },
-  {
    "id": "arxiv-2612.37367",
    "url": "https://arxiv.org/abs/2612.37367",
    "title": "A Novel Low-Complexity ISAC Beamforming for Multiuser Massive MIMO",
@@ -1768,19 +1781,6 @@
     "无线通信"
    ],
    "authors": "Wen Chen、Zhengdong Gao、Hongjuan Weng、Hongbo Yuan 等"
-  },
-  {
-   "id": "doi-31302e313030372f7331303834352d3032362d30333031312d31",
-   "url": "https://doi.org/10.1007/s10845-026-03011-1",
-   "title": "Vibration-based fault diagnosis of rolling bearings in rotating machinery: a systematic review of signal processing, machine learning, deep learning, and transfer learning approaches",
-   "date": "2026-10-23",
-   "source": "Journal of Intelligent Manufacturing",
-   "type": "unverified",
-   "topics": [
-    "智能无线系统",
-    "信号处理"
-   ],
-   "authors": "Rihab Marhrane、Faouaz Jeffali、Jamal Bouchnaif、Abdellah El Barkany"
   }
  ],
  "industry": [
