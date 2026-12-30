@@ -1,19 +1,189 @@
 {
- "at": 1798573654347,
+ "at": 1798609380078,
  "stats": {
-  "arXiv eess.SP": 24,
-  "arXiv cs.IT": 8,
+  "arXiv eess.SP": 25,
+  "arXiv cs.IT": 6,
   "IEEE": 0,
-  "Nature": 13,
-  "arXiv cs.NI": 15,
+  "Nature": 14,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
   "Ericsson": 46,
-  "Nokia": 10
+  "Nokia": 9,
+  "arXiv cs.NI": null
  },
  "items": [
+  {
+   "id": "doi-31302e313033382f7334313539372d3032362d30383439302d38",
+   "url": "https://doi.org/10.1038/s41597-026-08490-8",
+   "title": "A Multi-Scenario UAV RF Dataset with Real-World Acquisition and Signal Processing Benchmarking",
+   "date": "2026-12-30",
+   "source": "Scientific Data",
+   "type": "unverified",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Haolin Zheng、Ning Gao、Zhenghang Zhu、Zhijun Huang 等"
+  },
+  {
+   "id": "arxiv-2612.46737",
+   "url": "https://arxiv.org/abs/2612.46737",
+   "title": "Sensing Privacy in ISAC: A General Design Framework Based on Misspecified CRB",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Borui Du、Kaitao Meng、Kawon Han、Christos Masouros",
+   "guide": {
+    "title": "ISAC中的感知隐私保护",
+    "summary": "ISAC引入了感知隐私风险，被动窃听者Eve可通过拦截回波估计目标参数。",
+    "sealed": {
+     "wrapped": "gOuTueYRzlKjX4ALer0/gX44hJSVbLaPWXCqir3y0Q0G1l3DovqPQCZ5m04E58uUj7/fhlc1Y8RB7thHU4PMncR67NBDZEICnDNvHrmoqAv9nSI0qGuozCgVG3jDuGTJTy38RoXu4HYLdTyJ/XvWwsoFb6O5E7TQSM5ZrHkNGE/YVMTQQIZ4woTYXwNOlYKz3VRP0x5/DA4yWth3V/9hqLpbIjU9FPLdA6sQz4hoe8zRCnB9VLf9OHNhwyyMTamcBQCIKVf+kI1zdZcU2MHJQ1Klp3QaUxoiJuS5PanGfCyEunTQeoASOc9Q6ju8FnBCEqrp8QxKL+y4ZCR8N3/rYy77sBUknEdgNI5a9BWDmOfChbHhhy4Tmi/BYZrdZMvJpZ/Z9WxhSVG13Q29D3z54dEMP1bO6fvyDT6G0L2EjuNUije2ZQnwHB21bboJ6zSRvdIl4b8kI/CxTcVV0Xxw03y01fQAIWbOp4dNCQCPXNCEkwYuSRJGnnsANM/5FL7l",
+     "iv": "VW9s0OdOybhBWA0u",
+     "cipher": "j5VK9sa+m0s3xBug+VJwrPd56TBMuOMPOcnjqENQW9//XSdMPMsnSnTGb67d+/HZ60ljARNv0v7m7QYPwP5ArDqRGoYXX3ZUpfeOsuKdAKP+ZXYuDkOsb2rbTRMo2jKGa6P4FhQj88Q+dVx3qi9JsJL/5bIpevOHVNM9D1ITgoolTN7ors11mBeansH3YA/mObSTWNaSfWMRmc/cWOSSHUhUPfihN9Fgm+XM7ltM/jXnomlT+eGxMS2aLf3ypV7tzSTzSNKtQ6LzLfhqxSjrslShlIhkSOqbwIWBSNJktMyux7U/zgWWKI/8gdjRdT1zvgot4oFbM4f/2tFf6P8Zl3+za1DrjhnGQfhf6ISgw6hOfubV+UTf6tH+t1S0ARXUwVlfyMvcpgz/shOagFSAARzeOIUP12n9QPbscEExN43tUQjZ9JlkVUk4otOsVsapKjicvHHV1A2tM8cOmY1OVAKa2qyqhey6WI/aZK69k1CxOB0vcI+mEAJzUWLJQjlo/U+3JELnesy3sa+1V33VN8UTk43OQcJfBTrpysiaRnA/A/94rYMnF5dFtrnzKXOZddos8ZwtLjOhZgjuDoADKPqDObPPqb3A/IleLeqXBdy3SQyFfjuTByDk4Ie6Skv4yrvEkneHw/O+77kHWbNu05+7KgcUJLpFUDQYaPIN8fOezfCbJT1YDOmFDt29S+nArHPgS8esOANnMxBnJlcKPGuBk1rg93ypLzm6hszLWI7PvG14EC/8OJqJ4qp8q0O2Hyy0cQeHeqbBNCMTjdwQGjIJIiq7bijmwZIaesAGcQ/BiCmeigKWUwK2xeX7IbTXuYnX8uebQiIU0k21K4oFkatYh87r43ielbstKbm1CUumycK8R/0lbfhc03d6Uphmo9iWTA=="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.46552",
+   "url": "https://arxiv.org/abs/2612.46552",
+   "title": "Observing More with Few Active Elements: Exploiting Interconnections for Low-Overhead Channel Estimation in Semi-Passive BD-RIS",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Binggui Zhou、Yiyang Peng、Bruno Clerckx"
+  },
+  {
+   "id": "arxiv-2612.46452",
+   "url": "https://arxiv.org/abs/2612.46452",
+   "title": "RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Sven Hinderer、Bin Yang"
+  },
+  {
+   "id": "arxiv-2612.46448",
+   "url": "https://arxiv.org/abs/2612.46448",
+   "title": "RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Sven Hinderer、Bin Yang"
+  },
+  {
+   "id": "arxiv-2612.46402",
+   "url": "https://arxiv.org/abs/2612.46402",
+   "title": "From Learning to Over-the-Air Validation of Nonlinear Precoding for Cell-Free Massive MIMO with Low-Resolution DACs",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Tianzheng Miao、Thomas Feys、Md Arifur Rahman、François Rottenberg"
+  },
+  {
+   "id": "arxiv-2612.46341",
+   "url": "https://arxiv.org/abs/2612.46341",
+   "title": "Design and Implementation of a Channel-Emulated ISAC Testbed for 6G Algorithm Performance Assessment",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "6G",
+    "无线通信"
+   ],
+   "authors": "Amritha Rajan、Kristian Karlsson、Tommy Svensson",
+   "guide": {
+    "title": "6G通信中通感一体化测试平台设计",
+    "summary": "设计并实现一种用于6G算法性能评估的通道仿真实验平台，集成感知与通信功能。",
+    "sealed": {
+     "wrapped": "iDnZeS6hNGr8Y3692qywmLJuWb/wt01wcnhnNHJ9hOumpPCV8O6J+fGVC1uqY6ihHseDC5KWT5+YAGAxj3bZbfms4nLVP7Ir4Fhd633oQSe54iKrcJub5fJ5/i8RW8QCglTR8DMTcxotpYKfucyw9Wo4ynwIfHyLdSOlI5G1Msh4xIeBjloovf5GAPpEOUAh1T1LnHfY5MAN1vtmXCmzV1HOkmpXD0kf9KM5hJCStyPowW08h0Z+ZrbL+62xIhkJftKdoEGG2Q7lB3F2hbv8qaOuv4EEBzp59YNzH8DAFxB7oWSepvdE/jDWs6Xq7sOJx0ixBhOcUXQyF6Svf1qbsvJ7QI4/CMaQMWLncI1IqYLD6AfJ8sN+KeNTb/I3pNCn/nvy1sJCHLJxaN5FlZj2j6yWGWWFHBErmWryYTlAFiO8f4mGQaDgNgQaOheDgiFs1vq9okf9QTqikoF57HWY3c0ySNnL8jfvNGYch+BZHGuln2MJMjaLjYrsGHE3P3Ui",
+     "iv": "JbHG1OrvNjzzcWf/",
+     "cipher": "CLwo/Np7+A2cSYx1hHQ7oj4t0Pfg5U+ZeQdY/eCR4tBXuBoho/4hzYxEfisn37k574HZvJrnOoKlrjqMoaWdkXG/2+4nFTxVmOkjPOWfwo/eg+LN1GXOyzbKZgzoiaE9ix5m2jl+ukYrcPB5MU/huiAsKIg7ZWIqQP1X0/uJNKVLUcpBTBD6qjG9LaGL+pzUWTG5TU8y2jps5T/xkw7rVh97wMzSjirJaMQyfqaSfD23byQ0kouyItxi5E7Sal/v1Y18qEh+VPg8clGfXKx0ej2Ry5/T1UPCvxkUUOLvqt50hH3MrDFBY2WONKrSVulHewYY47G/7CNBdGSIARPv89+cXqwrFiG3x2kg9dq5ox+zy13WiJ0kjIkpvrdF+pIo/ioWU2jspkDO4qgeCWrI2b0mdTK1JGlycR1Ws0jYSkUkWzEKMLtxXNqPMwbaEJDZSn9IySrKpTxGiaIeWaH3KqporhmiQPMxi2IsA2IzgyUlloTIB6bGj1IKNN+W+1XcDb7cU14n0d+TdkaDvvCzz28SZSMKshXeXfGVkqMw7I0y9/EnSoL9hKgvILpZD4oA9cWqJv+n7M2hXZUrM8VNSaAs8z8sv3xbNbZn4iHJM/9bqjqew18gbwpkJoP5w2IySzroqrw7CQo4fLBKC1tHd+XGjX9uQbedDgZ7B7mhlPNSaR/OqlIlqgn2f2CXPy7i31lrpZpXGVdzUuX+j3JK3B9oyYplco2ZEBgwvPf6Po732x1CRHDQhsTy+1I1IQHo0I1LV7TlPW4wPdIXUrMtYeDcSNZo68dFeKdhnno46cAVeYYwLKhysYWAI+OJTBsoHIeTRTQSEW/mBrFRkGikUwKXuJyOkMIUucCQZvHNM/Xzn0Bvydq+qdr1St8XUPqJyGBX0kJFjS3suy9oZ0oCAcg42WuIdEd8kN2fMDxok8nDHirqCI+gypheo23XRxTr/64Je+wQtNy5vhToE43TF7Vqg/tFKp1/QHRZwEUYL2w6YYz6KUNKlPVtPVkbqYJYTsbCg+9Ttr7HFUNGsLxT6hf97fHNHAltM4KTR5e+RDoNw6M6dWaL6/pKUN0l6/oHi6b7xqs13EoEfE9xVWFhu5wVQ41e9fNaJ5qSW6dhsP4kTZfzuVaLsMMZJyWlufnkVUSSLyWcBtXWhnaulDTxUqdFRWVUvdVPdqP0XLLFurtz3wu59T6+r2Mx0ucAWgx0OkWfcvX4+Z5PhweNnxzCAKrRHukH+CpFUyvfFmofGU54W9c8h2TOofUUmy2z27vTS7Lm3FMc9AuPU7IRP/LDKJFE36C2LuQV0ZHBkSsU8qQCMpEESCPmaxKjxSkOeTiaUOsipKQ/"
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.46325",
+   "url": "https://arxiv.org/abs/2612.46325",
+   "title": "Building Corner and Facade Effects on Medium-Wave Magnetic Field Responses near a High-Rise Building: Implications for Magnetic-Field-Based RF Energy Harvesting",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Eiichi Shoji"
+  },
+  {
+   "id": "arxiv-2612.46236",
+   "url": "https://arxiv.org/abs/2612.46236",
+   "title": "Fairness-Oriented Stochastic Robust Beam Focusing for XL-MIMO Under Imperfect Localization",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Nima Mozaffarikhosravi、Amirhossein Azarbahram、Prathapasinghe Dharmawansa、Italo Atzeni"
+  },
+  {
+   "id": "arxiv-2612.46004",
+   "url": "https://arxiv.org/abs/2612.46004",
+   "title": "Jamming Prediction-Aided MAP Detection for Anti-Jamming OFDM Systems",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Jaewon Yun、Jaehong Jo、Yujin Kang、Yo-Seb Jeon"
+  },
+  {
+   "id": "arxiv-2612.45793",
+   "url": "https://arxiv.org/abs/2612.45793",
+   "title": "SLNR-Based Distributed DRL Beamforming for Multi-Cell Interference Mitigation",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Madan Dahal、Mojtaba Vaezi"
+  },
+  {
+   "id": "arxiv-2612.46124",
+   "url": "https://arxiv.org/abs/2612.46124",
+   "title": "Dual-Purpose Pilots for Blind Space-Time Nulling of Wideband Jammers in MIMO-OFDM",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "M. A. Teeti"
+  },
   {
    "id": "arxiv-2612.44120",
    "url": "https://arxiv.org/abs/2612.44120",
@@ -188,6 +358,18 @@
    "authors": "Elif Ebru Ohri、Francesca Fossati、Anastasios Giovanidis、Dianne Scherly Varela de Medeiros 等"
   },
   {
+   "id": "arxiv-2612.45456",
+   "url": "https://arxiv.org/abs/2612.45456",
+   "title": "STAR-FIM: Simultaneously Transmitting and Reflecting Flexible Intelligent Metasurfaces for Wireless Communications",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Masoud Rahimi、Hamid Behroozi、Sima Sobhi-Givi、Mahdi Nouri"
+  },
+  {
    "id": "arxiv-2612.43990",
    "url": "https://arxiv.org/abs/2612.43990",
    "title": "Connected Physical AI Systems: Why Robots at Scale Need Beyond 6G Wireless",
@@ -310,32 +492,6 @@
      "cipher": "WFJXWQx71JmgKZf3yBPctNG8eTjCbeeqvpyF5q8Z5EDXu4t7v8XHmdP3yr+Uk3CaD8FVYtvNBfy210zqyL8UW7EyWRty9YSlEacYpzRvwzgbiyaXqY/fGOTxjwWuRenKbtcFylb9S3I7JvFyljzR2Ko+4d3h2JCPEFGv8L6hwpLKfBX+dg9qlC2zemnMJetgLB9AUPgNQcWo5unILpkUmtThdfSzB64c3Iz9d0wmg43Hs+yKIg+WIbqrypJVA9RHZLHeqtp9mzRq3zTrBDX8eygM5Ro8vL6K5hKFUV1CxAUZiGYmBcvT0ajNKpG51Ky2CZO8CFfUf4GClxRwB1JlRqUJj3u4ZCJKMXX+cy6cvykS9H+Tpg39RAKt+y6WCyigvaDeMvxBOd8myRV5YAtAnti9qQhGId4/AzL0tpD7Cg7+waVYJ2y4/JNOTZ8fktqZjGhCwpjBClGlPHiGDb7scqaTYz5RhmYQSTv7Ayi+oocsLt6YK8E3cDgB/2yR81fpesU/oXHwLDA5D0TXfMAQuoQZkrKRpyFT4Aes41+tvu+yUNdZMB5lw4ecRQiGzX8e9+Ri9mk25JUpMZtM+GxUaZXwN4paGJlV3kR/tRDO3OhXacfOKkIsYXHNrKCXYdFCdMsBCkMVxgXRGLo23m0B0DkBnkg4Kp5ACS8d+Oss5CzPLseDeJkIzLOjVbQ1MtkJbnZtytP1R/4E7iOHDR62lBRwYLswycv3+duvyZUNQQ+rATQnpq+roZBA7VeZy2hmkVmnaGEVvajqgqTBXWJZsx707fD5mpFOzUG+uS++mbpyGlNRz49IiAaNS3HV+djq/kONUula3KXmc27zaMItUDyoFk9Md2uTsHX49dWvJ4xHZXq2xd9l622A4caljBYLbmA2GQNGxG0dS1YI9Trl6jIBd8kXS2vygOgHRkQEurCw52dGAOXC4DmdHrjk3A1LaaPN9LjVuZGr2F3pU3yvlSs2oIVAPB2jSGuAD07Z3pmqMOuXfHmazIBLcEGA6VChLJGis7kqbrQxqrRfKpW/MBjkJqYkkdM5C7q4HxOzY3sZGp8NGuXRuX4DowbDKDurjQH4wPc41Qa1XmOw+lAEGLlt3G8ANYirgBPhhPenZWfkckmlYGycOBJciFiGwKeXfnvNKyXR8Sxhf6MpJqAsur2c+4nbHH06zhU2bDb1"
     }
    }
-  },
-  {
-   "id": "arxiv-2612.43338",
-   "url": "https://arxiv.org/abs/2612.43338",
-   "title": "Beyond-Diagonal RIS Aided OFDM: Circuit-Level Optimization under Frequency-Coupling Response",
-   "date": "2026-12-27",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Ye Yuan、Shuowen Zhang"
-  },
-  {
-   "id": "arxiv-2612.43298",
-   "url": "https://arxiv.org/abs/2612.43298",
-   "title": "Second-Order Asymptotics for Covert Communication over MIMO AWGN Channels",
-   "date": "2026-12-27",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Changhong Liu、Jingjing Wang、Lin Zhou"
   },
   {
    "id": "arxiv-2612.42932",
@@ -540,19 +696,6 @@
    "authors": "Srinivas Sagar、Sheetal Kalyani"
   },
   {
-   "id": "arxiv-2612.41605",
-   "url": "https://arxiv.org/abs/2612.41605",
-   "title": "Multi-Beam GRIN Luneburg Lens Antenna for Millimeter-Wave Radar Sensing",
-   "date": "2026-12-25",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Mohammad Omid Bagheri、Veronica Leong、Justin Chow、Josh Visser 等"
-  },
-  {
    "id": "arxiv-2612.42124",
    "url": "https://arxiv.org/abs/2612.42124",
    "title": "A Chirp Never Sent: Virtual FMCW Sensing via Rainbow Beamforming for LEO Satellite ISAC",
@@ -577,19 +720,6 @@
     "无线通信"
    ],
    "authors": "Wen-Yu Dong、Yuchao Hou、Zheng Lin、Yu Yao 等"
-  },
-  {
-   "id": "arxiv-2612.41650",
-   "url": "https://arxiv.org/abs/2612.41650",
-   "title": "Formation Optimization for MIMO UAV Swarm Communications with Coordinated User Mobility",
-   "date": "2026-12-25",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Haiquan Lu、Yong Zeng、Long Shi、Shaodan Ma 等"
   },
   {
    "id": "arxiv-2612.41804",
@@ -669,30 +799,6 @@
      "cipher": "AeRElbVJFuS7QvOntaRaG3LGL1+0aBu2BG36l02Yc3bsWCOOZAiuaLl5SkfkKhWuk/NyQM/XmHedXk09k/rAAb4B09MAijjH4X4onZppHZ04HIUubZE5fXZJv/9b7nEeIQXOMPWXMGGbP9nL5eu+RFeZyFy+jDBKDBjPpast71CuofgGbdm+39r2PEb0hOCTqmut6hEdgXK+4Ny6Iyf6zdzn1av0UURzMrTcA+lg8rpo+vsWMVs/CHEe8FbQUGvYX21jOxrl1SjYmrQ7HKgC2lxEQJOKhLHicN8vuvRUPNwzwbtDZBvNooHbnV30AuogrXcGXDbV1YhIMItYHJ2w3beV6ScJeqtIolUeHMZyHdYCrQTy2YoY8JbIup0cJ6V+IUIfaj8npm19FxnBu8xGEh6tU6JD3ehOq7lH7NdvvV4T/pP9JA8fsE5J8JcG1CzyVz88CmkJXCvhcMTPv5tqHhjQwlshNuIAF/KJq3SCUoBwLcAlGukviu+9xWtxw5kfaieO9NUztc4M9OH+9zMlvkdoyNvzQieZhT9ci3UwPZQnB06DIDRs6Bnu2AnjejCrdSy4uD8sExBrknlTStcrtYb0TUgGot8L1bEOBayt7YrVVZmtDvy8CCNdZjo+t/taN1AdatDp7KsI1G5uIl1Sc/LZ0Yz2/POd4dz5szeytRqe9kHsHnfVLuAWMO3ZJ9MTB836E5dvuq+XInxhR/4Wm99oMTa/RREeoraebl1V4guoGOeKBOXg1GXb1e4SndQ/vd95YroUnUCisK1WGlZlj4jwA7ZzzNZX/eOvoUwZqBXain73oMZfIZOOFiNihrphxda7h/OSEeNuzW1TH0i2gC76FnqBUgiQiazlOQ9NUsw9dffxqiXrfeGhJ0yH0QS5GIzXxM2MEC/J9ac4R/BGthgZnFv9L2eWuGJH8mNkU2xQh/A68+ZNvxs47NwwjVemsTCZrlceVfDW3WHvhkPa5HHTlk6fYJP+grmuzMXubRxH5IxtWMV0hQ84TVWlV0+S4iBTBVLPFEbpiYEZcdtnuwveyOF36BVRQVlSkrse3vQDyViSnWcsAQ54QbWovYHMCmbMLIazsSvAJhDiOTT9ORdvxDO62+leCPygbhBPNMklIhhwKjfu26YucRrXZABKD6evz+8qRXICxnkhxzcithOm5Cgov/4b31MdcplfeiW0DByObb6sJWfmtIROg3FetT+xLg5AwHcnhF47F01omCmUr5zjknW4S2dWrsbdkzAyYOouCRlaFcfVJHXkGOrS/5WeNxDeE4+q1xLLEUVt9NqQKY/KEIEee9tKG7qagzrG6BJ1hMLtwib2JS1a9kJQ+erAbraVge69D/OGVBlrW1VYFscdwY8mTfydjAA7VnA2vZCA"
     }
    }
-  },
-  {
-   "id": "arxiv-2612.40822",
-   "url": "https://arxiv.org/abs/2612.40822",
-   "title": "Kolmogorov-Arnold-based Multiplier-free Non-linear Equalization Algorithms for 112 Gb/s PAM4 PONs",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Rodrigo Fischer、Patrick Matalla、Sebastian Randel、Laurent Schmalen"
-  },
-  {
-   "id": "arxiv-2612.40771",
-   "url": "https://arxiv.org/abs/2612.40771",
-   "title": "One Receiver, Two Formats: Joint Demodulation and Decoding of PS-QPSK on DP-QPSK Hardware",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Daniel Platz、Rodrigo Fischer、Jonathan Mandelbaum、Gabriele Di Rosa 等"
   },
   {
    "id": "arxiv-2612.40431",
@@ -958,30 +1064,6 @@
    "authors": "Tahmid Zaman Tahi、Syed Samiul Alam、Haolin Tang、Changqing Luo 等"
   },
   {
-   "id": "arxiv-2612.36201",
-   "url": "https://arxiv.org/abs/2612.36201",
-   "title": "Power-SNR Matching Tradeoffs for Electrically Small Chu Antennas",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Nathaniel Paul Epperson、Robert W. Heath、Mohamed Akrout"
-  },
-  {
-   "id": "arxiv-2612.36973",
-   "url": "https://arxiv.org/abs/2612.36973",
-   "title": "WifiRoam: An open-source simulator to optimize Wi-Fi handover in industrial networks",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Pietro Chiavassa、Stefano Scanzio、Gianluca Cena、Francesc Wilhelmi 等"
-  },
-  {
    "id": "arxiv-2612.37367",
    "url": "https://arxiv.org/abs/2612.37367",
    "title": "A Novel Low-Complexity ISAC Beamforming for Multiuser Massive MIMO",
@@ -1091,18 +1173,6 @@
      "cipher": "ts3AP4VHfmI4b3dw2mGxOR8wlYFoUhs/KRdUQFyJ85uCbeGojep1etZLmQ+zfpLc6EjkMGSr3JCIy3As+jqkRKEuNdgEjwz1CX3CJvdUebZxgrGnWWgc/aKoHg1dUwhiKzNNXOWy6Whdzis51xDvU9nN9ka1fbTYZi9FjJ8kE+w6gsNSB7kytd7C9qYr2AFj84+8MNqLTAzJSmIZuEXzrTld1gyfNsxh6udw00r2FGeEbcOsyhS35aiKsnU46oksn9jwmzbEk73wClwaJdQSzuJIuM8YuNUmizEpf+S7wTh25laIXVm+g3D0C0ftN013N8oGuHpPghHTwJqqyk4lCfH3WVSCkik4EpLv+pXt8QxU1DKfVKLgCHFCEZnTMgbyaxO99J7/+U02mEoA+2LIFEMizF1tXk8Qqrge/LxJMVXx5HP7U/Iftpyf15RgRTUHzae9vOQEpnfBuk1PElJ/o0wwfJSvrXD0ztgsoY4UBsLYO+TGAYvWgxB5XXpDYQq9A4j1l2hxCWb840n8TNusPP2Za6LuQ1cJAt/kAmewpbEotx0JWqSujTfR8cZkKcVOGw96+MVPM2S3p6T+DwCWo903+NJdXd+Sfm0R+WyJqdm7wlHBStvhtJ/NpuSus/YrfJMs6JBp9s+705UvqW+LWG37VC+8VPnIxkAYeRq4oOvesRX5SjNDtvfwRyrHcPSUG+6nkUO6RR1g0RGn8qNeku/HH31m/xRoGj5bDhP2S43EjXhrcMpin/CbUe6zqZugsO0l/1ECACuVRU4qLdfaOwHra3sKJy6ThFXXrZyaRtbr65Z7aUCB2bJf2w5isDmIvtxGnCjxLBHqIZ7hBGzRvcHKCNtrouSC11byKoeGNklLLXB1gMV8foFJdz41TppucfHE734YlAa40maun1oK2uhrOBcSpZ2wXedBSKS+xlhyxGYDlJPT+PIYGBp6A1InpcpeDKfRTlSpnVM7g/IG4w8V9jjyCaUHK/0wolYksGdFLpLC4oBqaZ5Kx4fBwCunRCSEgUpfqLzprhEYNc7R24C2SKrEgG8FntpQ1Pj65hDZwhWOm+/8aYPOCtOZrfgXEw+w05tmyLnhCawsMW8AN9Tc4yxGe3hZXrDI70FR25QB1keQ/uttayWVXcy5gP4H3n68eLQVIPZVkxB2XJdwUf3PgVO5m1aXnJsWdcXVN7X+aeACX/gCtyNJIA9zYWsfH0oLrqVHV50MJbZf331k/MeQDDlq2HpMarlX0nuuzwEdUbPOejDKM/ajZV9d4AfjV3DF/eMPsa+e55vfZRE78iVahUzFdIDAYQhY9xwjk3vlJawWQ4u+JtA="
     }
    }
-  },
-  {
-   "id": "arxiv-2612.30676",
-   "url": "https://arxiv.org/abs/2612.30676",
-   "title": "Diversity, Multiplexing, and Sensing: A Fundamental Tradeoff in Integrated Sensing and Communications",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "通感一体化"
-   ],
-   "authors": "Dongsheng Peng、Lei Yu、Ping Chen、Jun Chen"
   },
   {
    "id": "arxiv-2612.30927",
@@ -1711,19 +1781,6 @@
     "信号处理"
    ],
    "authors": "Rihab Marhrane、Faouaz Jeffali、Jamal Bouchnaif、Abdellah El Barkany"
-  },
-  {
-   "id": "doi-31302e313033382f7334313539372d3032362d30383439302d38",
-   "url": "https://doi.org/10.1038/s41597-026-08490-8",
-   "title": "A Multi-Scenario UAV RF Dataset with Real-World Acquisition and Signal Processing Benchmarking",
-   "date": "2026-10-22",
-   "source": "Scientific Data",
-   "type": "unverified",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Haolin Zheng、Ning Gao、Zhenghang Zhu、Zhijun Huang 等"
   }
  ],
  "industry": [
