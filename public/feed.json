@@ -1,17 +1,17 @@
 {
- "at": 1798695836510,
+ "at": 1798746077558,
  "stats": {
   "arXiv eess.SP": 24,
+  "arXiv cs.IT": 7,
+  "arXiv cs.NI": 10,
   "IEEE": 0,
   "Nature": 11,
-  "arXiv cs.IT": 7,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
-  "华为": 13,
-  "Ericsson": 52,
-  "Nokia": 8,
-  "arXiv cs.NI": 11
+  "华为": 12,
+  "Ericsson": 56,
+  "Nokia": 8
  },
  "items": [
   {
@@ -108,7 +108,16 @@
     "6G",
     "无线通信"
    ],
-   "authors": "Caiqin Li、Haibo Chen、Xingyao Zhang、Haoran Yin 等"
+   "authors": "Caiqin Li、Haibo Chen、Xingyao Zhang、Haoran Yin 等",
+   "guide": {
+    "title": "6G与未来网络中的端内敏捷AFDM安全机制",
+    "summary": "6G网络面临多维度安全挑战，传统波形难以兼顾性能与安全，提出基于AFDM的敏捷机制。",
+    "sealed": {
+     "wrapped": "AoBFAzdbUoHqLzKiaFqJqVV5AWtkwzOQORJtG+tD7wNjYRhyU0VXhWvYngWWy85JJ9ax+gIEG9G76gDsNQ9s/5Gozc+1gGjVESkVO/7ggHm0Thqh5jQs43UY64O9SiNuCXYfN8EOBhJ3WJ+JPZwf/lqrOfyuL9eRb3YMRpeV4zPBGe6g+Gz+NZ/FxQmzwKD3+NvirfwLFhfmOIvmuW8Lj8jkhPIVhZrezo33hpHl54IFF8lKEvaOKVt+rX5wH+Mf6GsBpvxvHbz916/MsmTqoypXuw2OG8NbZa6cojzu/+f/6izsuAZXfYUcTsrIxvxf9EbdHuxLAMzlG8DQlYdTNxmtvXmHAfHBam10oEkn47zH1rLC+flptgu0OnWl0DaO1yFq0m07xTVTcmgLERCBz910vxs0qQXbRvQXF36zM/Tn4Pyi+vh3eU/YNFIlGSZ2qGR3qTBkVYeG/kDF9MPDHg5nHmhtGlfj7zhH31x3xfvY43OhQtZapXA+eHQTfWQN",
+     "iv": "eCazlhZpnhab1LFT",
+     "cipher": "kd943pi4KgLvwODVqbRIx3dNbNk0c84FRqYOThy7JllD3W1JKMEBboT4a+jcL1wVCTGCkJlo66coN/EyemG8yQWAw75RlInDObv6tIrmyzeZB5zzUiB013Ywf+y3DzqgoV7kBnfbuxOOHH89+tsibnd2DX6+HHTyHiOTKxvT8R9Y4BaDwoVL8EfuirVCF5FB4w7NHkL/8SsQ+0rC2as13gmVVj2TP7zHjQBtUBIwOVL96Ms/wyGcZEQ/qAynntdB+TYC0xXna+Sb8nKez1Wm56ir0gbedauhKK2L5JyUz3Vqdtxsv1DkLfvpK+X42UNdXLPd3xVTfeMoRgkulj+yaTu4YHql70bkE+wZV5VYmUaP3/eKQucjKbUbhGRfclna45aI+7e+m9NWHAC4tdEZie6WNjAlRuN/kdQk1TH9Rd+XmWS1jYVUpoWo8LIa5SkoDrCwJ+gl7bojEkPHKBfkOaAeEdF3GrU/3J6O208pPiCqbem6qWm1vO1vPpQOoIgTmG4iygFL4EUd0aMfOer4YIVwRfkvMaAWXyYM8nyYEF8sjmFXSUDq+HLW83D+6DfgmLiCCQSbS2m10b9XLMCkKuxvLMHmduIVU04HPf07RpipHv+tzkL6gvhhHY7qMpFC3qeJKRuK26xW9fqR6Rl8FCwOHmZ1tSsvlFWm9TQi3k2OS0HiS8V56JY1eHcEj+8P1nRwjblWSVM/iTvixsRpri6o3BxJuOEZG/w9mkizR80TvnMvrGGOIXUamoAb+ZN4JbMFIwXWmJyF0dJp2o2PLB82v5eTT8LYLa98loH6EAlvczPAwxjumZ5C7f4dGFTGx/lCrt34bODqAyY32vXtgvEimr8rz/+UzDa/WI/MgqRaXbQ8YY1iGxKMpE6JQoGMddY8UqPSA/qtgc5uDJsjB2y4fcaffqZ2A4wYNcNwNEzTfBhLzAqfC6WRvm3EiWvRg9iWCEdgM4d7W7aSwgbYkPfjeReJbtQZpLw4dMXSgQdGEb9cW6iVJNGrxr0ajW3PKcBQT5xhtxnSrSEi3S0yOr4UsPLck+rrTf4w51aKj7DXuTReAoagOSBPQDMk0CUYD1Lqc3E/TfhEWvxUrisQZvKcQdzw98mHe0ONIL2pfEhLeVEioglaVbjV1bA/4NVLsyzIA6FpC7tExEtONjFgfqlODHcFAQ=="
+    }
+   }
   },
   {
    "id": "arxiv-2612.47539",
@@ -158,6 +167,42 @@
     "无线通信"
    ],
    "authors": "Hwiju Cho、Younghun Go、Joonhyuk Kang、Chuck Yoo 等"
+  },
+  {
+   "id": "arxiv-2612.49141",
+   "url": "https://arxiv.org/abs/2612.49141",
+   "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Jhojan Asdrubal Orozco Mompotes、Andres Felipe Muñoz Prado、Daniela Andrea Diaz Medina、Carlos Hernan Tobar Arteaga"
+  },
+  {
+   "id": "arxiv-2612.48555",
+   "url": "https://arxiv.org/abs/2612.48555",
+   "title": "A Knowledge-Based Framework for Topology-Aware Security Assurance in Mobile Networks",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Jana Elfeky、Muhammad M. Sayed、HebaOsama AhmedSaafan、Mohamed Elhamahmy"
+  },
+  {
+   "id": "arxiv-2612.48397",
+   "url": "https://arxiv.org/abs/2612.48397",
+   "title": "Confidence Gated LLM Scheduling With Estimated Digital Twins for RIS Assisted LEO Downlinks",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Fitsum Debebe Tilahun、Chung G Kang"
   },
   {
    "id": "arxiv-2612.46737",
@@ -1106,18 +1151,6 @@
    "authors": "Xiang Zhang、Ke Xiong、Wei Chen、Pingyi Fan 等"
   },
   {
-   "id": "arxiv-2612.38697",
-   "url": "https://arxiv.org/abs/2612.38697",
-   "title": "Orchestration Is Not Enough: Rethinking Energy-Efficient Compute for RAN",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Yihao Shen、Xiaoxiao Chen、Shan Cao、Zhiyuan Jiang 等"
-  },
-  {
    "id": "arxiv-2612.36870",
    "url": "https://arxiv.org/abs/2612.36870",
    "title": "Joint Finite-Power Feasibility for RSMA-Enabled ISAC with Imperfect Cancellation and Signal-Dependent Clutter",
@@ -1137,30 +1170,6 @@
      "cipher": "K6BYrTgT+JbQjJscCWF0uXnKr8ZrpKFczDEo+Bogde5NHuIk5AIEhGelqa6H3wskx158G774fjsraPdAsfQYZOOmBGk4zfFghpEED7/jCjvbZmBwOnSIaTA4BtPa+Cl3xwYYdDU4hCeilfPcLnXagXeNNbnRhdZnlK5zEXIlA0f3es0s7qVOp9sAk6/ii4st44pjbmckwRwRJ24A4rxctP+2XFIdVWCE4h1ZoI8dmkWHk8jBaqAdtZ/qf6IDE+CHCC2c4kDGhQoueR8IZ36B0PW7+vRjCRKx4DUgPZYiyQq/EfmfIdihHLEmxSguKqjTteEK1faDjU5IeC8X5C80oTx1mIdZ9S23uGR34APxsEUtjvkPBbop0ImFfdFjnZ6gXwPFhcWh8GbFqVw69cKkrM2Nsp6WYjW5a+JS0pAjSbGTT6HtJzJEHIn5kea2D1oDzPRqt/rMca/s2sIQ2z/mdKQKlhMwAfMd4q7+sAhrro+90UIeTbry+CQKl8kGeWk88+3OLm+A9bKkkN/GxcEqWJq3XqBH0bkA72ApbUxL4Uf+W2lbWN9+7eHh5uR7DC6lgs+An3oGUpJ3g7HQ+4HYiEw2HC1vcoei7qq+pkPIq3+pdN5bhPg9mfL3VUUyfXemwpSy0Hmt9RavPVslVsTn/Z0Q1Ve8c1xjHEM0LA0NJLbCR2BGBDOD9dXQew5ja3V5BmVCPqyyZsfL4BqV0Nb6uWzALbFOuqqzVKu5pXDqf1z4DSSoe2Ca0eyu8ClP2jNyDE96iMf61fnSx368zDUMtXsWmOumf/sAfXPH80wXSGwp0N0CfwjDmNioXBYgUfBA09sj6Az+UUKfSV+e+SSxtfnK3EfeqkaU/0jwlEpP+og4iEr7Cmc5QgXXAcpIFSTmZsG88vqkPau1/80dHgfMERdfPBZfMPqAKh6goUp8B5YKGLXU2j25DYLl1MCuicBSeNudlUjp+FSbiP5eSQ5YgtMekQkT8umGciIXq6evWxQ3ykBRucIBgchDFZSuzlA2P7Aip6J6w5iRgZz4rfovt0qLorCbm0q1plm08Yt1kKe3wNo4h7WC+c3AnHJN6YSUraanPbN5qhkgH8aeet6AxlnoHNcNdPI2OSFfv1N9DePOBrK8nRWkQ5A3onavIFCr5Q=="
     }
    }
-  },
-  {
-   "id": "arxiv-2612.36836",
-   "url": "https://arxiv.org/abs/2612.36836",
-   "title": "TempoWiMAE: Self-Supervised Spatiotemporal Representation Learning for Wireless Channels",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Mina Khadem、Sina Beyraghi、Giovanni Geraci"
-  },
-  {
-   "id": "arxiv-2612.36595",
-   "url": "https://arxiv.org/abs/2612.36595",
-   "title": "Frequency-Diversity Potential of Repeater-Assisted Wideband Channels: A Theoretical Analysis",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Hiroki Iimori、Yuto Hama、Koji Ishibashi"
   },
   {
    "id": "arxiv-2612.37367",
