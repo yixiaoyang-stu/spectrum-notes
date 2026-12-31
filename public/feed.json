@@ -1,17 +1,17 @@
 {
- "at": 1798658141153,
+ "at": 1798695836510,
  "stats": {
-  "arXiv eess.SP": 23,
+  "arXiv eess.SP": 24,
   "IEEE": 0,
-  "Nature": 12,
-  "arXiv cs.IT": 6,
-  "arXiv cs.NI": 13,
+  "Nature": 11,
+  "arXiv cs.IT": 7,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
   "Ericsson": 52,
-  "Nokia": 9
+  "Nokia": 8,
+  "arXiv cs.NI": 11
  },
  "items": [
   {
@@ -26,6 +26,138 @@
     "无线通信"
    ],
    "authors": "Haolin Zheng、Ning Gao、Zhenghang Zhu、Zhijun Huang 等"
+  },
+  {
+   "id": "arxiv-2612.48617",
+   "url": "https://arxiv.org/abs/2612.48617",
+   "title": "From Cells to Systems: Understanding Microwave-to-Terahertz Technologies in Biomedicine",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "6G"
+   ],
+   "authors": "Andreas Prokscha、Svenja N. Kobel、Ali Alhaj Abbas、Hamadi Sadkaoui 等",
+   "guide": {
+    "title": "从细胞到系统：理解微波至太赫兹技术在生物医学中的应用",
+    "summary": "电磁（EM）技术在微波、毫米波和太赫兹频段为生物医学传感、诊断和体内无线通信提供了机会，但需考虑生理因素对EM可观测量的影响。",
+    "sealed": {
+     "wrapped": "f29NR/JgCRy4c5qpaiD7hlIXyKeCJZXO/VSQ6Lmoivgr2QjvLFVRjJ+lPY0GcK0i+mOQY41jk++cOeShfYgmHW+WPMdLgDzq4MTmp6hae4Um3YKlnrW9wHaf+9tfTxLxkb2OvWxvod1bY4GIXmqR1GZj2KewlrZLc/EkyaTl4Y49glXxVzw0crK+EObHGlSlsU/wA4Z8lpShf1+CqSCRfZ+2I1KmSIO7NOlWS9AdyH+dFwwJatYU5NMkU0mO0D2JldenkpHlWgHFzYL74JzvMsfEAESeYfqFHLwHl3WvHke/8hHY5U9hN1rQdxX1hq6auHk+06qKNCLiFxx2afg3FyBxKMi92Za7t09oQeV00gLwBfkbC7oT2NshGiH462XQ1dWoAgDlfSlvtVL8pwJl+KvIwQStkKCA7QtRBk/bkhJ1lG81G1RW6T2y/nP6NYHjJFpJIW74xYW1hO2Wya2fQRJdy4tmLmAKTtjugDxzI1Y74USNqMKf60yGoVWyx7LV",
+     "iv": "lo9ZgcjA18ON2Oe0",
+     "cipher": "L2f4c7FBOhG2Sh9lG7pk5nLzMn30BUfBjq1zaQIr2QJFp9ei2vXt/f4DLIyAgNF5ak5XROo/+2H3wtEqOrypruscgu2As7OcsRpP8MZmuPibKXtKVUB7fwb0mwysPAmHAD7V947aaNRK11cvuqKDlZGnW+eO2YouI91kugMAHbkJxqv1cQS6qqPLy5iQkkWW6LXHAwRhSlLK3MMnapdUATlKVZ0CckV2kQoWUv5NxLi/FYPgYoMfh2BDIV5RBOexctFELIIhT79jLIHO55OI314QI5WY1dzEInIWTpfAQKaBZc5ovHn+gHy1J5GHJcjsmshMNzxDNHXMu80Ij5Qq3dD6oOACghONgOvFQAbqFDaJEi3u+DsNsUOXuiSqtcJdcarnwz3jE0Vwcsm5HIIngx2KN3A9wb1bn7g/mqDImPyUAsQm3ynRq4nuJP0osjrysMLVBzxLnXuSJEreFKDpoH4NU7i8HpKgm59ccF+YJM6fpZW1yuyDky3JBLfi/ldVczlcxsTUcYo80M7a0ab30uyy1otrDSlxtI9fHmteqQW7SKqtsRRyQhu7AtVw0s/p2TUfRwdwIU4dNCtUghPfJAD4ByO7Yxz6SyTFJE1fAaXrUfxMH0koYbdUKJc9eBeH+jUBmK2Jg3KT9OaQI5vJKeFXicj2k1MCeMXkRzLxVUmnMOq73CDde48Ykc4JUOoGipkGJAqQ1Pt/r0UCRCRTFrVD2iHa9QkgVT7+nPQeHGUIUoWLqXrqSRuiZNMYCd82p1J5P0pp6jDUcAt2kkKVFzoOasdzoiCTE9uayqItV1uGMdXRDTP3YLmatOURWlTUr0pNCW0IOhSZ0YaAU6t1eeQGEW+P9B+awbJxinDSpW9B0FYESTXqck9Cs045cE/ZBdW7cLdSLZoBT5UcLyklKsRRHTG7V8C6U8GOL8O2H79hdAHZdJTS3efP3ysk86Bnf5ICuNgdJ58iTxJeIoACGkUAqvHES0abaInDjB0KVgC/CNCZ/UC+5y/J4FRTfF8zrs1TqH2HJZSYutZnZAllbY+7VmMweWHZIU+xxbQbQIKSEbOGVB/KIs/mKHhxJEtKUjTiYMJPFN11+iYlMMQAdm+cPfaJLWHY0bXQpIYTbxsS/LjualDYQunT7wlJk9TGpYq2+nUGDJUtWE49nILnJR6S7sxWMCtyHx0fFMLGHlljs6VKlp7J8x+6Lsn6Y8anOjCFZFtvwmQEozARNHVaUvHG74ZSb1Bo5aJ7cqc6gTN87aZxLPI0f7VMKYME07aF0aI9b2a5ZGQ6OXjOtZ7nJCmXr2hg/qDY4J13xYQUWix4rhgTyiBQ1XxaRUqJpiF7vj+IoQC+Tb1OBv2Gnk+nswpaRhhTttiiwqnHWOydNryknE0OpRi1MzhaeX5OAMdpmLJWbkd1rwuGCf2A81ZMS1TAKLJ0qAyw8GbEcxezpDy6m0wK43bwsEOtaPUcGRMxllUUmhJcswxUYCmIS4eirIavyAlN"
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.48603",
+   "url": "https://arxiv.org/abs/2612.48603",
+   "title": "Extended Object Sensing in Communication-Centric Bistatic ISAC Systems via Gaussian Processes",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "M. Ertug Pihtili、Ossi Kaltiokallio、Julia Equi、Roland Hostettler 等"
+  },
+  {
+   "id": "arxiv-2612.48425",
+   "url": "https://arxiv.org/abs/2612.48425",
+   "title": "FRVSNet: An FMCW Radar-to-Vital-Signal Network for Non-Contact Monitoring of Cardiorespiratory Parameters",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Soumitra Kundu、Gargi Panda、Saumik Bhattacharya、Aurobinda Routray 等"
+  },
+  {
+   "id": "arxiv-2612.47697",
+   "url": "https://arxiv.org/abs/2612.47697",
+   "title": "An Adaptive Optimization Framework for Joint Design of Doppler-Resilient Discrete Phase Complementary Sequences and Receiving Filters for Multichannel Radars",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Yuke Li、Zhonghuan Yan、Junbo Wang、Xinhu Zheng 等"
+  },
+  {
+   "id": "arxiv-2612.47660",
+   "url": "https://arxiv.org/abs/2612.47660",
+   "title": "NORA: Non-Orthogonal RoI-Adaptive Waveform Design for Integrated Sensing and Communication",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "信号处理"
+   ],
+   "authors": "Fan Zhang、Mingkun Li、Tianqi Mao、Zhaocheng Wang"
+  },
+  {
+   "id": "arxiv-2612.47652",
+   "url": "https://arxiv.org/abs/2612.47652",
+   "title": "Endogenous Agile AFDM for Security in 6G and Beyond: Principles, Applications and Key Technologies",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "6G",
+    "无线通信"
+   ],
+   "authors": "Caiqin Li、Haibo Chen、Xingyao Zhang、Haoran Yin 等"
+  },
+  {
+   "id": "arxiv-2612.47539",
+   "url": "https://arxiv.org/abs/2612.47539",
+   "title": "Robust Gain Control for Repeater-Assisted Massive MIMO With Imperfect CSI and Calibration Errors",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Kohei Ueda、Anubhab Chowdhury、Koji Ishibashi、Erik G. Larsson"
+  },
+  {
+   "id": "arxiv-2612.47538",
+   "url": "https://arxiv.org/abs/2612.47538",
+   "title": "Mechanism-Driven Input-Side Preprocessing for Cross-View Radar Gait Recognition: A Fifteen-Line Ablation and Reproducibility Study",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Jiongliang Li、Dongping Huang、Peisheng Liang、Guolong Wang 等"
+  },
+  {
+   "id": "arxiv-2612.48836",
+   "url": "https://arxiv.org/abs/2612.48836",
+   "title": "Beam Tracking Under Motion-Model Mismatch for V2I ISAC",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Renhao Luo、Luping Xiang、Kun Yang"
+  },
+  {
+   "id": "arxiv-2612.47705",
+   "url": "https://arxiv.org/abs/2612.47705",
+   "title": "Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Hwiju Cho、Younghun Go、Joonhyuk Kang、Chuck Yoo 等"
   },
   {
    "id": "arxiv-2612.46737",
@@ -210,6 +342,46 @@
    "authors": "Gerasimos Papanikolaou-Ntais、Athanasios Kanavos、Alexandros Kaloxylos"
   },
   {
+   "id": "arxiv-2612.47462",
+   "url": "https://arxiv.org/abs/2612.47462",
+   "title": "Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "智能无线系统",
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Seunghun Lee、Jaebum Park、Hyuncheol Park、Robert W. Heath"
+  },
+  {
+   "id": "arxiv-2612.47481",
+   "url": "https://arxiv.org/abs/2612.47481",
+   "title": "Adaptive Greedy-Bayesian PSWF Channel Estimation for Far-Field Wavenumber-Bandlimited MIMO Channels",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Xuan-Quy Dao、Ngoc-Bich Le"
+  },
+  {
+   "id": "arxiv-2612.47299",
+   "url": "https://arxiv.org/abs/2612.47299",
+   "title": "Smoothed OFDM: An Alternative Waveform for Sidelobe Suppression in Wideband Communications",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Peng Wei"
+  },
+  {
    "id": "arxiv-2612.44120",
    "url": "https://arxiv.org/abs/2612.44120",
    "title": "Compute-Efficient Continual Adaptation of Elastic RAN Neural Networks via Physical Measurements",
@@ -320,19 +492,6 @@
    "authors": "Wuqiong Zhao、Xinyu Zhang"
   },
   {
-   "id": "arxiv-2612.44929",
-   "url": "https://arxiv.org/abs/2612.44929",
-   "title": "Enhanced Fractional Programming for Beamforming and Its Connection to Legendre Transform",
-   "date": "2026-12-28",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Kaiming Shen"
-  },
-  {
    "id": "arxiv-2612.44520",
    "url": "https://arxiv.org/abs/2612.44520",
    "title": "RIS vs. Relay: A DRL-Based Comparison for ISAC Systems",
@@ -343,18 +502,6 @@
     "通感一体化"
    ],
    "authors": "Hamidreza Hojjati、S. Mohammad Razavizadeh、Jiguang He"
-  },
-  {
-   "id": "arxiv-2612.44290",
-   "url": "https://arxiv.org/abs/2612.44290",
-   "title": "Secrecy-Optimal Charging for Nonlinear Energy-Harvesting Uplinks: Power Distributions, Waveform Design, and Clipping",
-   "date": "2026-12-28",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Ahmed Elshafie"
   },
   {
    "id": "arxiv-2612.44236",
@@ -422,42 +569,6 @@
    "authors": "Hakim Jemaa、Hadi Sarieddeen、Jihad Fahs、Almutasem Bellah Enad 等"
   },
   {
-   "id": "arxiv-2612.43950",
-   "url": "https://arxiv.org/abs/2612.43950",
-   "title": "Covert Noise Modulation via Key-Driven Sparse Correlation Signaling and Keyless Scheme",
-   "date": "2026-12-27",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Hadi Zayyani、Nargess Sadeghzadeh-Nokhodberiz、Felipe A. P. de Figueiredo、Rausley A. A. de Souza"
-  },
-  {
-   "id": "arxiv-2612.43948",
-   "url": "https://arxiv.org/abs/2612.43948",
-   "title": "Finite-Record Debiased Whittle Estimation of Polarimetric and Doppler Moments for Alternating-Polarization Weather Radar",
-   "date": "2026-12-27",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Jonas Heylen、Tworit Dash、Yanki Aslan、Alexander Yarovoy"
-  },
-  {
-   "id": "arxiv-2612.43946",
-   "url": "https://arxiv.org/abs/2612.43946",
-   "title": "Distributed Joint Channel Estimation and Data Detection in Non-Coherent Noise-Modulated Sensor Networks via Diffusion Strategy",
-   "date": "2026-12-27",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Razieh Torkamani、Hadi Zayyani、Mohammad Salman、Felipe A. P. de Figueiredo 等"
-  },
-  {
    "id": "arxiv-2612.43936",
    "url": "https://arxiv.org/abs/2612.43936",
    "title": "Reinforcement Learning Based Pilot Mapping for PAPR Mitigation in OFDM",
@@ -470,19 +581,6 @@
     "无线通信"
    ],
    "authors": "Bianca S. de C. da Silva、Anderson R. R. Marins、Luiz A. M. Pereira、Felipe A. P. de Figueiredo 等"
-  },
-  {
-   "id": "arxiv-2612.43445",
-   "url": "https://arxiv.org/abs/2612.43445",
-   "title": "Multiband Signal Reconstruction under Flexible MIMO Sampling with Error and Stability Analysis",
-   "date": "2026-12-27",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Chenye Lin、Dong Cheng"
   },
   {
    "id": "arxiv-2612.43404",
@@ -1063,18 +1161,6 @@
     "无线通信"
    ],
    "authors": "Hiroki Iimori、Yuto Hama、Koji Ishibashi"
-  },
-  {
-   "id": "arxiv-2612.36314",
-   "url": "https://arxiv.org/abs/2612.36314",
-   "title": "Impact of Adjacent-Channel Interference Between Private 5G CBRS and Commercial 5G Networks",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Joshua Roy Palathinkal、Muhammad Iqbal Rochman、Vanlin Sathya、Mehmet Yavuz 等"
   },
   {
    "id": "arxiv-2612.37367",
@@ -1708,79 +1794,6 @@
     "无线通信"
    ],
    "authors": "S. Tamilvanan、Ilavarasan Tamilarasan"
-  },
-  {
-   "id": "doi-31302e313033382f7334313539382d3032362d37353233372d31",
-   "url": "https://doi.org/10.1038/s41598-026-75237-1",
-   "title": "Hybrid LED–LD underwater optical wireless communication system for long-range IoUT applications",
-   "date": "2026-11-11",
-   "source": "Scientific Reports",
-   "type": "unverified",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "M. Mokhtar Zayed"
-  },
-  {
-   "id": "doi-31302e313030372f7331313233352d3032362d30313533372d36",
-   "url": "https://doi.org/10.1007/s11235-026-01537-6",
-   "title": "Cell-free massive MIMO: redefining wireless network for limitless connectivity",
-   "date": "2026-11-10",
-   "source": "Telecommunication Systems",
-   "type": "unverified",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Shivani Massey、Shakti Raj Chopra、Akhil Gupta、Sudeep Tanwar 等"
-  },
-  {
-   "id": "doi-31302e313030372f7334343136332d3032362d30323435312d31",
-   "url": "https://doi.org/10.1007/s44163-026-02451-1",
-   "title": "Fast polarization parameter estimation for conformal array signal processing",
-   "date": "2026-11-07",
-   "source": "Discover Artificial Intelligence",
-   "type": "unverified",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Ye Zhu"
-  },
-  {
-   "id": "doi-31302e313030372f7333383331342d3032362d323138332d36",
-   "url": "https://doi.org/10.1007/s38314-026-2183-6",
-   "title": "Moving Radar Processing to the Central SoC",
-   "date": "2026-11-02",
-   "source": "ATZelectronics worldwide",
-   "type": "unverified",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Pier Paolo Porta"
-  },
-  {
-   "id": "doi-31302e313033382f7334313539382d3032362d37373636382d32",
-   "url": "https://doi.org/10.1038/s41598-026-77668-2",
-   "title": "Signal processing technology of multi-user OTFS communication system based on spectrum cognition",
-   "date": "2026-10-27",
-   "source": "Scientific Reports",
-   "type": "unverified",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Lulu Nie"
-  },
-  {
-   "id": "doi-31302e313132362f7363696164762e61656337343136",
-   "url": "https://doi.org/10.1126/sciadv.aec7416",
-   "title": "In situ processing of fibrous hydrogels by photochemistry for adaptive cellular microenvironments",
-   "date": "2026-10-23",
-   "source": "Science Advances",
-   "type": "unverified",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Wen Chen、Zhengdong Gao、Hongjuan Weng、Hongbo Yuan 等"
   }
  ],
  "industry": [
