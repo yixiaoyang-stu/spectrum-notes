@@ -1,19 +1,109 @@
 {
- "at": 1798746077558,
+ "at": 1798783446777,
  "stats": {
-  "arXiv eess.SP": 24,
-  "arXiv cs.IT": 7,
-  "arXiv cs.NI": 10,
   "IEEE": 0,
-  "Nature": 11,
+  "Nature": 12,
   "Springer": 14,
   "Science": 0,
   "3GPP": 4,
-  "华为": 12,
-  "Ericsson": 56,
-  "Nokia": 8
+  "华为": 13,
+  "Ericsson": 51,
+  "Nokia": 8,
+  "arXiv eess.SP": null,
+  "arXiv cs.IT": 7,
+  "arXiv cs.NI": null
  },
  "items": [
+  {
+   "id": "arxiv-2612.50680",
+   "url": "https://arxiv.org/abs/2612.50680",
+   "title": "Rate-Aware True-Time-Delay Design for Wideband Line-of-Sight MIMO",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Alireza Shokrani、Mohammad M. Mojahedian、Rouhollah Amiri、Mohammad H. Yassaee",
+   "guide": {
+    "title": "宽带视距MIMO中率感知真时延迟设计",
+    "summary": "宽带视距MIMO中，空间宽带效应导致多流干扰，本文提出率感知的真时延迟设计以缓解干扰。",
+    "sealed": {
+     "wrapped": "gF7Ede5ToqPOrZFsv2HZxrBGjZQ9nTeO9Dmuhkopowf0MPNpgJ2ZmO8aTRYvUK+HxDBjD52ighIVcIKwhj0f9KhtZwzwbfMN3axDKiz8UBgWMpdLXLg8Qq5bUw7cXlSiI/LGjjC8/am3NmyU2PBYbUBVQr1mOmL8YLT+Rcfva9wHnvUcPVoogsjYaualDrnuC9qCiyDl8jP3Z39m9uSk9rDWe/1kcDlIkmeWJu5W/g+yrKcWf4cEEtEcCIqz7xb74K22t3Ahvi+frNuxwswBn6gl258TLXE9jHLoamrGnnXyo1GmOIyJRhfVsFNFIhqC7wLTeL+Ga2u0tUthHXT2Dd9eYsW74xEGUPkIQIwiSMu2LegX0Imsbn0YCygdi/6hDH/fLK6GzBbw3BPtPi+OoFAs3uWYz1Mm9AWSq6PzqJKE2dfH0hwc3iTLE+VgYyV2Rg2vjl/Xea4y+AikevQYfu2Lqv9PTHVxNlYFmRgk4X5fkOFCg7X868aMwGg+Vy0k",
+     "iv": "Q+AZUwUnSHCPNA86",
+     "cipher": "SKD7Y7ZvE34DiCTa3JcBJNVFmyD2IrUC8LhvOZmyCjIsO8w9B79HSWiFWvRvERU8CA6zB6p680dLHC7b7sjvpwbhu1O4ST/5zQz6NtcwyhZeJzJaqrbe1zQHzrdYsYZrJkN6cGduDGtfozBqH5Kj8sgW1L/cgNZA8hFW5Hwwz8g2/LqASwbiDG/QKqCFhsF7t7YJIAEu9AjJf/9+wSrZkjLRn62wHuywez8Pf1OQy1n9PH9QY9A5mAPP99tO94bOL+FPMHe+63XYu5a5GfSQKNcZtlEoWzU94MQ80HwzNtrC72Ex9CoaXIns8kZtcg2yYdKURcbyEtcS8HEV95TDPyaNDobGlFS+yXK1QhdxnstsclLfLfeuOvkagkwv1ya2QwiMtB9tqtKzZTI0ZfL77RmY9VjzK4o0UGxXAA4vIuDunvUw0E1671xcSMJsmnmZAFEDm8D5kpyZX/m5+OGH12bDonec2ttwagGPZ7rsPBHmVQjaw5dhC8hnpCJItt1TsmocQA2FcVAmEkK3JK7LTUhHE/e+mElNwIVEt1pd/Dj8tWVEUAKvV4D3Td5ffri9asWHqrY3KoNjhUXqnFLBrBpe1lBnOVTRjUWBUuiGoZF5Yq096njWqdh+hkt52w6vS13mhwRuuJr5Paijbzlve4pNWzfOZwkQ6sPVOettSrPvLaJFL6LoKCmyglVP0Wkcb47pwJu1JMvuMSkAwx/8RhsBvTNYKYv67HHdH3hyfGVwG6lavi5VlSVy+YtdsoFdMJEQBurdz9rJT7sLSxni5A6+lys4JXLVqkcXFojbrI0ALYlTFbx7b4/mWXSqyr7H5/RBfjW7SAey2YgMrYg6gOMmsMSQ5u6rtXqXT1IacEtjDLZSMDEyZKPfzYmHi54BbkUv2k6nBkyY0CLcHsbU7GDb6ompe2XxPJoFCqVnj47ynqkJul2EKhMNMsSplrqUvV2Mrx3qITrwAFXcwJZoWgZqALfjZF0eLV/usDxCvR+M9jY8f4Hcmt5J0EhmwFgXFH6zl1Cm07InLC4GChbMficJSVuaJnjNs/BXHljBcYTieUsiUvBfJAPZOgimRLgfXhqIHe5qWEVIJrLnLGhSuUlXTWneyUkEnw6quNhIAjjTDdw+UGnanW50dUJhXSr3F34AdvVmlDBwFh6IxUM01OleyTmhRa+WwKvQIrcH/wN6uP72Chf9n4SIkLYoENNDkvPacUdI9/DTsEQ="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.50475",
+   "url": "https://arxiv.org/abs/2612.50475",
+   "title": "Successive Multi-Target Detection in OFDM ISAC Systems Under Phase Noise",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Mohammad Mahdi Mojahedian、Musa Furkan Keskin、Fan Liu、Visa Koivunen 等",
+   "guide": {
+    "title": "成功多目标检测在OFDM ISAC系统中",
+    "summary": "在高频ISAC系统中，相位噪声导致ICI干扰，影响多目标检测性能。",
+    "sealed": {
+     "wrapped": "g54BrGB/hkVqIhCOKzdfWny8qlrVqWXmk0easOIfU8TpURwIbtJ0aSI14Go6Xyc5ajTN7qDw+xN/TVfhljAZh+hnnIuUJMibTfxkqp1ma6jWO7zHjxbHg4oYKhE39sLHJ3OliPJguUnxuKL/pdiHyUrJUrngCFY9l4YR9XWMArIs0jZsIOZalfqsa6Mpf4KSiy1nTp2Cw82rkanpfGN35yCfJj1azOqZ4PupTBPgiMTNGLeWKYfINYHvflBQuu6agD7Q24JBrrcWSeIii/M2VlmdWO5eGHaBq+VWRIPKbqSfEAPBo7mUfXmqn+oizzmpmGFqqG4CbnFkb6VRj38GS0YgzgmSKp0divFc72Kf8m3qFTyiLRX5KbNSEi3s7yOIvZ8kwIFXWaOeZE5P+2P8EG/KjzHWzw4iFTVtIWVin5fH2ZGuYlBrhp9L/461+gUdfTvsAHj4GkdjHJfJXOw3sJgokXpUQ3CYJyL/kAdQ9EZC3sbGKtgoemeW4W/AbNiv",
+     "iv": "JXQeoBLcWu8tPzSu",
+     "cipher": "BSkp+WvnmIFKnFero/pBpvEL+RTGLlT+Sqebx4uRCnslr51uBomLyE3Y7ZPai0fj38cDoWgoNWLRV9oUsrHm2ut99I29MsfZOiaGXVju1U4gO2a2TJWKePcY7VlF2zEI76paPeWQmFCmczdVc/wj4go/ih7GC/T7mJ1uGP7mN52wvNmMFdEYq3kaacYtK+ad/lGLJi30uZAr8S+8AopkWBpBDI3c9N3+YHWBZQDpqB72BapLxVS32VH+yfXNb9htkFSOSWW5G8IeTM39Saz/x1ZbVgm30BBYPVg1Re21iFh7amZZpX4POkNSt6O6mqykrqDz5Wk6LXWmO3dQm0IMALAWPqwTMJG9DfkAZqKAvlA00e6JemVqWs6VDd7GzyBZYzEa3NCys2WNPW5vU6WtCm3828TpLivMhR6R5x316t4G+omOUFAXE1u0dDByWXf/bsXWl0GQ3o6lYIYqrDWVv1MrV+0iPQr1rvNiuiIx8/fOysuUhBqiTSjLl4/IG+b0OgnfDk1dweoEPvePrmYDehZlBzLNuabKdkUaw6SK/vdAu75oOyKUzR1zLF9SCfi1/YpN2NHJKYIKGAcPtJ/os3zQKS98MzoOt2ai3lPikXz8yfdXx9khs00x5CjDZYBiS6DgJINS9o8cyqsceUjk96LpGrX0TDYuNiip/SrlXj8YgET8N0IGs81JrAag8ej67WQ9y4FYS2ZJyI26xTgwyNPMvFCvPUVzWTARwJQe43pyYIKB8yEpHiRldxolO9CdfPDnTBv2SHFslldCzJb4W717As+2BzaJVu6DUZPT4YtJ7DqCIfjfitw6cap9Cvb+L8CNyNk3OvRXn2V+c8MpdWfYJyccL0a8ShJiOFIT6pkVbMJSMv1lMWZ4SoHRUOdblW7m3/qPrNMWwY12pniksRtW1YmOk3ooW/kJKIWH5hHzWk+GPDxRO4gYmezwggdeIvzKTWJWTDFB3DGqtq3iE4/UsdJlkDv6K0j5O6e9sxpX04RF5tfklCEolftT6BnR5btYDQez8jOyh8GuMTaIGrBjJIYR0J01XqGWxqDSrF2B8POcQlxQNf28JDxG7B3pax09SAg4jtX9YoqBQ6JO5AZkSySdLgxh1lBP1iGc4FK1Y7JuMEeojaf/3N6NOh8DnaCUz14DHdE0NLKuzQrJFOXHPtNMIs/+YAdb9vPfp+w3/Rbg236N4Nv2u3vEodv0BiP3U5s0MoxwjLrM85DNGKPiEHP6uWI/N8E5XQYmE/27+s6H"
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.50311",
+   "url": "https://arxiv.org/abs/2612.50311",
+   "title": "Uplink-Aware Target Detection in Swarm NCR-Assisted ISAC",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化"
+   ],
+   "authors": "Özlem Tuğfe Demir、Alva Kosasih"
+  },
+  {
+   "id": "arxiv-2612.50303",
+   "url": "https://arxiv.org/abs/2612.50303",
+   "title": "How Many RF Chains Are Needed for Near-Field Beamfocusing? Beam Depth Analysis of Array-of-Subarray Architectures",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Özlem Tuğfe Demir",
+   "guide": {
+    "title": "近场聚焦中RF链数的分析",
+    "summary": "分析近场阵列中RF链数对聚焦性能的影响",
+    "sealed": {
+     "wrapped": "HMLT2yXkn5liAtCSGH0xWMVNHd+MdpKAzcMY9zhsUaia0C454MStAx5diFyFq5p3wCIdh84Eg325h4AueryMg/1qwxEDlkK68q1G4KErV7zWfSVb+MQirfoPANsRki5XeYHAJ3u3wD/eATxsr9/GJK85RwiDKoQajdTnru0JuM+4Q9O1PzXqEXrYpsOyIMiGec2wlczsS6VqBhlTVpBcKTDt+NjDxW3BxRk1K+HeDjZdXpokqUfNAzLgS+YY1TAF6fXlzelBYoNilPSc1UWMWtlzgjXev+Y3hIIU3c0K51ZgrJv3b+ek8WQsHapTROuXdq7nVTNzHLqVC63XtHPrgCPNEZL9vf7roomzoRQNxmtFeaabETa/955X/JnUj6svnX2u5NiDDLQElOZqtdY5rwjRmJOcIgoRF++W2WV0pGj2dgkM7vXobUpi7zZAamF/34o6tarwwh1S7igc9KenQVXL2pu5ArJDm1OAvVm4rwLoNanhdsfAXgYQvM32Evq4",
+     "iv": "efYP1HqwJqDMy1RR",
+     "cipher": "fz92Cn8EXOszYyvApOicqVfHYMrpPj9v6Hwfo+GgcQikTM6+uWWL26+vUXSZmzI6h6WU4aTsuoLOIAUMVHmfldC62QCYce9sZ8/EmWZNgFyMYgKMoeXe9bBgvtoYBoD5Ut1ZTyNwdHbfaY9ymN9LE5DXQPyPXVtCbzscE9L34SD1liTw6cTN2xdNC/kYQQ+RRG6Knw617+RTqBaLQYDFxNN/853B/a9+/CjCcY6fdxhoKRmajWLJ10rKOmHO2XStvLNgY1T2FVuqQ8+wQ3TssvS9f1GAIFKAr8ibkSLUucywUmy/YP9HbDEotYIXIFgBgPpxdukvaPwsicQ1Oc7FvDxpSELoNwMCGDcbLBXedETNdbonO78t4SkC3jHQMUYDd/c8W26+l/bF64zJOeOjs7Nq+CLHdTaequ3kfBwDZVOIUMm6B2v3T6DrGVbLMtjyKERXdvilJ2B9g2zs6EJnFUxzKTNbWw8EpZP3X+is3kPvPPq8OIAABo71yR9JyMfZswmAfB1Bw55l+4ZD2Kq089YJ1DY03XEeVvmSLNL120hRRUKNdb2/lymALcvSues+lXAmE0FewaSm4saUh/zJETeGudtuU07REw7co42AMjPRSe5/iHtlw/mCTafbFM10JkK9G29e5SSJtlJvY4ZsqB4W5i/Vo302pJ8dwmFKaWxltXCKXMPC3JGBPHklMe4afBWwJQfUqR8hF8TElJqPFocMIIW7J7tjPiV/OVv3LSEwd+KsbJJQe/exGHqBpEI14vsioofsIKwFX0Xtf2lHA/t8jXnu83/e9ZLEsSDJ9pqm12A9+ji+3DEK1ijeouhAmV/wqq3eSmkfiyrCNjCT90kIFYi7abc7mGxT+XYE92paSPpmSZ7dtuBsAvIXg0zSOhw4OndlFg2nmWpCvlW9K1qif08lS/q/AbdI3z1KaR7/hPprwU+RpVBz/QkD+erlR+W3dC3fecETcFQSfA1JuhM1FvJdD9i4ZV/qSqF55+tvBKYz+1fUrY6l/Qctlgjh7jX+eylW2AYkQhtpPh+xm0k2p9caHFgyaonvqjjRk220ECjcHvcYYpA/6Ufwj+yx6d7wzhuPTC4Da6GaWc3hwJs/q6rYEp93au32LNyuhg5/CUibpvmts926cuoeUWZvudsbuDfgo+MRKl/mhYVIa+hPiPHguMBXm6wfOi+nKTRHkiKMdaQgHJb75vDAB1mI6a4A9DPqfSlBWHm1L/thH0U5c33wdqC2wv8zyR2z1CMHZ1p51QDFcIjyi1sfeEH2xLNNyp/HUI5GznlfTEvTPEgeGxZTi9/DWh2rN8Q9zJr7qqaCddKTBKkEZsxNXw9iKbciwniTEMpPdEXZa06UIU63oNQ="
+    }
+   }
+  },
+  {
+   "id": "arxiv-2612.49960",
+   "url": "https://arxiv.org/abs/2612.49960",
+   "title": "ICA-Based Massive Grant-Free Access Design Under Imperfect Synchronization",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Takanori Hara"
+  },
   {
    "id": "doi-31302e313033382f7334313539372d3032362d30383439302d38",
    "url": "https://doi.org/10.1038/s41597-026-08490-8",
@@ -203,6 +293,18 @@
     "无线通信"
    ],
    "authors": "Fitsum Debebe Tilahun、Chung G Kang"
+  },
+  {
+   "id": "arxiv-2612.49292",
+   "url": "https://arxiv.org/abs/2612.49292",
+   "title": "S-Wave: An End-to-End Channel-Conditioned Neural Transceiver with Waveform Synthesis",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Hanwen Zhang、Yunfan Leng、Bo Yuan、Zhenlin An 等"
   },
   {
    "id": "arxiv-2612.46737",
@@ -453,32 +555,6 @@
    "authors": "Hadi Zayyani、Nargess Sadeghzadeh-Nokhodberiz、Felipe A. P. de Figueiredo、Rausley A. A. de Souza 等"
   },
   {
-   "id": "arxiv-2612.45147",
-   "url": "https://arxiv.org/abs/2612.45147",
-   "title": "Rate-Invariant Precoding: Chebyshev-Flat Per-Antenna Power for Energy-Efficient Massive MIMO at Zero Rate Cost",
-   "date": "2026-12-28",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Hernan X. Cordova"
-  },
-  {
-   "id": "arxiv-2612.44704",
-   "url": "https://arxiv.org/abs/2612.44704",
-   "title": "Performance Analysis for LDPC-Coded Communication Systems: When is AFDM better than OFDM?",
-   "date": "2026-12-28",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Shuntian Tang、Zesong Fei、Xinyi Wang"
-  },
-  {
    "id": "arxiv-2612.44678",
    "url": "https://arxiv.org/abs/2612.44678",
    "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
@@ -499,18 +575,6 @@
      "cipher": "9fXGGXwM6JNkS7oYsVv1p+92RIHo2vlZ48LMA1LMVmy8CB7N39/q3KTvYE9xiGvCVQo/XXM2n31OCetx68kiDBgQjEfROXhEmohyAB6h7xQCh2xzc4IbjLDCRDswkNHUmdjwVPpwt4QMml4wQWvfjEcHdmw8wxW/JRge7Rglf5sZFxhkVQWYesRtOyaQgtp9RE8qpmjtunQY/mIUSAamARp9Cfqt8R+vBJm5B62krgTRzN+v7gWserN5zMhAv9FP2LMqaHFh6BGSE/X47Jc0Vs6zxy6olna3p0/csIriNlWKpXLMZ077axGRrfTqwSdO8NljCdx6TfzWOIvw9Fw9YjPXGMNA3/jYQ8Nmkblv000wPXW2tY8XB7UXwRulsvmyeTiyngK4bVS859NqByPLPyXK1PqQWrNLkSd3wevBCJR4LKApzOzmvAbJvdNWPoywrEPmwHMT2geWAwmK4x6GFw7Awm1D/tYgtVl9Sl7dFmpr6SPr9JHM6PjDzqKsRVNKhR85I7By2HD4F2OKQi718vv1uaP9WZnQbpyl3TT1URqoSZ1M2edIHxrGpS+vG9YHvT0v2dP6ZH36J99bltbjJXmAAiLPm3szTgM7SDY2tE6jC5RFG097QgSW0kqlpepGPSLe3yR1OqdaCWz9nrW5uCq1G8JQ/6rcVUI0DdoeLv3VuU8DlvQsC8xWSDXCJYcRWkchYkb7vXxmOB4qeO51qCBW2sI9XPoX1PzFYNjNspdr2eVurJHcKZHIFxcWr5WkrRvX9+gHrjYlfdNXCaVoWwtjeN9831Mjv28ALuMe8CyQYaNPAv3mLpITUrURI+xhj3CjcOSMVXI3NmreSkLv9+KXlc4Qy0pLmu7bkLX0Bd1cvaHcJfnh1CyXpzAHXTVqzq167oHE6e6rzwYNZGqBhPBxp6IX4m2p6TGNxlcrmxkAAz4KmN5J5NmVe//Wxsl0aOYt9hySvNy6AOyyAznywl5ZFU0XXOE4a/1BAGsCrtyHgLKLm084Jzv/y4GUNHdE5/3i90FWHjyA0XM/fVy0QzGT+2wYMvVcWt/LsPx/EZoOLVitZ5N3D9cI+C3nRJYoEPY="
     }
    }
-  },
-  {
-   "id": "arxiv-2612.44552",
-   "url": "https://arxiv.org/abs/2612.44552",
-   "title": "Exploiting Jamming Periodicity for Joint Suppression and Radar Target Recognition",
-   "date": "2026-12-28",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Mei Liu、Xunzhang Gao、Xiangfeng Qiu、Bingning Li 等"
   },
   {
    "id": "arxiv-2612.44422",
@@ -1137,18 +1201,6 @@
     "无线通信"
    ],
    "authors": "Yunquan Chen、Irshad Ahmad Meer、Qichen Wang、Ozan Alp Topal 等"
-  },
-  {
-   "id": "arxiv-2612.39130",
-   "url": "https://arxiv.org/abs/2612.39130",
-   "title": "Environment Division Multiple Access (EDMA)-Enabled SWIPT Using Pinching Antennas",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Xiang Zhang、Ke Xiong、Wei Chen、Pingyi Fan 等"
   },
   {
    "id": "arxiv-2612.36870",
@@ -1779,30 +1831,6 @@
     "无线通信"
    ],
    "authors": "Jinshuo Chen、Ruili Shi、Zeyu Zhang、Shuai Wang 等"
-  },
-  {
-   "id": "doi-31302e313030372f7331313433312d3032362d333431352d31",
-   "url": "https://doi.org/10.1007/s11431-026-3415-1",
-   "title": "15 Gbps D-band wireless signal transmission over 26 km based on FPGA implementation",
-   "date": "2026-11-17",
-   "source": "Science China Technological Sciences",
-   "type": "unverified",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Yikai Wang、Min Zhu、Junjie Ding、Yuancheng Cai 等"
-  },
-  {
-   "id": "doi-31302e313030372f7331323539362d3032362d30333336302d33",
-   "url": "https://doi.org/10.1007/s12596-026-03360-3",
-   "title": "A comprehensive review of underwater optical wireless communication: principles, progress, and challenges",
-   "date": "2026-11-12",
-   "source": "Journal of Optics",
-   "type": "unverified",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "S. Tamilvanan、Ilavarasan Tamilarasan"
   }
  ],
  "industry": [
