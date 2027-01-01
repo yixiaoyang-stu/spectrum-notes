@@ -1,17 +1,17 @@
 {
- "at": 1798783446777,
+ "at": 1798832305068,
  "stats": {
+  "arXiv eess.SP": 29,
   "IEEE": 0,
   "Nature": 12,
-  "Springer": 14,
+  "Springer": 13,
   "Science": 0,
   "3GPP": 4,
   "华为": 13,
-  "Ericsson": 51,
+  "Ericsson": 56,
   "Nokia": 8,
-  "arXiv eess.SP": null,
   "arXiv cs.IT": 7,
-  "arXiv cs.NI": null
+  "arXiv cs.NI": 9
  },
  "items": [
   {
@@ -103,6 +103,105 @@
     "信号处理"
    ],
    "authors": "Takanori Hara"
+  },
+  {
+   "id": "arxiv-2612.50837",
+   "url": "https://arxiv.org/abs/2612.50837",
+   "title": "Achieving High Shaping Gain for MIMO-OFDM via Per-Layer Random Multiplexing with Compression",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Jie Yang、Wanchen Hu、Yi Song、Shuangyang Li 等"
+  },
+  {
+   "id": "arxiv-2612.50537",
+   "url": "https://arxiv.org/abs/2612.50537",
+   "title": "Signal Distortion, ST-Segment Bias, and Waveform Adaptation in Simultaneous Wearable Smartwatch and 12-Lead Electrocardiograms",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Sagnik De、Anil Kumar Gupta"
+  },
+  {
+   "id": "arxiv-2612.50488",
+   "url": "https://arxiv.org/abs/2612.50488",
+   "title": "Physical-Layer Security for IoT with Movable, Fluid, and Pinching Antennas: A Space-Time-Information Perspective",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Thuan Van Le、Nguyen Cong Luong、Duc-Tan Tran、Thai-Hoc Vu 等"
+  },
+  {
+   "id": "arxiv-2612.50465",
+   "url": "https://arxiv.org/abs/2612.50465",
+   "title": "Scalable two-stage power allocation for max-min fairness in multi-CPU cell-free massive MIMO",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理",
+    "无线通信"
+   ],
+   "authors": "Jonathan N. Gois、Wesley L. Passos、Marcel W. R. da Silva、José F. de Rezende 等"
+  },
+  {
+   "id": "arxiv-2612.50227",
+   "url": "https://arxiv.org/abs/2612.50227",
+   "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "无线通信"
+   ],
+   "authors": "Guangjin Pan、Zhiqiang Yuan、Minjie Tang、Lu Bai 等"
+  },
+  {
+   "id": "arxiv-2612.50191",
+   "url": "https://arxiv.org/abs/2612.50191",
+   "title": "Transform-free time-domain demodulation and end-to-end neural network for optical frequency-domain reflectometry",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "智能无线系统",
+    "信号处理"
+   ],
+   "authors": "Zikang Liu、Weilin Xie、Xiang Zheng、Yide Huang 等"
+  },
+  {
+   "id": "arxiv-2612.49714",
+   "url": "https://arxiv.org/abs/2612.49714",
+   "title": "A Review of Interpretable AI for Anti-Jamming and Clutter Suppression in Digital Array Radar",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Yizhen Jia、Rong Fan、Wenqin Wang、Shunsheng Zhang 等"
+  },
+  {
+   "id": "arxiv-2612.49575",
+   "url": "https://arxiv.org/abs/2612.49575",
+   "title": "Wireless Sensing for Sleep Bruxism Monitoring: What Radar Measures and What Needs Validation",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "信号处理"
+   ],
+   "authors": "Yueyue Guo、Yuanhao Cui、Qiankai Shen、Xiaojun Jing 等"
   },
   {
    "id": "doi-31302e313033382f7334313539372d3032362d30383439302d38",
@@ -307,6 +406,19 @@
    "authors": "Hanwen Zhang、Yunfan Leng、Bo Yuan、Zhenlin An 等"
   },
   {
+   "id": "arxiv-2612.50757",
+   "url": "https://arxiv.org/abs/2612.50757",
+   "title": "Beyond Transmission Latency: Toward Low-Latency AI-Native ISAC with Efficient Inference",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "type": "preprint",
+   "topics": [
+    "通感一体化",
+    "智能无线系统"
+   ],
+   "authors": "Qiyang Guo、Ruikang Zhong、Weile Zhang、Xidong Mu 等"
+  },
+  {
    "id": "arxiv-2612.46737",
    "url": "https://arxiv.org/abs/2612.46737",
    "title": "Sensing Privacy in ISAC: A General Design Framework Based on Misspecified CRB",
@@ -438,32 +550,6 @@
    "authors": "Jaewon Yun、Jaehong Jo、Yujin Kang、Yo-Seb Jeon"
   },
   {
-   "id": "arxiv-2612.45793",
-   "url": "https://arxiv.org/abs/2612.45793",
-   "title": "SLNR-Based Distributed DRL Beamforming for Multi-Cell Interference Mitigation",
-   "date": "2026-12-29",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Madan Dahal、Mojtaba Vaezi"
-  },
-  {
-   "id": "arxiv-2612.46124",
-   "url": "https://arxiv.org/abs/2612.46124",
-   "title": "Dual-Purpose Pilots for Blind Space-Time Nulling of Wideband Jammers in MIMO-OFDM",
-   "date": "2026-12-29",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "M. A. Teeti"
-  },
-  {
    "id": "arxiv-2612.47152",
    "url": "https://arxiv.org/abs/2612.47152",
    "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
@@ -503,32 +589,6 @@
    "authors": "Seunghun Lee、Jaebum Park、Hyuncheol Park、Robert W. Heath"
   },
   {
-   "id": "arxiv-2612.47481",
-   "url": "https://arxiv.org/abs/2612.47481",
-   "title": "Adaptive Greedy-Bayesian PSWF Channel Estimation for Far-Field Wavenumber-Bandlimited MIMO Channels",
-   "date": "2026-12-29",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Xuan-Quy Dao、Ngoc-Bich Le"
-  },
-  {
-   "id": "arxiv-2612.47299",
-   "url": "https://arxiv.org/abs/2612.47299",
-   "title": "Smoothed OFDM: An Alternative Waveform for Sidelobe Suppression in Wideband Communications",
-   "date": "2026-12-29",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Peng Wei"
-  },
-  {
    "id": "arxiv-2612.44120",
    "url": "https://arxiv.org/abs/2612.44120",
    "title": "Compute-Efficient Continual Adaptation of Elastic RAN Neural Networks via Physical Measurements",
@@ -540,19 +600,6 @@
     "无线通信"
    ],
    "authors": "Kuiyuan Ding、Caili Guo、Yang Yang、Jiangbo Dong 等"
-  },
-  {
-   "id": "arxiv-2612.45230",
-   "url": "https://arxiv.org/abs/2612.45230",
-   "title": "Noise-OFDM: Estimation and Detection for Noise-Based Communication over Frequency-Selective Channels",
-   "date": "2026-12-28",
-   "source": "arXiv",
-   "type": "preprint",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Hadi Zayyani、Nargess Sadeghzadeh-Nokhodberiz、Felipe A. P. de Figueiredo、Rausley A. A. de Souza 等"
   },
   {
    "id": "arxiv-2612.44678",
@@ -1781,56 +1828,6 @@
     "无线通信"
    ],
    "authors": "Rahul Priyadarshi"
-  },
-  {
-   "id": "doi-31302e313030372f7331303932312d3032362d30313435362d31",
-   "url": "https://doi.org/10.1007/s10921-026-01456-1",
-   "title": "A Multi-Stage Acoustic Emission Signal Processing Framework for Condition Monitoring of Railway Wheelsets: A Case Study from Thailand",
-   "date": "2026-11-28",
-   "source": "Journal of Nondestructive Evaluation",
-   "type": "unverified",
-   "topics": [
-    "信号处理"
-   ],
-   "authors": "Panukorn Krusuansombat、Manwika Kongpuang、Somjai Janudom、Prapas Muangjunburee 等"
-  },
-  {
-   "id": "doi-31302e313030372f7334303031302d3032362d30313238302d32",
-   "url": "https://doi.org/10.1007/s40010-026-01280-2",
-   "title": "Advanced Image Transmission in Aquatic Optical Wireless Communication Systems Using 3D Multiplexing and Deep CNN Architecture",
-   "date": "2026-11-27",
-   "source": "Proceedings of the National Academy of Sciences, India Section A: Physical Sciences",
-   "type": "unverified",
-   "topics": [
-    "无线通信"
-   ],
-   "authors": "Meet Kumari、Jyoteesh Malhotra"
-  },
-  {
-   "id": "doi-31302e313033382f7334313539382d3032362d38303133332d39",
-   "url": "https://doi.org/10.1038/s41598-026-80133-9",
-   "title": "Alternating optimization for active and passive IRS-assisted B5G/6G wireless networks",
-   "date": "2026-11-23",
-   "source": "Scientific Reports",
-   "type": "unverified",
-   "topics": [
-    "6G",
-    "无线通信"
-   ],
-   "authors": "Ayalew Tadese Kibret、Amare Kassaw Yimer"
-  },
-  {
-   "id": "doi-31302e313030372f7334323438362d3032362d30303237392d33",
-   "url": "https://doi.org/10.1007/s42486-026-00279-3",
-   "title": "Mmslim: compressing mmWave radar signal via adaptive mask",
-   "date": "2026-11-19",
-   "source": "CCF Transactions on Pervasive Computing and Interaction",
-   "type": "unverified",
-   "topics": [
-    "信号处理",
-    "无线通信"
-   ],
-   "authors": "Jinshuo Chen、Ruili Shi、Zeyu Zhang、Shuai Wang 等"
   }
  ],
  "industry": [
